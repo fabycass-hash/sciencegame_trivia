@@ -1,0 +1,6 @@
+players.sqlite*
+__pycache__/
+*.keystore
+
+dist/Nexo*
+*.idsig

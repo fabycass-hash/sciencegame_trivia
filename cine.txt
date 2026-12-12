@@ -1,0 +1,27 @@
+Películas|El padrino|1972|Francis Ford Coppola|Marlon Brando|Vito Corleone|La sucesión de una familia mafiosa|0
+Películas|Casablanca|1942|Michael Curtiz|Humphrey Bogart|Rick Blaine|Un café en Marruecos durante la guerra|0
+Películas|Jurassic Park|1993|Steven Spielberg|Sam Neill|Alan Grant|Dinosaurios clonados en una isla|1
+Películas|Titanic|1997|James Cameron|Kate Winslet|Rose|Un romance en un transatlántico|1
+Películas|Matrix|1999|Lana y Lilly Wachowski|Keanu Reeves|Neo|Una realidad simulada por máquinas|0
+Películas|Gladiador|2000|Ridley Scott|Russell Crowe|Máximo|Un general romano en la arena|1
+Películas|El señor de los anillos: El retorno del rey|2003|Peter Jackson|Elijah Wood|Frodo|Una misión en el Monte del Destino|1
+Películas|Avatar|2009|James Cameron|Sam Worthington|Jake Sully|Una incursión en Pandora|1
+Películas|El origen|2010|Christopher Nolan|Leonardo DiCaprio|Cobb|La implantación de una idea en sueños|1
+Películas|Interestelar|2014|Christopher Nolan|Matthew McConaughey|Cooper|Un viaje a través de un agujero de gusano|0
+Películas|Parásitos|2019|Bong Joon-ho|Song Kang-ho|Ki-taek|Una familia se infiltra en una casa adinerada|0
+Películas|Avengers: Endgame|2019|Anthony y Joe Russo|Robert Downey Jr.|Tony Stark|Los héroes intentan revertir un chasquido|1
+Películas|Dune|2021|Denis Villeneuve|Timothée Chalamet|Paul Atreides|La lucha por la especia en Arrakis|1
+Películas|Barbie|2023|Greta Gerwig|Margot Robbie|Barbie estereotípica|Una muñeca visita el mundo real|1
+Películas|Oppenheimer|2023|Christopher Nolan|Cillian Murphy|J. Robert Oppenheimer|La vida del físico que dirigió Los Álamos|1
+Series|Twin Peaks|1990|David Lynch|Kyle MacLachlan|Dale Cooper|La investigación del caso Laura Palmer|0
+Series|Friends|1994|David Crane|Jennifer Aniston|Rachel Green|Seis amigos frecuentan el Central Perk|1
+Series|Los Soprano|1999|David Chase|James Gandolfini|Tony Soprano|Un mafioso de Nueva Jersey acude a terapia|1
+Series|The Wire|2002|David Simon|Dominic West|Jimmy McNulty|Instituciones y crimen en Baltimore|0
+Series|Lost|2004|J. J. Abrams|Matthew Fox|Jack Shephard|Supervivientes del vuelo 815|1
+Series|Breaking Bad|2008|Vince Gilligan|Bryan Cranston|Walter White|Un profesor de química entra al narcotráfico|1
+Series|Game of Thrones|2011|David Benioff|Emilia Clarke|Daenerys Targaryen|Casas nobles luchan por el Trono de Hierro|1
+Series|Stranger Things|2016|Matt Duffer|Millie Bobby Brown|Once|Desapariciones misteriosas en Hawkins|1
+Series|Dark|2017|Baran bo Odar|Louis Hofmann|Jonas adolescente|Viajes en el tiempo en Winden|0
+Series|El juego del calamar|2021|Hwang Dong-hyuk|Lee Jung-jae|Seong Gi-hun|Concursantes endeudados compiten en juegos infantiles|1
+Series|The Bear|2022|Christopher Storer|Jeremy Allen White|Carmy|Un chef hereda un local en Chicago|0
+Series|The Last of Us|2023|Craig Mazin|Pedro Pascal|Joel|Un viaje tras una pandemia fúngica|1
