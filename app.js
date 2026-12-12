@@ -76,7 +76,7 @@ function sources(){
  ${btn('Borrar los datos de sabe','erase()','soft')}
  <h2>Uso y contenido</h2><p>Para aprendizaje y entretenimiento personal. Usa únicamente material que tengas derecho a procesar. Revisa las preguntas automáticas antes de jugar. Los puntos no tienen valor económico. Los ejercicios no sustituyen orientación profesional, jurídica o médica.</p>
  <h3>Banco local · ${bank.length.toLocaleString('es-CL')} preguntas</h3>
- <p>Incluye ejercicios con parámetros calculados. Se cuentan variantes, no conceptos independientes. Las rondas de repaso vuelven a presentar preguntas sin aumentar el banco.</p>
+ <p>Incluye ejercicios con parámetros calculados. Se cuentan variantes, no conceptos independientes. En cada eje PAES incluido hay 800 ejercicios generados a partir de plantillas además de las preguntas redactadas. La estructura de algunos ejercicios se repite. Las rondas de repaso vuelven a presentar preguntas sin aumentar el banco.</p>
  <details><summary>Cobertura por tema</summary>${unique(bank.map(q=>q[0])).map(m=>'<h3>'+esc(m)+'</h3>'+unique(bank.filter(q=>q[0]===m).map(q=>q[1])).map(t=>'<div class="spread"><span>'+esc(t)+'</span><b>'+bank.filter(q=>q[0]===m&&q[1]===t).length+'</b></div>').join('')).join('')}</details>
  <h3>Referencias y límites</h3><p>Geografía · world-countries 5.1.0 (ODbL), ISO 3166 y flag-icons. Símbolos químicos cotejados con periodic-table. Cine y series · selección editorial sin clasificación oficial.</p>
  <p>Consulta parcial de OpenStax, Anatomy and Physiology 2e, Biology 2e, Chemistry 2e y University Physics volúmenes 1 y 2. Preguntas de elaboración propia. Sigue pendiente verificar temarios DEMRE, derecho vigente en LeyChile, bibliografía anatómica avanzada y rankings. Esta versión no es un simulador oficial.</p>
@@ -199,7 +199,7 @@ async function end(target){
 }
 async function init(){
  try{
- let id=null
+ 
  user=await api('me')
 
  }catch(e){error(e)}
