@@ -47,3 +47,29 @@ with sync_playwright() as pw:
   assert p.evaluate('draft.items[0][1][0]')=='Santiago'
   assert not errors,errors
   print('OK',standalone)
+  counts=p.evaluate("""()=>{
+   const result={};let n=0
+   const original=ready
+   ready=(title,qs)=>{n=qs.length;if(new Set(qs).size!==n)throw Error('Repetición inesperada')}
+   section=1
+   for(let s of ['Biología','Química','Física','Historia','Competencia lectora','Matemáticas M1','Matemáticas M2']){
+    subject(s)
+    for(let i=-1;i<topics.length;i++){
+      const label=s+' · '+(topics[i]||'global')
+      const size=bank.filter(q=>q[0]===s&&(i<0||q[1]===topics[i])).length
+      if(size<800)throw Error(label)
+      result[label]=size
+      for(const length of [10,30,65]){
+        study(i);duration(length)
+        if(n!==length)throw Error(label)
+      }
+    }
+   }
+   for(let i of [0,1,2])for(let length of [10,15]){
+    prepareReto(i);duration(length)
+    if(n!==length)throw Error('Concurso incompleto')
+   }
+   ready=original
+   return result
+  }""")
+  print('PAES',len(counts)-7,'ejes','mínimo',min(counts.values()))

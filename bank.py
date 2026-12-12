@@ -47,6 +47,7 @@ for kind,title,year,author,actor,role,clue,hit in media:
         else:add(kind,title,question+' en «'+title+'»?',rec[idx],others)
 import exercises
 exercises.create(add)
+exercises.humanities(add)
 assert len(set((m,t,q,img) for m,t,q,_,_,img,_ in Q))==len(Q)
 assert sum(q[0]=='Reto' for q in Q)>=800
 print(len(Q),sum(q[0]=='Reto' for q in Q))
