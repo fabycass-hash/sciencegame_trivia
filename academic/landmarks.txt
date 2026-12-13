@@ -1,0 +1,9 @@
+Seno maxilar|Cabeza y cuello|Respiratorio|Cavidad neumática lateral a la cavidad nasal e inferior a la órbita.|Seno frontal;Seno esfenoidal;Celdillas mastoideas
+Globo ocular|Cabeza y cuello|Sensorial|Se encuentra en la órbita, anterior a la grasa retrobulbar y al nervio óptico.|Cristalino;Nervio óptico;Glándula lagrimal
+Encéfalo|Cabeza y cuello|Nervioso|El tejido encefálico ocupa el interior de la cavidad craneal, profundo a la calvaria.|Músculo temporal;Hueso parietal;Globo ocular
+Vértebra cervical|Dorso y columna|Óseo|El cuerpo queda por delante del conducto vertebral. Los forámenes transversos orientan al nivel cervical.|Vértebra torácica;Hueso hioides;Vértebra lumbar
+Cabeza humeral|Miembro superior|Óseo|La superficie redondeada proximal del húmero articula con la glenoides.|Glenoides;Acromion;Extremo lateral de la clavícula
+Tráquea|Cabeza y cuello|Respiratorio|La luz aérea central situada por delante del esófago permite reconocer la vía respiratoria.|Esófago;Arteria carótida común;Vena yugular interna
+Escápula|Miembro superior|Óseo|Hueso plano de la pared torácica posterior que se extiende lateralmente hacia la glenoides.|Clavícula;Húmero;Primera costilla
+Húmero|Miembro superior|Óseo|Es el único hueso largo del brazo, lateral a la caja torácica en este plano.|Radio;Ulna;Escápula
+Fémur|Miembro inferior|Óseo|El corte de la diáfisis muestra una cortical gruesa alrededor del canal medular del muslo.|Tibia;Fíbula;Rótula

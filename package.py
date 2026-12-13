@@ -9,7 +9,7 @@ def url(name,typ):
 html=(web/'offline.html').read_text().replace('<link rel="manifest" href="manifest.json">','').replace('<link rel="apple-touch-icon" href="icon.png">','')
 css=(web/'style.css').read_text().replace('font.woff2',url('font.woff2','font/woff2'))
 html=html.replace('<link rel="stylesheet" href="style.css">','<style>'+css+'</style>')
-for name in ['assets.js','data.js','pdf.js','create.js','volume.js','academic.js','app.js']:
+for name in ['assets.js','data.js','pdf.js','create.js','volume.js','academic.js','atlas-media.js','body.js','reader.js','app.js']:
  script=(web/name).read_text()
  if name=='app.js':
   script=script.replace("offline=location.protocol==='file:'||location.pathname.endsWith('offline.html')||!navigator.onLine","offline=true").replace("if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js')","")

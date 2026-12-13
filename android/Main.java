@@ -26,7 +26,7 @@ public class Main extends Activity {
     callback=cb;
     android.content.Intent intent=new android.content.Intent(android.content.Intent.ACTION_OPEN_DOCUMENT);
     intent.addCategory(android.content.Intent.CATEGORY_OPENABLE);
-    intent.setType("application/pdf");
+    intent.setType(params.getAcceptTypes().length>0 && params.getAcceptTypes()[0].startsWith("image/")?"image/*":"application/pdf");
     try{startActivityForResult(intent,7);}catch(Exception e){callback.onReceiveValue(null);callback=null;}
     return true;
    }

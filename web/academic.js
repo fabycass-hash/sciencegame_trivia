@@ -31,10 +31,17 @@ function cleanSession(qs){
 }
 function anatomy(){
  section=2;level=1
- page('Anatomía humana',`<p>Elige una modalidad de evaluación.</p><div class="list">
+ page('Anatomía humana',`<p>Estudia por región o sistema y practica la identificación de estructuras.</p>
+ <h3>Atlas y teoría</h3><div class="list">
+ ${row('Anatomía regional','atlas("region")','layers')}
+ ${row('Anatomía por sistemas','atlas("system")','layers')}
+ ${row('Terminología y movimientos','atlas("terms")','book-open')}
  ${row('Prueba teórica · Neuroanatomía','academic("Anatomía")','book-open')}
+ </div><h3>Reconocimiento visual</h3><div class="list">
+ ${row('Yincana por imagen, región o sistema','atlas("images")','layers')}
+ ${row('Mis láminas · PDF, fantomas y cortes','reader()','book-open')}
  ${row('Yincana · Resonancia magnética','stations()','layers')}</div>
- <h3>Anatomía general</h3><p>Selecciones breves por región, sistema y dificultad.</p>
+ <h3>Práctica por nivel</h3><p>Selecciones breves por región, sistema y dificultad.</p>
  <div class="list">${row('Anatomía topográfica','subject("Anatomía topográfica")')}${row('Anatomía sistémica','subject("Anatomía sistémica")')}</div>`)
 }
 let academicMode
@@ -68,6 +75,7 @@ function chartView({label,cats,values}){
  <small>Datos simulados para el ejercicio</small></figure>`
 }
 function visual(q){
+ if(q[5]?.file)return renderPlate(q[5])
  if(q[5]?.values && !Array.isArray(q[5]))return chartView(q[5])
  if(!q[5])return ''
  if(!Array.isArray(q[5]))return '<img class="flag" alt="Bandera por identificar" src="'+flags[q[5]]+'">'

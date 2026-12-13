@@ -118,3 +118,14 @@ summary{cursor:pointer}
 .plot svg{height:auto;width:min(100%,400px);display:block;margin:auto}
 .plot text{font-size:12px;text-anchor:middle;fill:var(--ink)}
 .plot small{color:var(--sub)}
+.plate{margin:12px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.plateframe{margin:auto;max-width:620px;display:grid;place-items:center;padding:10px}
+.plate svg{width:auto;height:auto;min-width:0;max-width:100%;max-height:370px;overflow:hidden}
+.plate figcaption{padding:7px 12px;color:var(--sub);font-size:13px;text-align:center;background:#f5f8f8}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:16px}
+.filters label,.filters select{display:block;min-width:0;width:100%}
+.filters select{margin-top:6px;background:white;color:#143e40;font:inherit;padding:12px;border:1px solid #b6cecc;border-radius:10px}
+#study,#cards,#readerNav{margin-top:24px}
+#surface{overflow:auto;max-height:70vh;background:#e6eeee}
+#surface canvas{display:block;width:100%;cursor:crosshair}
+#readerNav input{width:82px}

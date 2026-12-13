@@ -1,0 +1,126 @@
+#705|65 9 256 244|Dibujo|Perfil derecho del cráneo
+150 56|Parietal
+260 78|Frontal
+184 129|Temporal
+240 126|Esfenoides
+271 162|Cigomático
+282 231|Mandíbula
+301 177|Maxilar
+#718|35 22 66 104|Dibujo|Vértebra en vista superior
+86 39|Apófisis espinosa
+85 77|Foramen vertebral
+92 61|Lámina vertebral
+#721|41 24 68 186|Dibujo|Esternón aislado en vista anterior
+73 49|Manubrio
+73 112|Cuerpo del esternón
+73 197|Proceso xifoides
+#803|232 104 113 140|Dibujo|Escápula derecha en vista posterior
+341 122|Acromion
+281 146|Espina de la escápula
+#805|94 80 64 300|Dibujo|Antebrazo derecho en vista anterior
+112 241|Radio
+149 213|Ulna
+#807|65 75 272 193|Dibujo|Cintura pélvica en vista anterior
+113 130|Ilion
+200 142|Sacro
+167 234|Foramen obturado
+201 237|Sínfisis púbica
+#811|100 86 75 311|Dibujo|Pierna derecha en vista anterior
+141 205|Tibia
+115 240|Fíbula
+151 373|Maléolo medial
+#1106|15 20 142 210|Dibujo|Musculatura superficial de la cara
+63 79|Vientre frontal del occipitofrontal
+111 121|Orbicular del ojo
+86 185|Orbicular de la boca
+#1123|73 4 52 207|Dibujo|Región anterior de la pierna
+94 70|Tibial anterior
+#1123|216 4 61 207|Dibujo|Región posterior de la pierna
+237 116|Sóleo
+242 32|Gastrocnemio
+#2008|128 2 156 233|Dibujo|Corazón abierto en vista anterior
+141 59|Vena cava superior
+135 113|Atrio derecho
+146 205|Vena cava inferior
+172 54|Aorta ascendente
+197 83|Tronco pulmonar
+235 93|Atrio izquierdo
+261 204|Ventrículo izquierdo
+184 143|Ventrículo derecho
+215 178|Tabique interventricular
+#2303|111 8 155 258|Dibujo|Plano sagital de la vía aerodigestiva
+222 84|Cavidad nasal
+144 108|Nasofaringe
+146 160|Orofaringe
+141 207|Laringofaringe
+185 195|Epiglotis
+#2422|141 207 125 99|Dibujo|Región supramesocólica en vista anterior
+162 241|Hígado
+176 258|Vesícula biliar
+222 275|Páncreas
+#2610|162 1 174 213|Dibujo|Riñón en sección frontal
+321 116|Corteza renal
+284 94|Pirámide renal
+185 137|Uréter
+176 98|Arteria renal
+188 84|Vena renal
+239 113|Pelvis renal
+#502|115 1 192 311|Dibujo|Epidermis de piel gruesa
+201 34|Estrato córneo
+224 86|Estrato granuloso
+213 178|Estrato espinoso
+195 289|Dermis papilar
+#814|89 1 221 262|Radiografía|Proyección frontal de la mano
+192 143|Tercer metacarpiano
+248 159|Primer metacarpiano
+202 236|Radio
+160 246|Ulna
+#502ab|1 1 188 129|Corte histológico|Piel · microscopía óptica
+69 32|Epidermis
+54 86|Dermis
+#2207|21 31 174 96|Corte histológico|Ganglio linfático · microscopía óptica
+73 49|Corteza ganglionar
+116 48|Centro germinal
+#2418|159 201 143 78|Corte histológico|Intestino delgado · microscopía óptica
+257 242|Vellosidad intestinal
+#2605|259 121 138 107|Corte histológico|Vejiga de primate · microscopía óptica
+308 153|Urotelio
+368 193|Músculo detrusor
+#vh1740|80 35 120 130|TAC|Corte axial a nivel de la base craneal
+141 155|Occipital
+153 82|Seno maxilar
+#vh1780|81 32 116 148|TAC|Corte axial a nivel orbitario
+124 74|Globo ocular
+138 129|Encéfalo
+#vh1640|65 40 151 141|TAC|Corte axial del cuello
+143 123|Vértebra cervical
+#vh1590|3 71 272 115|TAC|Corte axial de la raíz del cuello
+81 121|Clavícula
+244 127|Cabeza humeral
+144 106|Tráquea
+#vh1555|1 71 278 113|TAC|Corte axial del cinturón escapular
+67 155|Escápula
+#vh1520|0 68 280 127|TAC|Corte axial del mediastino superior
+144 93|Manubrio
+251 128|Húmero
+115 120|Pulmón derecho
+#vh1300|20 37 237 171|TAC|Corte axial del abdomen
+149 143|Vértebra lumbar típica
+#vh1100|17 26 250 176|TAC|Corte axial de la pelvis superior
+146 140|Sacro
+88 128|Ilion
+#vh1010|42 65 196 133|TAC|Corte axial de ambas caderas
+95 128|Cabeza del fémur
+180 127|Acetábulo
+#vh975|20 63 243 144|TAC|Corte axial de la pelvis inferior
+146 110|Sínfisis púbica
+106 150|Isquion
+#vh735|14 58 246 140|TAC|Corte axial de los muslos
+79 125|Fémur
+#vh574|15 87 246 110|TAC|Corte axial de ambas rodillas
+68 107|Rótula
+#vh385|8 106 254 97|TAC|Corte axial de las piernas
+61 138|Tibia
+237 161|Fíbula
+#vh130|12 97 260 103|TAC|Corte axial de los retropiés
+50 167|Calcáneo

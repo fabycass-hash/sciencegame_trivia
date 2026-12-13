@@ -725,3 +725,46 @@ hereby granted, provided that the above copyright notice appear in all copies. T
 no representations about the suitability of this software for any purpose. It is provided “as is” without express or
 implied warranty. The authors are not responsible for any data loss, equipment damage, property loss, or injury to
 subjects or patients resulting from the use or misuse of this software package.
+
+Atlas de sabe · Imágenes recortadas, convertidas a WebP o PNG y señalizadas con fines educativos.
+OpenStax, Anatomy and Physiology 2e, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Micrografías © 2012 Regents of University of Michigan Medical School, vía OpenStax.
+Radiografía de mano adaptada de Trace Meek vía OpenStax.
+https://github.com/openstax/osbooks-anatomy-physiology/tree/5b6c7058d614d3a58f7f60a917974c2cbcc89085/media
+705_Lateral_View_of_Skull-01.jpg
+718_Vertebra.jpg
+721_Rib_Cage.jpg
+803_The_Scapula.jpg
+805_Ulna_and_Radius.jpg
+807_Pelvis.jpg
+811_Tibia_and_fibula.jpg
+1106_Front_and_Side_Views_of_the_Muscles_of_Facial_Expressions.jpg
+1123_Muscles_of_the_Leg_that_Move_the_Foot_and_Toes.jpg
+2008_Internal_Anatomy_of_the_HeartN.jpg
+2303_Anatomy_of_Nose-Pharynx-Mouth-Larynx.jpg
+2422_Accessory_Organs.jpg
+2610_The_Kidney.jpg
+502_Layers_of_epidermis.jpg
+814_Radiograph_of_Hand.jpg
+502ab_Thin_Skin_versus_Thick_Skin.jpg
+2207_Structure_and_Histology_of_a_Lymph_Node.jpg
+2418_Histology_Small_IntestinesN.jpg
+2605_The_Bladder.jpg
+Visible Human Male · University of Denver / National Library of Medicine.
+https://doi.org/10.56902/COB.vh.2022.2 · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+TAC axiales convertidas de DICOM a PNG sin metadatos, ajuste de ventana, recorte y marcadores.
+https://github.com/COMODO-research/Comodo_VisibleHuman.jl/tree/16c4976eed22b2490580d33c392d7bfd5cff29d2/VHM/DICOM
+#vh1740
+#vh1780
+#vh1640
+#vh1590
+#vh1555
+#vh1520
+#vh1300
+#vh1100
+#vh1010
+#vh975
+#vh735
+#vh574
+#vh385
+#vh130

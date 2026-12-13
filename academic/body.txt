@@ -1,0 +1,343 @@
+#Fundamentos|Terminología|Posición y relaciones|7
+Medial|Más cerca del plano medio del cuerpo|La nariz respecto de los ojos
+Lateral|Más lejos del plano medio|El radio respecto de la ulna en posición anatómica
+Proximal|Más cerca del origen de una extremidad|El codo respecto de la muñeca
+Distal|Más lejos del punto de unión de una extremidad al tronco|Las falanges respecto de los metacarpianos
+Anterior|Hacia la cara ventral del tronco|El esternón respecto del corazón
+Posterior|Hacia el dorso del tronco|El esófago respecto de la tráquea
+Superficial|A menor distancia de la superficie corporal|La piel respecto de la fascia muscular
+Profundo|A mayor distancia de la superficie corporal|El fémur respecto del tejido subcutáneo del muslo
+Superior|Hacia el extremo craneal en el tronco erguido|El tórax respecto del abdomen
+Inferior|Hacia el extremo caudal del tronco|La vejiga respecto de los riñones
+Ipsilateral|Situado en el mismo lado corporal que el referente|Rodilla y hombro derechos entre sí
+Contralateral|Situado al lado corporal opuesto al referente|Mano izquierda y pie derecho entre sí
+#Fundamentos|Terminología|Planos y cavidades|7
+Plano medio|Plano vertical que separa mitades derecha e izquierda simétricas de referencia|Corte sagital que recorre la línea media del cuerpo
+Plano parasagital|Plano vertical paralelo al plano medio pero desplazado de él|Corte vertical que divide en porciones derecha e izquierda desiguales
+Plano frontal|Divide el cuerpo en partes anterior y posterior|Sección coronal paralela a la frente
+Plano transversal|Divide el tronco erguido en porciones superior e inferior|Corte axial horizontal del abdomen a nivel del ombligo
+Plano oblicuo|Cruza el cuerpo en ángulo respecto de los planos cardinales|Reconstrucción inclinada para seguir el eje largo de un riñón
+Cavidad pericárdica|Espacio potencial entre las dos hojas del pericardio seroso|Acumulación de líquido alrededor del corazón dentro del saco seroso
+Cavidad pleural|Espacio potencial entre pleura visceral y parietal|Entrada de aire entre el pulmón y su revestimiento parietal
+Cavidad peritoneal|Espacio potencial entre las hojas serosas del abdomen y la pelvis|Distribución del líquido de una ascitis libre
+#Fundamentos|Terminología|Movimientos articulares|59
+Flexión del codo|Disminuye el ángulo entre brazo y antebrazo|Acercar la mano al hombro sin mover el brazo
+Extensión del codo|Aumenta el ángulo entre brazo y antebrazo|Enderezar el miembro superior desde un codo doblado
+Abducción del hombro|Aleja el brazo del plano medio en el plano frontal|Elevar lateralmente los brazos hasta la horizontal
+Aducción del hombro|Aproxima el brazo al tronco desde una posición lateral elevada|Descender lateralmente los brazos hasta los costados
+Pronación del antebrazo|El radio cruza por delante de la ulna|Girar la palma hacia abajo con el codo flexionado a 90° y pegado al tronco
+Supinación del antebrazo|Radio y ulna recuperan una disposición paralela|Girar la palma hacia arriba para sostener una bandeja
+Dorsiflexión|Acerca el dorso del pie a la cara anterior de la pierna|Elevar el antepié sin despegar el talón del suelo
+Flexión plantar|Aleja el dorso del pie de la cara anterior de la pierna|Elevar los talones para ponerse de puntillas
+Inversión|Orienta la planta del pie medialmente|Elevar el borde medial del pie para apoyar el lateral
+Eversión|Orienta la planta del pie lateralmente|Elevar el borde lateral del pie para apoyar el medial
+#Cabeza y cuello|Óseo|Cráneo y cara|44
+Frontal|Hueso impar que forma la frente y el techo de las órbitas|Aloja los senos situados sobre la raíz nasal
+Parietal|Hueso par de la bóveda entre las suturas coronal y lambdoidea|Se une a su homólogo en la sutura sagital
+Temporal|Hueso lateral que contiene la porción petrosa|Alberga la cavidad timpánica y el laberinto óseo
+Occipital|Hueso posterior que rodea el foramen magno|Sus cóndilos se articulan con el atlas
+Esfenoides|Hueso central de la base del cráneo con alas mayores y menores|La silla turca de su cuerpo aloja la hipófisis
+Etmoides|Hueso entre las órbitas con una lámina horizontal perforada|Permite el paso de los filetes del nervio olfatorio
+Cigomático|Forma el relieve de la mejilla y parte de la pared lateral orbitaria|Su proceso temporal participa en el arco cigomático
+Maxilar|Hueso par que sostiene la arcada dentaria superior|Su proceso palatino forma la parte anterior del paladar duro
+Mandíbula|Hueso móvil con cuerpo y dos ramas ascendentes|Su proceso condilar se articula con el temporal
+Hioides|Hueso en U suspendido entre la mandíbula y la laringe|Ofrece inserción muscular sin articular directamente con otro hueso
+#Cabeza y cuello|Muscular|Cara y cuello|75
+Orbicular del ojo|Fibras circulares alrededor de la abertura palpebral|Cierra los párpados durante el parpadeo
+Orbicular de la boca|Fibras alrededor del orificio oral|Cierra y protruye los labios al silbar
+Buccinador|Forma la pared muscular profunda de la mejilla|Mantiene el bolo entre las superficies masticatorias
+Masetero|Se extiende del arco cigomático a la cara lateral de la rama mandibular|Eleva la mandíbula con fuerza durante la mordida
+Temporal muscular|Músculo en abanico desde la fosa temporal al proceso coronoides|Sus fibras posteriores retraen la mandíbula
+Esternocleidomastoideo|Une manubrio y clavícula con la apófisis mastoides|La contracción unilateral rota la cara hacia el lado opuesto
+Milohioideo|Lámina muscular par del suelo de la boca|Eleva el suelo oral durante la deglución
+Vientre frontal del occipitofrontal|Se extiende desde la aponeurosis epicraneal a la piel de las cejas|Eleva las cejas y forma pliegues transversales en la frente
+#Cabeza y cuello|Respiratorio|Vía aérea superior|146
+Cavidad nasal|Espacio entre narinas y coanas con cornetes en la pared lateral|Acondiciona el aire inspirado y contiene la mucosa olfatoria
+Nasofaringe|Porción faríngea por encima del paladar blando|Recibe los orificios faríngeos de las trompas auditivas
+Orofaringe|Porción faríngea posterior a la cavidad oral|Comunica con la boca por el istmo de las fauces
+Laringofaringe|Porción faríngea situada detrás de la laringe|Se continúa inferiormente con el esófago
+Epiglotis|Lámina de cartílago elástico situada detrás de la lengua|Contribuye a proteger el ingreso laríngeo durante la deglución
+Cartílago tiroides|Dos láminas unidas anteriormente que forman la prominencia laríngea|Protege los pliegues vocales y les proporciona fijación anterior
+Cartílago cricoides|Anillo completo con lámina posterior por debajo del cartílago tiroides|Sostiene los aritenoides en sus carillas articulares superiores
+Pliegues vocales|Repliegues con ligamento vocal situados bajo los vestibulares|Su vibración genera el sonido laríngeo
+#Dorso y columna|Óseo|Columna vertebral|45
+Atlas|Primera vértebra cervical con arcos anterior y posterior sin cuerpo típico|Sus caras superiores reciben los cóndilos occipitales
+Axis|Segunda vértebra cervical caracterizada por un proceso odontoides|Proporciona el pivote de la rotación atlantoaxial
+Vértebra torácica típica|Presenta carillas costales en el cuerpo y en las apófisis transversas|Se articula con la cabeza y el tubérculo de las costillas correspondientes
+Vértebra lumbar típica|Cuerpo voluminoso y proceso espinoso corto y robusto sin carillas costales|Soporta las mayores cargas entre las vértebras móviles
+Sacro|Pieza triangular formada por cinco segmentos fusionados|Transmite el peso de la columna a ambos iliones
+Disco intervertebral|Estructura con anillo fibroso y núcleo pulposo entre cuerpos vecinos|Distribuye las fuerzas de compresión entre cuerpos vertebrales
+Apófisis espinosa|Proyección posterior media del arco vertebral|Constituye un relieve palpable de la línea media dorsal
+Pedículo vertebral|Puente óseo entre el cuerpo y el resto del arco|Sus escotaduras contribuyen a formar el foramen intervertebral
+Lámina vertebral|Placa entre la región de los procesos articulares y la base del proceso espinoso|Forma parte de la pared posterior del conducto vertebral
+Foramen vertebral|Abertura delimitada por el cuerpo y el arco de una vértebra|Su sucesión forma el conducto que contiene las meninges espinales
+#Dorso y columna|Muscular|Estabilización axial|75
+Trapecio|Músculo superficial romboidal desde occipital y columna hasta cintura escapular|Sus fibras superiores elevan la escápula y las inferiores la deprimen
+Dorsal ancho|Lámina muscular posterior amplia que termina en el surco intertubercular humeral|Extiende, aduce y rota medialmente el brazo al trepar
+Romboides mayor|Se extiende desde procesos espinosos torácicos hasta el borde medial escapular bajo la espina|Retrae la escápula y orienta su cavidad glenoidea inferiormente
+Elevador de la escápula|Une procesos transversos cervicales altos con el ángulo superior escapular|Eleva el ángulo superior de la escápula
+Iliocostal|Columna más lateral del erector de la columna|Se fija sucesivamente en los ángulos costales
+Longísimo|Columna intermedia del erector de la columna|Su porción cefálica alcanza la mastoides desde procesos transversos
+Espinoso|Columna más medial del erector de la columna|Conecta principalmente procesos espinosos a lo largo del dorso
+Multífido|Pertenece al grupo transversoespinoso y es muy desarrollado en la región lumbar|Estabiliza segmentos con fascículos que abarcan de dos a cuatro vértebras
+#Tórax|Óseo|Caja torácica|46
+Manubrio|Porción superior ancha del esternón con escotadura yugular|Recibe la extremidad medial de las clavículas
+Cuerpo del esternón|Segmento largo entre el manubrio y la porción xifoidea|Recibe los cartílagos costales tercero a sexto directamente
+Proceso xifoides|Extremo inferior pequeño del esternón|Da inserción a la porción esternal del diafragma
+Ángulo esternal|Relieve palpable de la unión manubrioesternal|Permite localizar el segundo cartílago costal para contar costillas
+Costillas verdaderas|Primeros siete pares costales|Cada una alcanza el esternón por su propio cartílago
+Costillas vertebrocondrales|Pares octavo a décimo en la disposición típica|Llegan al esternón a través del cartílago de la costilla superior
+Costillas flotantes|Últimos dos pares sin unión anterior al esternón|Sus extremos anteriores quedan libres en la pared abdominal
+Surco costal|Canal de la cara interna próximo al borde inferior de una costilla típica|Aloja el paquete principal de vena, arteria y nervio intercostales
+#Tórax|Cardiovascular|Corazón y grandes vasos|125
+Atrio derecho|Cámara que recibe las venas cavas y el seno coronario|Entrega sangre a través de la válvula tricúspide
+Ventrículo derecho|Cámara que constituye la mayor parte de la cara esternocostal cardíaca|Impulsa sangre hacia el tronco pulmonar
+Atrio izquierdo|Cámara posterior que recibe habitualmente cuatro venas pulmonares|Se relaciona con el esófago y se vacía por la válvula mitral
+Ventrículo izquierdo|Cámara de pared más gruesa y formadora del ápex|Genera la presión de salida hacia la circulación sistémica
+Aorta ascendente|Gran vaso que emerge de la cámara ventricular izquierda antes del arco|Origina las arterias coronarias en su raíz
+Tronco pulmonar|Vaso anterior al origen de la aorta que sale del ventrículo derecho|Se divide en dos arterias para los pulmones
+Vena cava superior|Gran conducto venoso formado por ambas venas braquiocefálicas|Devuelve sangre de cabeza y miembros superiores al atrio derecho
+Vena cava inferior|Gran conducto venoso que cruza el centro tendinoso del diafragma|Devuelve sangre de abdomen, pelvis y miembros inferiores al corazón
+Tabique interventricular|Pared con una porción muscular y otra membranosa entre las cámaras de bombeo|Separa las cavidades ventriculares y conduce ramas del haz auriculoventricular
+Válvula mitral|Válvula auriculoventricular izquierda con dos valvas|Evita el reflujo sistólico al atrio izquierdo
+#Tórax|Respiratorio|Pulmones y pleuras|147
+Pulmón derecho|Pulmón con fisuras horizontal y oblicua en el patrón habitual|Tiene lóbulos superior, medio e inferior
+Pulmón izquierdo|Pulmón con incisura cardíaca y una fisura oblicua habitual|La língula pertenece a su lóbulo superior
+Bronquio principal derecho|Rama de la bifurcación traqueal más ancha, corta y vertical|Trayecto frecuente de cuerpos extraños aspirados en adultos
+Bronquio principal izquierdo|Rama bronquial que pasa inferior al arco aórtico|Se divide en dos bronquios lobares principales
+Pleura visceral|Hoja serosa íntimamente adherida a la superficie pulmonar|Penetra en las fisuras entre lóbulos
+Pleura parietal|Hoja serosa que reviste por dentro la pared costal|Su porción costal transmite dolor somático por nervios intercostales
+Hilio pulmonar|Área de la cara mediastínica donde entran y salen elementos de la raíz|Punto de reflexión entre las dos hojas pleurales
+Receso costodiafragmático|Fondo de saco entre pleura costal y diafragmática|Permite que el borde inferior pulmonar descienda en inspiración profunda
+#Abdomen|Digestivo|Tubo digestivo|158
+Estómago|Víscera entre el esófago abdominal y el duodeno con dos curvaturas|Su región pilórica regula el vaciamiento del quimo
+Duodeno|Primera porción del intestino delgado que rodea la cabeza pancreática|Recibe los conductos biliar y pancreático en su porción descendente habitual
+Yeyuno|Segmento móvil proximal del intestino delgado mesentérico|Presenta pliegues circulares prominentes y vasos rectos relativamente largos
+Íleon|Segmento distal que desemboca en el ciego|Su extremo terminal participa en la absorción de vitamina B12 y sales biliares
+Ciego|Fondo de saco del intestino grueso inferior a la entrada del íleon|Da origen al apéndice vermiforme
+Colon ascendente|Tramo del colon que asciende por el flanco derecho|Conecta el ciego con la flexura cólica derecha
+Colon transverso|Tramo suspendido por un mesocolon entre ambas flexuras cólicas|Cruza el abdomen entre las flexuras hepática y esplénica
+Colon descendente|Tramo que desciende por la pared abdominal posterior izquierda|Enlaza la flexura izquierda con el segmento sigmoide
+Colon sigmoide|Asa móvil en S con mesocolon propio en el cuadrante inferior izquierdo|Se continúa con el recto aproximadamente a nivel de S3
+#Abdomen|Digestivo|Vísceras y vías biliares|159
+Hígado|Gran glándula predominantemente subdiafragmática derecha|Produce la bilis que se recoge en conductos intrahepáticos
+Vesícula biliar|Saco en una fosa de la cara visceral hepática|Concentra y almacena bilis entre comidas
+Conducto cístico|Conducto que sale del cuello de la vesícula|Permite flujo de bilis hacia y desde la vesícula
+Conducto hepático común|Confluencia de los conductos hepáticos derecho e izquierdo|Se une al conducto cístico para formar el colédoco
+Colédoco|Conducto biliar distal que llega a la pared duodenal|Habitualmente confluye con el conducto pancreático principal en la ampolla hepatopancreática
+Páncreas|Glándula alargada posterior al estómago con cola hacia el bazo|Su porción exocrina aporta enzimas y bicarbonato al duodeno
+Vena porta hepática|Vaso formado usualmente detrás del cuello pancreático por las venas esplénica y mesentérica superior|Conduce al hígado sangre rica en nutrientes procedente del tubo digestivo
+Ligamento falciforme|Pliegue peritoneal entre hígado y pared anterior abdominal|Su borde libre contiene el ligamento redondo del hígado
+#Abdomen|Urinario|Riñón y excreción|172
+Corteza renal|Región periférica inmediatamente profunda a la cápsula fibrosa|Contiene los corpúsculos renales
+Pirámide renal|Masa cónica de la médula con base hacia la corteza|Contiene asas de nefrona y conductos colectores en disposición radial
+Papila renal|Vértice de una pirámide que protruye en un cáliz|Los orificios de sus conductos papilares vierten orina al cáliz menor
+Columna renal|Prolongación cortical entre dos pirámides|Acompaña a los vasos interlobares entre las pirámides
+Cáliz menor|Copa que rodea directamente una papila|Recibe orina de los conductos papilares antes de unirse a otros cálices pequeños
+Cáliz mayor|Conducto formado por varios cálices menores|Conduce la orina de un grupo de cálices menores a la pelvis renal
+Pelvis renal|Embudo colector situado dentro del seno renal|Se estrecha en la unión pieloureteral
+Uréter|Conducto muscular retroperitoneal desde el riñón hasta la vejiga|Desplaza orina por peristaltismo hacia la pelvis menor
+Arteria renal|Rama lateral de la aorta abdominal dirigida al hilio del riñón|Se divide en arterias segmentarias de distribución renal
+Vena renal|Vaso habitualmente más anterior del hilio renal|Drena directamente en la vena cava inferior
+#Pelvis y periné|Óseo|Pelvis ósea|51
+Ilion|Porción superior en abanico del coxal|Su cara medial contiene la fosa ilíaca
+Isquion|Porción posteroinferior del coxal|Su tuberosidad recibe el peso al sentarse
+Pubis|Porción anteromedial del coxal|Su cuerpo se articula con el del lado opuesto en la sínfisis
+Acetábulo|Cavidad lateral formada por los tres componentes del coxal|Su superficie semilunar recibe la cabeza del fémur
+Foramen obturado|Gran abertura delimitada por ramas del pubis y del isquion|Está cerrado en su mayor parte por la membrana obturatriz
+Espina isquiática|Saliente entre las incisuras ciáticas mayor y menor|Da fijación al ligamento sacroespinoso
+Cresta ilíaca|Margen superior curvo del ala del ilion|Permite estimar el nivel lumbar bajo mediante la línea intercristal
+Sínfisis púbica|Articulación cartilaginosa media de la pared anterior pélvica|Une ambos pubis por un disco fibrocartilaginoso
+Articulación sacroilíaca|Unión de las superficies auriculares sacra e ilíaca|Transfiere carga desde el esqueleto axial a la cintura pélvica
+#Pelvis y periné|Muscular|Suelo pélvico|76
+Puborrectal|Asa muscular en U que rodea por detrás la unión anorrectal|Mantiene el ángulo anorrectal para la continencia
+Pubococcígeo|Porción del elevador del ano desde el pubis hacia la región coccígea y el periné|Contribuye al soporte medial de las vísceras pélvicas
+Iliococcígeo|Porción delgada lateral del elevador del ano desde el arco tendinoso|Forma una lámina posterior que alcanza el rafe anococcígeo
+Coccígeo|Músculo entre espina isquiática y extremo inferior del sacro y cóccix|Completa el diafragma pélvico por detrás del elevador del ano
+Esfínter externo del ano|Músculo estriado dispuesto alrededor del conducto anal|Permite el cierre anal voluntario
+Esfínter externo de la uretra|Músculo estriado en el espacio perineal profundo relacionado con la uretra|Permite interrumpir voluntariamente el flujo urinario
+Bulboesponjoso|Músculo superficial que cubre el bulbo del pene o los bulbos del vestíbulo|Comprime el tejido eréctil del bulbo
+Isquiocavernoso|Fibras superficiales sobre los pilares de los cuerpos cavernosos|Reduce el retorno venoso al comprimir los pilares en la erección
+#Pelvis y periné|Reproductor|Órganos reproductores femeninos|188
+Ovario|Gónada par unida al ligamento ancho por el mesovario|Produce ovocitos y contiene los folículos en la corteza
+Infundíbulo tubárico|Extremo lateral de la trompa provisto de fimbrias|Capta el ovocito liberado hacia la cavidad peritoneal
+Ampolla tubárica|Porción más larga y dilatada de la trompa entre infundíbulo e istmo|Lugar más frecuente de fecundación tubárica
+Istmo tubárico|Segmento estrecho de la trompa medial a la ampolla|Se continúa con el trayecto intramural uterino de la trompa
+Endometrio|Revestimiento mucoso de la cavidad uterina|Su capa funcional se desprende en la menstruación
+Miometrio|Capa gruesa de músculo liso de la pared uterina|Genera las contracciones expulsivas del parto
+Cuello uterino|Porción inferior uterina que protruye en la vagina|Su canal comunica la cavidad uterina y la vaginal
+Vagina|Conducto fibromuscular entre vejiga y recto|Rodea al cuello uterino formando los fondos de saco vaginales
+#Pelvis y periné|Reproductor|Órganos reproductores masculinos|187
+Testículo|Gónada alojada en el escroto y rodeada por túnica albugínea|Contiene túbulos seminíferos donde ocurre la espermatogénesis
+Epidídimo|Conducto muy plegado en el borde posterior testicular|Permite maduración funcional y almacenamiento de espermatozoides
+Conducto deferente|Conducto de pared muscular gruesa que asciende en el cordón espermático|Transporta espermatozoides desde la cola del epidídimo
+Vesícula seminal|Glándula par posterior a la vejiga y superior a la próstata|Aporta una secreción rica en fructosa al semen
+Conducto eyaculador|Conducto formado por la unión del deferente y el conducto de la vesícula seminal|Desemboca en la uretra prostática después de cruzar la próstata
+Próstata|Glándula impar inferior al cuello vesical que rodea la uretra proximal|Su crecimiento periuretral puede dificultar el vaciamiento vesical
+Glándula bulbouretral|Glándula par pequeña del espacio perineal profundo|Vierte secreción mucosa preeyaculatoria en la uretra esponjosa
+Cuerpo esponjoso|Columna eréctil única que rodea la uretra peneana|Se expande distalmente formando el glande
+#Miembro superior|Óseo|Cintura y brazo|49,50
+Clavícula|Hueso en S entre manubrio y acromion|Forma el único enlace óseo directo del miembro superior con el esqueleto axial
+Acromion|Continuación lateral de la espina escapular|Forma la articulación lateral de la clavícula
+Apófisis coracoides|Proyección anterior de la escápula en forma de gancho|Recibe la inserción del pectoral menor
+Cavidad glenoidea|Depresión poco profunda del ángulo lateral escapular|Recibe la cabeza humeral
+Espina de la escápula|Cresta transversal oblicua de la cara posterior escapular|Separa las fosas supraespinosa e infraespinosa
+Fosa subescapular|Amplia concavidad en la cara costal escapular|Da origen al músculo subescapular
+Cuello quirúrgico del húmero|Zona estrecha distal a los tubérculos humerales|Una fractura aquí puede lesionar el nervio axilar
+Surco del nervio radial|Depresión oblicua posterior de la diáfisis humeral|Acompaña al trayecto de la arteria profunda del brazo
+Epicóndilo medial|Prominencia distal del húmero situada por encima de la tróclea medialmente|El nervio ulnar pasa por su cara posterior
+#Miembro superior|Óseo|Antebrazo y mano|50
+Radio|Hueso lateral del antebrazo con cabeza discoidea proximal|Su extremo distal se articula directamente con escafoides y semilunar
+Ulna|Hueso medial del antebrazo con incisura troclear proximal|Forma con la tróclea humeral la principal bisagra del codo
+Olécranon|Prolongación proximal posterior de la ulna|Recibe el tendón del tríceps braquial
+Tuberosidad radial|Saliente medial del radio inferior a su cuello|Inserción del tendón distal del bíceps braquial
+Escafoides|Hueso lateral de la fila proximal del carpo bajo la tabaquera anatómica|Una fractura de su cintura puede comprometer el aporte vascular al polo proximal
+Semilunar|Hueso de la fila proximal entre escafoides y piramidal|Su cara distal cóncava recibe la cabeza del hueso grande
+Pisiforme|Pequeño sesamoideo palmar anterior al piramidal|Se encuentra incluido en el tendón del flexor ulnar del carpo
+Trapecio carpiano|Hueso más radial de la fila distal del carpo|Participa en la articulación en silla de montar del pulgar
+Primer metacarpiano|Hueso largo entre el trapecio y la falange proximal del pulgar|Su desplazamiento en la articulación basal permite la oposición
+#Miembro superior|Muscular|Hombro y codo|77
+Deltoides|Envuelve la articulación del hombro desde clavícula, acromion y espina escapular|Su porción media es un abductor potente tras el inicio de la elevación lateral
+Supraespinoso|Ocupa la fosa superior a la espina de la escápula|Inicia y asiste la abducción glenohumeral
+Infraespinoso|Músculo ancho en la fosa posterior inferior a la espina escapular|Rota lateralmente el brazo desde la faceta media del tubérculo mayor
+Redondo menor|Banda posterior situada entre infraespinoso y redondo mayor|Rotador lateral del manguito inervado por el nervio axilar
+Subescapular|Ocupa la superficie costal escapular y alcanza el tubérculo menor|Principal rotador medial del manguito
+Bíceps braquial|Músculo anterior con dos cabezas escapulares y terminación radial|Supina con fuerza el antebrazo al flexionar el codo
+Braquial|Músculo profundo al bíceps con inserción en la ulna|Flexiona el codo independientemente de la posición de pronosupinación
+Tríceps braquial|Tres cabezas posteriores que convergen en el olécranon|Extensor principal del codo
+#Miembro superior|Nervioso|Plexo braquial|89,77
+Nervio axilar|Cruza el espacio cuadrangular junto a la circunfleja humeral posterior|Su lesión debilita el deltoides y altera la sensibilidad lateral del hombro
+Nervio radial|Rodea la cara posterior del húmero en el surco radial|Una lesión diafisaria puede producir caída de la muñeca
+Nervio mediano|Atraviesa el túnel carpiano profundo al retináculo flexor|Su compresión distal altera la oposición y la sensibilidad palmar radial
+Nervio ulnar|Pasa posterior al epicóndilo medial y atraviesa el canal de Guyon|Su lesión debilita la separación y aproximación de los dedos por los interóseos
+Nervio musculocutáneo|Perfora típicamente el músculo coracobraquial|Inerva bíceps y braquial y se continúa como cutáneo lateral del antebrazo
+Nervio torácico largo|Desciende sobre la superficie del serrato anterior|Su lesión puede producir escápula alada al empujar contra la pared
+Nervio supraescapular|Discurre bajo el ligamento transverso superior de la escápula|Inerva supraespinoso e infraespinoso
+Nervio toracodorsal|Sigue los vasos toracodorsales en la pared posterior de la axila|Su lesión reduce la fuerza del dorsal ancho al trepar
+#Miembro inferior|Óseo|Muslo y pierna|52
+Cabeza del fémur|Extremo esférico medial proximal del fémur|Su fóvea recibe el ligamento de la cabeza femoral
+Trocánter mayor|Relieve proximal lateral palpable del fémur|Da inserción al glúteo medio
+Trocánter menor|Relieve posteromedial bajo el cuello femoral|Recibe el tendón del iliopsoas
+Línea áspera|Cresta longitudinal posterior de la diáfisis femoral|Recibe inserciones de varios aductores del muslo
+Rótula|Sesamoideo anterior a la rodilla|Aumenta el brazo de palanca del aparato extensor de la rodilla
+Tibia|Hueso medial robusto de la pierna|Transmite la mayor parte del peso desde el fémur al talus
+Fíbula|Hueso lateral delgado de la pierna|Su extremo distal forma el maléolo lateral
+Tuberosidad tibial|Prominencia anterior de la tibia proximal inferior a los cóndilos|Recibe el ligamento patelar
+Maléolo medial|Saliente distal medial de la tibia|Limita medialmente la mortaja del tobillo
+#Miembro inferior|Óseo|Arcos y huesos del pie|52
+Talus|Hueso tarsiano entre la mortaja del tobillo y el calcáneo|Recibe directamente la carga de la tibia y carece de inserciones musculares
+Calcáneo|Hueso posterior voluminoso que forma el talón|Su tuberosidad posterior recibe el tendón calcáneo
+Navicular del pie|Hueso medial entre cabeza del talus y tres cuneiformes|Su tuberosidad es una inserción principal del tibial posterior
+Cuboides|Hueso del tarso lateral entre calcáneo y metatarsianos cuarto y quinto|Su surco plantar sirve de polea al tendón fibular largo
+Cuneiforme medial|Hueso distal al navicular y proximal al primer metatarsiano|Participa en la inserción del tibial anterior junto con el primer metatarsiano
+Primer metatarsiano|Metatarsiano medial robusto alineado con el dedo gordo|Su cabeza se relaciona por la planta con dos sesamoideos típicos
+Quinto metatarsiano|Metatarsiano más lateral con tuberosidad basal prominente|Su base recibe el tendón del fibular corto
+Falange distal del hallux|Segmento óseo terminal del dedo gordo|Da inserción distal al flexor largo del dedo gordo
+#Miembro inferior|Muscular|Cadera y muslo|78
+Glúteo mayor|Músculo voluminoso superficial de la región glútea con fibras hacia el tracto iliotibial|Extiende con fuerza la cadera al levantarse desde sedestación
+Glúteo medio|Músculo en abanico desde la superficie lateral del ilion al trocánter mayor|Estabiliza la pelvis contralateral durante el apoyo unipodal
+Iliopsoas|Unión de ilíaco y psoas mayor por delante de la articulación coxal|Potente flexor de cadera con inserción en el trocánter menor
+Sartorio|Cruza en diagonal desde la espina ilíaca anterosuperior a la tibia medial|Combina flexión, abducción y rotación lateral de cadera con flexión de rodilla
+Recto femoral|Componente del cuádriceps originado en parte en la espina ilíaca anteroinferior|Flexiona la cadera además de extender la rodilla
+Aductor largo|Músculo triangular superficial medial que delimita el triángulo femoral|Aduce el muslo desde su origen púbico hasta la línea áspera
+Bíceps femoral|Isquiotibial lateral que llega a la cabeza fibular|Flexiona la rodilla y rota lateralmente la pierna flexionada
+Semitendinoso|Isquiotibial con largo tendón distal que alcanza la pata de ganso|Contribuye a la rotación medial de la pierna desde la cara anteromedial tibial
+#Miembro inferior|Muscular|Pierna y tobillo|78
+Tibial anterior|Compartimento anterior con tendón hacia cuneiforme medial y primer metatarsiano|Dorsiflexiona e invierte el pie
+Extensor largo del dedo gordo|Entre tibial anterior y extensor largo de los dedos en la región anterior|Extiende la falange distal del primer dedo
+Extensor largo de los dedos|Músculo anterior que se divide en cuatro tendones dorsales|Extiende los dedos segundo a quinto y ayuda a la dorsiflexión
+Fibular largo|Su tendón cruza la planta desde el cuboides hasta el primer radio|Eversión del pie con soporte dinámico del arco transverso
+Gastrocnemio|Dos cabezas desde la región de los cóndilos femorales|Realiza flexión plantar y también flexiona la rodilla
+Sóleo|Profundo al gastrocnemio con origen tibial y fibular|Mantiene la flexión plantar con la rodilla flexionada sin cruzarla
+Tibial posterior|Compartimento posterior profundo con tendón hacia la tuberosidad navicular|Invierte y flexiona plantarmente el pie sosteniendo el arco medial
+Flexor largo del dedo gordo|Músculo posterior profundo de origen predominantemente fibular|Flexiona la falange distal del hallux durante el impulso
+#Miembro inferior|Nervioso|Plexos lumbar y sacro|89,78
+Nervio femoral|Pasa bajo el ligamento inguinal lateral a la arteria femoral|Su lesión reduce la extensión activa de la rodilla y el reflejo patelar
+Nervio obturador|Sale de la pelvis por el conducto obturador|Inerva la mayoría de los aductores del muslo
+Nervio glúteo superior|Abandona la pelvis por encima del piriforme|Su lesión debilita la abducción de cadera y puede causar signo de Trendelenburg
+Nervio glúteo inferior|Pasa bajo el piriforme hacia la cara profunda del glúteo mayor|Su lesión dificulta extender la cadera al subir escaleras
+Nervio ciático|Tronco grande de la región glútea hacia el compartimento posterior del muslo|Contiene los componentes tibial y fibular común antes de dividirse
+Nervio fibular común|Contornea el cuello de la fíbula|Su lesión alta combina pie caído con debilidad de la eversión
+Nervio tibial|Cruza la fosa poplítea y pasa detrás del maléolo medial|Su lesión proximal debilita la flexión plantar y afecta la sensibilidad de la planta
+Nervio safeno|Rama sensitiva del femoral que pasa por el conducto aductor|Recoge sensibilidad de la cara medial de la pierna sin inervar músculos
+#Cabeza y cuello|Endocrino|Eje hipotálamo-hipofisario y tiroides|108,109,110,112
+Hipotálamo|Región diencefálica situada bajo el surco hipotalámico|Sus neuronas magnocelulares sintetizan vasopresina y oxitocina
+Adenohipófisis|Porción glandular anterior de la hipófisis|Contiene células que secretan TSH, ACTH y hormona del crecimiento
+Neurohipófisis|Porción posterior de la hipófisis de origen neural|Libera al torrente sanguíneo neuropéptidos sintetizados en el hipotálamo
+Infundíbulo hipofisario|Tallo que une hipotálamo e hipófisis|Conduce axones neurosecretores hacia la porción posterior de la hipófisis
+Glándula pineal|Estructura del epitálamo unida al techo posterior del tercer ventrículo|Participa en la regulación circadiana mediante melatonina
+Folículo tiroideo|Unidad esférica con coloide en el centro|Su epitelio sintetiza precursores de T3 y T4
+Células parafoliculares|Población de células C de la glándula tiroides|Secreta calcitonina
+Glándulas paratiroides|Pequeñas glándulas usualmente situadas en la cara posterior tiroidea|Liberan PTH ante concentraciones bajas de calcio ionizado
+#Abdomen|Cardiovascular|Ramas de la aorta abdominal|135
+Tronco celíaco|Primer gran tronco visceral impar bajo el diafragma|Da lugar típicamente a las arterias gástrica izquierda, esplénica y hepática común
+Arteria mesentérica superior|Nace inferior al tronco celíaco y cruza anterior a la porción horizontal del duodeno|Irriga gran parte del intestino medio, incluido el yeyuno
+Arteria mesentérica inferior|Rama impar anterior que suele originarse a nivel de L3|Origina la cólica izquierda, sigmoideas y rectal superior
+Arteria renal derecha|Rama lateral que pasa detrás de la vena cava inferior hacia la región renal|Alcanza el hilio del riñón situado habitualmente más bajo
+Arteria esplénica|Rama tortuosa en el margen superior pancreático que se dirige al hipocondrio izquierdo|Irriga el bazo y origina vasos gástricos cortos
+Arteria gástrica izquierda|Rama celíaca que asciende hacia el cardias|Recorre la curvatura menor y emite ramas esofágicas
+Arteria hepática común|Rama del tronco celíaco que se dirige hacia la derecha sobre el páncreas|Emite la gastroduodenal antes de continuar como hepática propia
+Arteria ilíaca común|Rama terminal par de la aorta abdominal a nivel aproximado de L4|Se divide en ilíacas interna y externa
+#Tórax|Linfático|Drenaje central y órganos linfoides|138
+Conducto torácico|Gran colector linfático que atraviesa el hiato aórtico|Entrega linfa de ambos miembros inferiores al ángulo venoso izquierdo
+Conducto linfático derecho|Colector corto que termina típicamente en el ángulo venoso derecho|Drena el cuadrante superior derecho del cuerpo en el patrón clásico
+Timo|Órgano bilobulado anterior a los grandes vasos del mediastino superior|Permite la maduración y selección de linfocitos T
+Ganglios paraesternales|Cadena que acompaña a los vasos torácicos internos|Recibe drenaje de la región medial de la mama
+Ganglios axilares pectorales|Grupo de la pared anterior de la axila junto a los vasos torácicos laterales|Recibe gran parte del drenaje de los cuadrantes laterales mamarios
+Ganglios broncopulmonares|Grupo linfático situado en el hilio pulmonar|Recibe linfa de los plexos pulmonares superficial y profundo antes de las estaciones traqueobronquiales
+Ganglios traqueobronquiales inferiores|Conjunto nodal inferior a la bifurcación traqueal|Corresponde a la estación subcarinal del drenaje pulmonar
+Tronco subclavio|Colector formado a partir de eferentes de la región axilar apical|Transporta linfa del miembro superior hacia la desembocadura cervical
+#Fundamentos|Tegumentario|Piel y anexos|30,31
+Estrato basal|Hilera más profunda de la epidermis junto a la membrana basal|Contiene queratinocitos proliferativos que renuevan la epidermis
+Estrato espinoso|Capa de queratinocitos unidos por puentes intercelulares aparentes|Destacan sus múltiples uniones desmosómicas entre células poligonales
+Estrato granuloso|Capa con gránulos de queratohialina por encima de la región espinosa|Participa en la transición hacia la cornificación y la barrera lipídica
+Estrato lúcido|Franja translúcida entre granuloso y córneo de la piel gruesa|Permite distinguir en un corte apropiado la piel de palmas y plantas de la piel fina
+Estrato córneo|Capa epidérmica superficial de células anucleadas queratinizadas|Ofrece resistencia al desgaste mediante corneocitos que se descaman
+Dermis papilar|Tejido conjuntivo laxo inmediatamente profundo a la epidermis|Forma proyecciones con asas capilares que nutren al epitelio avascular
+Dermis reticular|Capa profunda dérmica de tejido conectivo denso irregular|Sus haces de colágeno entrecruzados soportan tracción en varias direcciones
+Hipodermis|Plano subcutáneo adiposo profundo a la dermis|Amortigua impactos y facilita desplazamiento de la piel sobre planos profundos
+#Miembro superior|Óseo|Dedos y metacarpo|50
+Segundo metacarpiano|Hueso largo palmar alineado con el índice|Su base se articula sobre todo con el trapezoide
+Tercer metacarpiano|Hueso largo central de la palma alineado con el dedo medio|Tiene una apófisis estiloides característica en la base y articula con el grande
+Cuarto metacarpiano|Metacarpiano del dedo anular|Su base suele contactar con grande y ganchoso
+Quinto metacarpiano|Metacarpiano del meñique en el borde ulnar de la palma|La fractura de su cuello se conoce como fractura del boxeador
+Falange proximal del índice|Primer segmento óseo del índice distal a la cabeza del segundo metacarpiano|Su base recibe la cabeza metacarpiana del segundo radio
+Falange distal del pulgar|Elemento óseo terminal del primer dedo de la mano|Recibe la inserción del flexor largo del pulgar
+Falange media del meñique|Segmento entre las dos articulaciones interfalángicas del quinto dedo de la mano|Sus lados reciben las dos lengüetas del flexor superficial de ese dedo
+Hueso grande|Hueso central de la fila distal del carpo|Su cabeza proximal se articula con el semilunar y su base con el tercer metacarpiano
+#Fundamentos|Tegumentario|Histología de superficie|30,31,91
+Epidermis|Epitelio plano estratificado queratinizado de la superficie corporal|Capa avascular de la piel que contiene queratinocitos y melanocitos
+Dermis|Conjuntivo vascular entre la epidermis y la hipodermis|Sostiene y nutre por difusión el epitelio cutáneo
+Glándula sebácea|Glándula alveolar habitualmente asociada a un folículo piloso|Descarga sebo por secreción holocrina
+Glándula sudorípara ecrina|Glándula tubular enrollada que abre directamente a la superficie|Contribuye a la termorregulación por evaporación
+Folículo piloso|Invaginación epitelial que rodea la raíz del pelo|Contiene la matriz germinativa que produce el tallo piloso
+Músculo erector del pelo|Haz de músculo liso entre folículo piloso y dermis superficial|Su contracción origina piloerección
+Corpúsculo lamelar|Terminación nerviosa encapsulada con láminas concéntricas profundas|Detecta vibraciones de frecuencia alta
+Corpúsculo táctil|Receptor encapsulado alargado en papilas dérmicas de piel glabra|Detecta tacto ligero dinámico de baja frecuencia
+#Pelvis y periné|Urinario|Vejiga y salida urinaria|171
+Urotelio|Epitelio estratificado de transición de la mucosa urinaria|Presenta células superficiales en paraguas y se adapta a la distensión
+Músculo detrusor|Haces entrelazados de músculo liso que forman la pared muscular vesical|Se contrae durante el vaciamiento de la vejiga
+Trígono vesical|Área lisa entre los dos orificios ureterales y el orificio uretral interno|Mantiene la mucosa relativamente fija cuando el resto forma pliegues
+Cuello vesical|Región inferior estrecha de la vejiga en torno al inicio uretral|En el varón se relaciona directamente con la base de la próstata
+Orificio ureteral|Una de las dos aberturas superolaterales del trígono|Permite la entrada de orina procedente del tracto urinario superior
+Orificio uretral interno|Abertura única en el vértice inferior del trígono|Permite la salida de la orina vesical hacia la uretra
+Uretra prostática|Tramo de la uretra masculina dentro de la próstata|Recibe los conductos eyaculadores
+Uretra esponjosa|Porción más larga de la uretra masculina contenida en tejido eréctil|Se ensancha en la fosa navicular dentro del glande
+#Abdomen|Digestivo|Histología digestiva|158
+Vellosidad intestinal|Prolongación digitiforme de la mucosa con un eje de lámina propia|Contiene un vaso quilífero central para el transporte de lípidos
+Cripta intestinal|Invaginación tubular de la mucosa entre las bases de las vellosidades|Alberga las células madre de renovación epitelial intestinal
+Microvellosidad|Evaginación apical individual del enterocito rica en actina|En conjunto forma el borde en cepillo sin un eje conjuntivo
+Pliegue circular|Relieve macroscópico formado por mucosa y submucosa del intestino delgado|Retarda el avance del quimo mediante crestas transversales
+Enterocito|Célula cilíndrica absortiva con borde estriado del intestino|Procesa lípidos y libera quilomicrones por su región basal
+Célula caliciforme|Célula epitelial con polo apical distendido por mucinógeno|Libera mucinas protectoras a la luz intestinal
+Glándula duodenal|Glándula compuesta de la submucosa del intestino delgado proximal|Secreta moco alcalino para proteger frente al quimo ácido
+Placa de Peyer|Agregado de nódulos linfoides especialmente prominente en el íleon|Participa en la vigilancia inmunitaria a través del epitelio asociado a folículos
+#Fundamentos|Linfático|Ganglio linfático|138
+Corteza ganglionar|Región periférica externa del ganglio con nódulos linfoides|Alberga folículos predominantemente de linfocitos B
+Centro germinal|Zona clara central de un folículo linfoide secundario|Lugar de proliferación y selección de linfocitos B activados
+Paracorteza|Región entre corteza folicular y médula ganglionar|Rica en linfocitos T y vénulas de endotelio alto
+Médula ganglionar|Región profunda del ganglio formada por cordones y senos|Sus cordones contienen plasmocitos y macrófagos
+Cápsula ganglionar|Cubierta externa de tejido conectivo del ganglio|Emite prolongaciones conjuntivas hacia el interior de este órgano
+Seno subcapsular|Espacio linfático inmediatamente profundo a la cápsula ganglionar|Recibe en primer lugar la linfa de los vasos aferentes
+Vaso linfático aferente|Conducto que penetra por la superficie convexa del ganglio|Conduce linfa desde tejidos periféricos hacia el seno marginal
+Vaso linfático eferente|Conducto que abandona el ganglio por su hilio|Transporta linfa filtrada hacia el siguiente nivel de drenaje

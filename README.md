@@ -36,3 +36,10 @@ Las variantes calculadas son ejercicios distintos sobre las mismas fórmulas. No
 ## Revisión académica
 
 [Descargar el banco para revisión](dist/sabe-banco.csv). Las columnas A a D aparecen en orden reproducible para revisar cada clave. La aplicación baraja las opciones en cada intento. Regenera con `python academic/export.py` después de construir el banco.
+
+## Atlas 0.4
+El atlas añade 307 fichas distribuidas en siete regiones y fundamentos de terminología. Cada ficha se evalúa desde tres relaciones, con 921 ejercicios en total. La yincana reúne 57 estaciones de dibujo, 24 de TAC, 18 de RM cerebral, siete de histología y cuatro de radiografía. Los filtros se aplican sucesivamente sobre las combinaciones disponibles. Fuentes, adaptaciones y licencias en web/licenses.txt. El atlas no incluye imágenes de Netter.
+
+En Anatomía → Mis láminas abre un PDF o una fotografía de tu dispositivo. Toca una estructura, introduce su nombre y pulsa Repasar marcas para practicar. Puedes combinar páginas de un mismo PDF. Las marcas se descartan al cambiar de archivo o salir del visor. El visor lee el PDF por bloques y es independiente del generador de preguntas de cuatro páginas.
+
+Para regenerar el banco y los paquetes ejecuta python bank.py, python academic/export.py y python package.py. Los recursos visuales están incluidos en web/atlas-media.js. Para reconstruir web/pdf.js instala pdfjs-dist 4.10.38 y esbuild y ejecuta npx esbuild pdfentry.js --bundle --format=iife --minify --platform=browser --outfile=web/pdf.js. Para probar ejecuta python -m http.server 3000 --directory web y, en otra terminal con Playwright y Chromium, python test.py.

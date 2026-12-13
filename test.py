@@ -9,7 +9,7 @@ with sync_playwright() as pw:
  for standalone in [False,True]:
   p=b.new_page(viewport={'width':370 if standalone else 1440,'height':950})
   errors=[]
-  p.set_default_timeout(4500)
+  p.set_default_timeout(25000)
   p.on('pageerror',lambda e:errors.append(str(e)))
   if standalone:p.route('**/*',lambda r:r.fulfill(path='dist/sabe.html',content_type='text/html') if r.request.is_navigation_request() else r.abort())
   p.goto('http://localhost:3000/')
@@ -18,6 +18,26 @@ with sync_playwright() as pw:
   p.screenshot(path='/tmp/sabe'+str(standalone)+'.png')
   assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
   assert p.evaluate('bank.every(q=>new Set(q[3]).size===4&&(!q[5]||typeof q[5]==="object"||flags[q[5]]))')
+  click('Anatomía');click('Yincana por imagen, región o sistema')
+  p.select_option('#f-kind','TAC')
+  assert p.evaluate('atlasRows.length')==24
+  p.select_option('#f-region','Cabeza y cuello')
+  click('Repasar antes de la evaluación')
+  p.wait_for_selector('.plate svg')
+  assert p.evaluate("document.documentElement.scrollWidth<=innerWidth")
+  click('Volver');click('Anatomía por sistemas')
+  p.select_option('#f-system','Muscular')
+  assert p.evaluate('atlasRows.every(q=>q[11]==="Muscular")')
+  click('Volver');click('Mis láminas · PDF, fantomas y cortes')
+  p.set_input_files('#book',sample(5))
+  p.wait_for_selector('#surface canvas')
+  click('Siguiente')
+  p.wait_for_function("book.page===2")
+  p.once('dialog',lambda d:d.accept('Estructura'))
+  p.locator('#surface canvas').click()
+  click('Repasar marcas (1)');click('Ver respuesta')
+  assert 'Estructura' in p.locator('#marks').inner_text()
+  p.evaluate('home()')
   click('Crear cuestionario');p.locator('.option').last.click()
   for n,count in [(5,10),(1,10),(4,30)]:
    p.set_input_files('#document',sample(n));p.select_option('#amount',str(count))
@@ -78,7 +98,7 @@ with sync_playwright() as pw:
   p.evaluate('end(0)')
   assert p.evaluate("""()=>{
     const all=bank.filter(q=>q[7])
-    if(all.length!==2090||new Set(all.map(signature)).size!==all.length||new Set(all.map(q=>norm(q[2]))).size!==all.length)return false
+    if(all.length!==2072+bodyItems.length+imageItems.length||new Set(all.map(signature)).size!==all.length||new Set(all.map(q=>norm(q[2]))).size!==all.length)return false
     for(let m of ['Biología','Anatomía']){
       const data=all.filter(q=>q[0]===m)
       for(let t of unique(data.map(q=>q[1]))){

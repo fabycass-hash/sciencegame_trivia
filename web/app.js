@@ -14,14 +14,14 @@ function local(action,p){
  if(player.day!==day){player.day=day;player.used=0}
  if(action==='start'){if(player.used>=2)throw Error('Has usado las dos trivias de hoy.');player.used++;player.last=p}
  if(action==='finish')player.history.unshift([player.last.title,p.score,p.count||player.last.total])
- if(action==='seen')player.seen=[...new Set([...(player.seen||[]).filter(k=>k!==p.id),p.id])].slice(-2100)
+ if(action==='seen')player.seen=[...new Set([...(player.seen||[]).filter(k=>k!==p.id),p.id])].slice(-4000)
  u[name]=player;localStorage.setItem('sabe',JSON.stringify(u));return player
 }
 async function api(action,p={}){return local(action,p)}
 function header(){
  $('header').innerHTML=`<nav>${btn('<span class="mark">'+icon('layers')+'</span><span>sa<em>be</em></span>','go(0)','logo')}<div class="tabs">${['Estudiar','Crear','Historial','Información'].map((s,i)=>btn(icon(['house','layers','history','book-open'][i])+s,'go('+i+')',route===i?'active':'')).join('')}</div>${user.name?btn('<b class="avatar">'+esc(user.name[0].toUpperCase())+'</b><span>'+esc(user.name)+'</span>'+icon('chevron-down'),'account()','account'):btn(offline?'Crear perfil':'Crear cuenta','newProfile()','primary')}</nav>`
 }
-function show(html){header();main.innerHTML=html;scrollTo(0,0)}
+function show(html){closeReader();header();main.innerHTML=html;scrollTo(0,0)}
 function go(i){
  pending=null
  if(game){popup('¿Finalizar la sesión?','La sesión ya cuenta para el límite diario.'+btn('Salir','end('+i+')','wide primary'));return}
@@ -33,7 +33,7 @@ function home(){
  show(`<div class="welcome spread"><div><div class="overline">Biblioteca académica</div><h1>Área de estudio</h1></div>
  ${btn(icon('clock-3')+Math.max(0,2-(user.used||0))+' de 2 sesiones disponibles hoy','account()','pill')}</div>
  <div class="subjects">
- ${btn('<div class="science-art"><img alt="" src="'+volume[0][2]+'"></div><span class="subtag">Ciencias de la salud</span><strong>Anatomía</strong><span class="caption">Prueba teórica y yincana con cortes de resonancia magnética.</span><span class="access">Ver modalidades '+icon('arrow-right')+'</span>','anatomy()','subject neuro')}
+ ${btn('<div class="science-art"><img alt="" src="'+volume[0][2]+'"></div><span class="subtag">Ciencias de la salud</span><strong>Anatomía</strong><span class="caption">Atlas regional, sistemas, terminología y yincana con imágenes.</span><span class="access">Ver modalidades '+icon('arrow-right')+'</span>','anatomy()','subject neuro')}
  ${btn('<div class="science-art">'+helix()+'</div><span class="subtag">Ciencias naturales</span><strong>Biología</strong><span class="caption">De la célula al ecosistema. Cuatro ejes de evaluación.</span><span class="access">Explorar temario '+icon('arrow-right')+'</span>','academic("Biología")','subject life')}</div>
  <div class="dashboard"><section><h2>Otras materias</h2><div class="others">${[['Preparación PAES','graduation-cap','category(1)'],['Derecho chileno','scale','category(3)'],['Cine y series','clapperboard','category(0)'],['Cultura general','globe','challenge()']].map(([s,k,f])=>row(s,f,k)).join('')}</div></section>
  <section><div class="spread"><h2>Mi progreso</h2>${btn('Historial '+icon('chevron-right'),'go(2)','link')}</div><div class="stats"><div><b>${h.length}</b><span>Sesiones</span></div><div><b>${hits}</b><span>Aciertos</span></div><div><b>${done?Math.round(hits/done*100)+' %':'—'}</b><span>Resultado</span></div></div></section></div>
@@ -72,12 +72,12 @@ function sources(){
  page('Acerca de sabe',`<p>Creado por Fabian R. Castro · Edición local</p>
  <h2>Privacidad y uso de datos</h2>
  <p>Usa un alias, sin nombre real ni correo. Esta edición guarda perfiles, historial, cupo diario y cuestionarios guardados en este navegador o dispositivo. No incorpora anuncios, analítica ni rastreo. No pide acceso a contactos, ubicación, cámara ni micrófono.</p>
- <p>Solo se lee el PDF que eliges. Se procesa en memoria sin enviarlo a un servidor. Al guardar una trivia se conservan fragmentos en las preguntas y respuestas. Evita información personal, confidencial o ajena. Cualquier persona con acceso al mismo navegador puede ver los datos locales. No hay sincronización ni cifrado propio.</p>
+ <p>Solo se leen los archivos que eliges. Las láminas personales y sus marcas se descartan al salir del visor. Se procesa en memoria sin enviarlo a un servidor. Al guardar una trivia se conservan fragmentos en las preguntas y respuestas. Evita información personal, confidencial o ajena. Cualquier persona con acceso al mismo navegador puede ver los datos locales. No hay sincronización ni cifrado propio.</p>
  <p>La web solicita archivos al proveedor de alojamiento, que puede recibir la IP y datos técnicos de conexión. El archivo descargado y la APK permiten jugar sin red. Puedes eliminar la información desde el perfil o limpiar los datos del sitio. Los perfiles gratuitos tienen dos partidas al día. Esta edición no realiza cobros.</p>
  ${btn('Borrar los datos de sabe','erase()','soft')}
  <h2>Uso y contenido</h2><p>Para aprendizaje y entretenimiento personal. Usa únicamente material que tengas derecho a procesar. Revisa las preguntas automáticas antes de jugar. Los puntos no tienen valor económico. Los ejercicios no sustituyen orientación profesional, jurídica o médica.</p>
  <h3>Banco local · ${bank.length.toLocaleString('es-CL')} preguntas</h3>
- <p>Anatomía y Biología incluyen 1.024 preguntas de asociación por disciplina a partir de 128 perfiles cada una, además de 12 casos clínicos y 12 ejercicios con gráficos. La yincana añade 18 estaciones sobre nueve cortes. En otros módulos existen variantes numéricas. Las duraciones se ajustan al contenido disponible sin rellenar sesiones con repeticiones.</p>
+ <p>Anatomía y Biología incluyen 1.024 preguntas de asociación por disciplina a partir de 128 perfiles cada una, además de 12 casos clínicos y 12 ejercicios con gráficos. El atlas añade ${bodyItems.length} ejercicios sobre ${bodyItems.length/3} conceptos. La yincana reúne ${imageItems.length} estaciones. Dibujos y micrografías de OpenStax, Anatomy and Physiology 2e. TAC de Visible Human Male, University of Denver / NLM, doi 10.56902/COB.vh.2022.2. Adaptaciones y marcadores bajo CC BY 4.0. Créditos en Licencias. En otros módulos existen variantes numéricas. Las duraciones se ajustan al contenido disponible sin rellenar sesiones con repeticiones.</p>
  <h3>Lecturas y material visual</h3><p>Rouvière y Delmas, Anatomía humana, 11.ª ed., tomo 4, sistema nervioso central. Las referencias de teoría indican páginas del PDF. Curtis, Biología (2008), introducción, pp. 2–12 del PDF. OpenStax, Biology 2e, capítulos indicados en cada corrección. Ejercicios originales de asociación, sin validación psicométrica ni revisión docente independiente.</p>
  <p>RM T1 de referencia ICBM 152 no lineal simétrica 2009a, MNI, McGill University, vía Nilearn 0.14.1. Cortes reconstruidos y señalización propia. No se incluyen láminas de IMAIOS ni copias de los libros.</p>
  <details><summary>Cobertura por tema</summary>${unique(bank.map(q=>q[0])).map(m=>'<h3>'+esc(m)+'</h3>'+unique(bank.filter(q=>q[0]===m).map(q=>q[1])).map(t=>'<div class="spread"><span>'+esc(t)+'</span><b>'+bank.filter(q=>q[0]===m&&q[1]===t).length+'</b></div>').join('')).join('')}</details>
@@ -135,9 +135,9 @@ function films(term){
 function film(i){choose(matches[i]?.[1]||'Cine y series',shuffle(bank.filter(q=>(i<0?matches:[matches[i]]).some(r=>r[1]===q[1]))))}
 let duration
 function choose(title,qs,reto=false,pool=[],long=false,custom=false){
- const scientific=!!qs[0]?.[7],station=qs[0]?.[0]==='Yincana'
+ const scientific=!!qs[0]?.[7],station=['Yincana','Lámina'].includes(qs[0]?.[0])
  if(!scientific&&!custom)qs=cleanSession(qs)
- const targets=station?[10,18]:qs.length===12&&scientific?[10,12]:reto?[10,15]:long?[10,30,65]:custom?[10,30]:[10]
+ const targets=station?unique([10,30,65,qs.length]):qs.length===12&&scientific?[10,12]:reto?[10,15]:long?[10,30,65]:custom?[10,30]:[10]
  const lengths=targets.filter(n=>n<=qs.length)
  if(!lengths.length&&qs.length&&!custom)lengths.push(qs.length)
  duration=n=>{
