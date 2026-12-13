@@ -129,3 +129,4 @@ summary{cursor:pointer}
 #surface{overflow:auto;max-height:70vh;background:#e6eeee}
 #surface canvas{display:block;width:100%;cursor:crosshair}
 #readerNav input{width:82px}
+#netView canvas{max-width:100%;height:auto}#netView .plateframe canvas{max-height:46vh;width:auto;object-fit:contain}#netView{scroll-margin-top:80px}#netView details{margin-bottom:16px}#netFile{max-width:100%}
