@@ -43,3 +43,11 @@ El atlas añade 307 fichas distribuidas en siete regiones y fundamentos de termi
 En Anatomía → Mis láminas abre un PDF o una fotografía de tu dispositivo. Toca una estructura, introduce su nombre y pulsa Repasar marcas para practicar. Puedes combinar páginas de un mismo PDF. Las marcas se descartan al cambiar de archivo o salir del visor. El visor lee el PDF por bloques y es independiente del generador de preguntas de cuatro páginas.
 
 Para regenerar el banco y los paquetes ejecuta python bank.py, python academic/export.py y python package.py. Los recursos visuales están incluidos en web/atlas-media.js. Para reconstruir web/pdf.js instala pdfjs-dist 4.10.38 y esbuild y ejecuta npx esbuild pdfentry.js --bundle --format=iife --minify --platform=browser --outfile=web/pdf.js. Para probar ejecuta python -m http.server 3000 --directory web y, en otra terminal con Playwright y Chromium, python test.py.
+
+## Anatomía patológica 0.5
+
+En Anatomía → Anatomía patológica · Netter hay 65 preguntas originales con cuatro alternativas y referencias de lectura a páginas del PDF de Buja y Krueger. Cada área tiene 13 preguntas. La evaluación integrada ofrece 10, 30 o 65.
+
+La yincana guiada incluye 15 estaciones de repaso, separadas del banco CSV y sin consumo de sesiones. Selecciona tu copia original de anatomia-patologica-netter.pdf de 541 páginas. El navegador valida localmente su huella SHA-256 antes de aplicar los encuadres de esta edición. Un PDF recomprimido, modificado o de otra edición requiere el visor manual Mis láminas. Las imágenes del libro no se distribuyen con la aplicación. La copia consultada contiene páginas ocultas y solo se han seleccionado temas con material visible. Las referencias son lecturas relacionadas y no constituyen una validación clínica independiente.
+
+Para comprobar los encuadres, navegación y puntuación con el libro disponible en el equipo de prueba, ejecuta python test_pathology.py /ruta/al/archivo.pdf con el servidor local activo.

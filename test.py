@@ -18,6 +18,14 @@ with sync_playwright() as pw:
   p.screenshot(path='/tmp/sabe'+str(standalone)+'.png')
   assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
   assert p.evaluate('bank.every(q=>new Set(q[3]).size===4&&(!q[5]||typeof q[5]==="object"||flags[q[5]]))')
+  click('Anatomía');click('Anatomía patológica · Netter')
+  assert p.evaluate("pathologyCases.length===65 && netterStations.every(r=>new Set(r.slice(5,9)).size===4)")
+  click('Evaluación integrada · 10, 30 o 65')
+  assert '65 preguntas' in p.locator('dialog').inner_text()
+  p.evaluate('modal.close();modal.replaceChildren()')
+  p.set_input_files('#netFile',sample(1))
+  p.wait_for_function("document.querySelector('#netStatus').innerText.includes('No se pudo')")
+  p.evaluate('home()')
   click('Anatomía');click('Yincana por imagen, región o sistema')
   p.select_option('#f-kind','TAC')
   assert p.evaluate('atlasRows.length')==24
@@ -48,7 +56,7 @@ with sync_playwright() as pw:
     continue
    assert p.locator('.list .option').count()==count,p.locator('main').inner_text()[:400]
    if n==1:p.evaluate('documentPage()')
-  click('Guardar');p.evaluate('modal.close()');click('Iniciar');click('Completa · 30 preguntas')
+  click('Guardar');p.evaluate('modal.close();modal.replaceChildren()');click('Iniciar');click('Completa · 30 preguntas')
   p.fill('[name=nickname]','jugador');click('Continuar');click('Comenzar')
   assert p.evaluate('game.qs.length')==30
   p.evaluate('end(0)');click('Cultura general');p.locator('.option').first.click()
@@ -98,7 +106,7 @@ with sync_playwright() as pw:
   p.evaluate('end(0)')
   assert p.evaluate("""()=>{
     const all=bank.filter(q=>q[7])
-    if(all.length!==2072+bodyItems.length+imageItems.length||new Set(all.map(signature)).size!==all.length||new Set(all.map(q=>norm(q[2]))).size!==all.length)return false
+    if(all.length!==2137+bodyItems.length+imageItems.length||new Set(all.map(signature)).size!==all.length||new Set(all.map(q=>norm(q[2]))).size!==all.length)return false
     for(let m of ['Biología','Anatomía']){
       const data=all.filter(q=>q[0]===m)
       for(let t of unique(data.map(q=>q[1]))){

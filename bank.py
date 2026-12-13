@@ -52,6 +52,8 @@ from academic.build import build
 Q=[q for q in Q if q[0]!="Biología"]+build()
 from academic.body import build_atlas
 Q+=build_atlas(Q)
+from academic.pathology import cases
+Q+=cases()
 assert len(set((m,t,q,str(img)) for m,t,q,_,_,img,*_ in Q))==len(Q)
 assert sum(q[0]=='Reto' for q in Q)>=800
 print(len(Q),sum(q[0]=='Reto' for q in Q))

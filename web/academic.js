@@ -36,6 +36,7 @@ function anatomy(){
  ${row('Anatomía regional','atlas("region")','layers')}
  ${row('Anatomía por sistemas','atlas("system")','layers')}
  ${row('Terminología y movimientos','atlas("terms")','book-open')}
+ ${row('Anatomía patológica · Netter','pathology()','book-open')}
  ${row('Prueba teórica · Neuroanatomía','academic("Anatomía")','book-open')}
  </div><h3>Reconocimiento visual</h3><div class="list">
  ${row('Yincana por imagen, región o sistema','atlas("images")','layers')}

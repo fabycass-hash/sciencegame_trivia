@@ -78,7 +78,7 @@ function sources(){
  <h2>Uso y contenido</h2><p>Para aprendizaje y entretenimiento personal. Usa únicamente material que tengas derecho a procesar. Revisa las preguntas automáticas antes de jugar. Los puntos no tienen valor económico. Los ejercicios no sustituyen orientación profesional, jurídica o médica.</p>
  <h3>Banco local · ${bank.length.toLocaleString('es-CL')} preguntas</h3>
  <p>Anatomía y Biología incluyen 1.024 preguntas de asociación por disciplina a partir de 128 perfiles cada una, además de 12 casos clínicos y 12 ejercicios con gráficos. El atlas añade ${bodyItems.length} ejercicios sobre ${bodyItems.length/3} conceptos. La yincana reúne ${imageItems.length} estaciones. Dibujos y micrografías de OpenStax, Anatomy and Physiology 2e. TAC de Visible Human Male, University of Denver / NLM, doi 10.56902/COB.vh.2022.2. Adaptaciones y marcadores bajo CC BY 4.0. Créditos en Licencias. En otros módulos existen variantes numéricas. Las duraciones se ajustan al contenido disponible sin rellenar sesiones con repeticiones.</p>
- <h3>Lecturas y material visual</h3><p>Rouvière y Delmas, Anatomía humana, 11.ª ed., tomo 4, sistema nervioso central. Las referencias de teoría indican páginas del PDF. Curtis, Biología (2008), introducción, pp. 2–12 del PDF. OpenStax, Biology 2e, capítulos indicados en cada corrección. Ejercicios originales de asociación, sin validación psicométrica ni revisión docente independiente.</p>
+ <p>Buja y Krueger, Netter. Anatomía patológica. Selección de lecturas y 65 ejercicios originales con referencias a páginas del PDF. Las 15 estaciones de este libro requieren una copia local compatible.</p><h3>Lecturas y material visual</h3><p>Rouvière y Delmas, Anatomía humana, 11.ª ed., tomo 4, sistema nervioso central. Las referencias de teoría indican páginas del PDF. Curtis, Biología (2008), introducción, pp. 2–12 del PDF. OpenStax, Biology 2e, capítulos indicados en cada corrección. Ejercicios originales de asociación, sin validación psicométrica ni revisión docente independiente.</p>
  <p>RM T1 de referencia ICBM 152 no lineal simétrica 2009a, MNI, McGill University, vía Nilearn 0.14.1. Cortes reconstruidos y señalización propia. No se incluyen láminas de IMAIOS ni copias de los libros.</p>
  <details><summary>Cobertura por tema</summary>${unique(bank.map(q=>q[0])).map(m=>'<h3>'+esc(m)+'</h3>'+unique(bank.filter(q=>q[0]===m).map(q=>q[1])).map(t=>'<div class="spread"><span>'+esc(t)+'</span><b>'+bank.filter(q=>q[0]===m&&q[1]===t).length+'</b></div>').join('')).join('')}</details>
  <h3>Referencias y límites</h3><p>Geografía · world-countries 5.1.0 (ODbL), ISO 3166 y flag-icons. Símbolos químicos cotejados con periodic-table. Cine y series · selección editorial sin clasificación oficial.</p>
@@ -137,7 +137,7 @@ let duration
 function choose(title,qs,reto=false,pool=[],long=false,custom=false){
  const scientific=!!qs[0]?.[7],station=['Yincana','Lámina'].includes(qs[0]?.[0])
  if(!scientific&&!custom)qs=cleanSession(qs)
- const targets=station?unique([10,30,65,qs.length]):qs.length===12&&scientific?[10,12]:reto?[10,15]:long?[10,30,65]:custom?[10,30]:[10]
+ const targets=qs[0]?.[0]==='Anatomía patológica'&&qs.length===13?[10,13]:station?unique([10,30,65,qs.length]):qs.length===12&&scientific?[10,12]:reto?[10,15]:long?[10,30,65]:custom?[10,30]:[10]
  const lengths=targets.filter(n=>n<=qs.length)
  if(!lengths.length&&qs.length&&!custom)lengths.push(qs.length)
  duration=n=>{
