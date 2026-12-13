@@ -48,7 +48,9 @@ for kind,title,year,author,actor,role,clue,hit in media:
 import exercises
 exercises.create(add)
 exercises.humanities(add)
-assert len(set((m,t,q,img) for m,t,q,_,_,img,_ in Q))==len(Q)
+from academic.build import build
+Q=[q for q in Q if q[0]!="Biología"]+build()
+assert len(set((m,t,q,str(img)) for m,t,q,_,_,img,*_ in Q))==len(Q)
 assert sum(q[0]=='Reto' for q in Q)>=800
 print(len(Q),sum(q[0]=='Reto' for q in Q))
 json.dump(geo,open('web/geo.json','w'),ensure_ascii=False)

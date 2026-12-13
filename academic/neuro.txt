@@ -1,0 +1,144 @@
+#Médula y tronco|Haces largos|61–74, 256–269|el tracto|la posición|la información conducida|el relevo o destino|la clave de exploración
+Fascículo grácil|columna posterior medial|propiocepción consciente de la pierna|núcleo grácil|vibración en el maléolo
+Fascículo cuneiforme|columna posterior lateral cervical|tacto discriminativo del brazo|núcleo cuneiforme|discriminación de dos puntos en un dedo
+Espinotalámico lateral|sistema anterolateral medular|nocicepción y temperatura del tronco|tálamo ventral posterolateral por la vía anterolateral|sensación de frío en el abdomen
+Corticoespinal lateral|cordón lateral tras la decusación piramidal|orden motora voluntaria distal|circuitos motores del asta anterior|signo de Babinski tras lesión de neurona superior
+Espinocerebeloso posterior|periferia dorsolateral del cordón lateral|propiocepción inconsciente desde la columna de Clarke|vermis por el pedúnculo inferior|coordinación ipsilateral de la pierna sin pérdida sensitiva consciente
+Vestibuloespinal lateral|cordón anterior desde el núcleo de Deiters|ajuste del tono antigravitatorio|circuitos de extensores axiales y proximales|respuesta postural ante inclinación del cuerpo
+Tectoespinal|región ventromedial cervical desde el mesencéfalo|orientación refleja ante estímulos visuales|interneuronas cervicales para giro cefálico|giro involuntario hacia un destello
+Simpático descendente hipotalámico|tegmento lateral del bulbo hacia C8–T2|impulso oculosimpático central|centro cilioespinal|miosis y ptosis parcial ipsilaterales
+#Médula y tronco|Organización segmentaria|61–74, 242–269|la estructura|la localización|la función|la población celular asociada|el dato distintivo
+Ganglio espinal|raíz posterior junto al foramen intervertebral|transmisión aferente primaria|neuronas seudounipolares|bifurcación en rama periférica y central
+Sustancia gelatinosa|lámina II de Rexed|modulación nociceptiva segmentaria|interneuronas superficiales del asta dorsal|control de aferencias C en el asta posterior
+Núcleo dorsal de Clarke|base medial del asta posterior toracolumbar|relevo propioceptivo inconsciente|neuronas de proyección espinocerebelosa dorsal|salida hacia el pedúnculo cerebeloso inferior
+Columna intermediolateral simpática|asta lateral de T1 a L2|eferencia visceral toracolumbar|neuronas simpáticas preganglionares|axones dirigidos a ramos comunicantes blancos
+Pool motor somático lateral|lámina IX en las intumescencias|control de musculatura apendicular distal|motoneuronas para músculos de las extremidades|debilidad flácida segmentaria de manos o pies
+Núcleo parasimpático sacro|zona intermedia de S2 a S4|activación del detrusor|neuronas preganglionares pélvicas|eferencia por nervios esplácnicos pélvicos
+Núcleo de Onuf|asta anterior sacra|continencia somática|motoneuronas del esfínter externo|salida por el nervio pudendo
+Núcleo espinal del accesorio|asta anterior cervical alta|rotación contralateral de la cabeza y elevación del hombro|motoneuronas del XI|raíces que ascienden por el foramen magno
+#Médula y tronco|Núcleos de pares craneales|276–312|el núcleo|la referencia topográfica|la acción principal|la vía eferente|el déficit nuclear esperado
+Oculomotor somático|mesencéfalo al nivel del colículo superior|aducción y elevación ocular|fibras motoras del III|alteración de movimientos verticales con ptosis
+Troclear|mesencéfalo al nivel del colículo inferior|depresión del ojo aducido|fibras cruzadas del IV|diplopía al bajar escaleras por paresia contralateral
+Abducens|puente caudal bajo el colículo facial|mirada horizontal conjugada hacia su lado|VI e interneuronas del fascículo longitudinal medial|parálisis de mirada hacia el lado lesionado
+Motor del trigémino|tegmento del puente medio|cierre mandibular|raíz motora de V3|mandíbula desviada hacia el lado débil al abrir
+Facial motor|puente caudal ventrolateral|movilidad de la hemicara|VII tras su rodilla interna|incapacidad ipsilateral de arrugar la frente y cerrar el ojo
+Ambiguo|formación reticular bulbar ventrolateral|fonación y fase faríngea de la deglución|fibras branquiales de IX y X|disfonía con caída del velo palatino
+Hipogloso|bulbo medial bajo el trígono lingual|protrusión de la lengua|XII por el surco preolivar|atrofia y desviación lingual ipsilateral
+Edinger-Westphal preganglionar|mesencéfalo junto al complejo del III|constricción pupilar|III hacia el ganglio ciliar|midriasis con pérdida de acomodación
+#Médula y tronco|Síndromes de localización|270–327|la localización lesional|la referencia en el neuroeje|el signo cardinal|la estructura comprometida|el hallazgo acompañante clásico
+Bulbo lateral|detrás de la oliva|disfagia y disfonía de inicio brusco|núcleo ambiguo y sistema anterolateral|analgesia facial ipsilateral y corporal contralateral
+Bulbo medial|entre pirámide y lemnisco medial|paresia lingual periférica con hemiparesia cruzada|fascículos del XII y pirámide|pérdida vibratoria corporal contralateral
+Puente ventral bilateral extenso|base pontina bilateral|tetraplejía con conciencia preservada|fibras corticobulbares y corticoespinales bilaterales|comunicación mediante mirada vertical
+Mesencéfalo ventral unilateral|pie del pedúnculo cerebral junto a fibras del III|oftalmoplejía del III con hemiparesia cruzada|fascículos oculomotores y vía piramidal|midriasis ipsilateral con debilidad corporal opuesta
+Región pretectal|unión mesodiencefálica dorsal|parálisis supranuclear de la mirada ascendente|circuitos de la comisura posterior|disociación luz-cerca y retracción palpebral
+Hemicordón torácico|mitad lateral de la médula torácica|paresia ipsilateral bajo un nivel sensitivo|cordones posterior y lateral de un lado|pérdida contralateral de dolor unos segmentos más abajo
+Médula central cervical inicial|vecindad del conducto ependimario cervical|pérdida suspendida bilateral de dolor en hombros|comisura blanca anterior cervical|conservación vibratoria en área anestésica en capa
+Cola de caballo|raíces lumbosacras bajo el cono|dolor radicular con paresia flácida asimétrica de piernas|raíces periféricas dentro del saco dural|arreflexia y anestesia en silla de montar
+#Integración sensorial|Sistema visual|354–369|el nivel de interrupción|la ubicación|el patrón campimétrico|la población de fibras|el contexto clínico orientador
+Nervio óptico derecho|antes del quiasma en la órbita derecha|ceguera monocular derecha|todos los axones ganglionares del ojo derecho|neuritis óptica derecha grave con defecto pupilar aferente
+Centro del quiasma|sobre el diafragma selar|hemianopsia bitemporal|axones de ambas hemirretinas nasales|masa hipofisaria que crece hacia arriba
+Tracto óptico derecho|entre quiasma y geniculado derecho|hemianopsia homónima izquierda a menudo incongruente|retina temporal derecha y nasal izquierda antes del tálamo|lesión retroquiasmática derecha anterior al relevo geniculado
+Asa de Meyer izquierda|sustancia blanca temporal izquierda|cuadrantanopsia superior derecha homónima|radiación inferior izquierda|resección temporal anterior izquierda
+Radiación óptica superior derecha|sustancia blanca parietal derecha|cuadrantanopsia inferior izquierda homónima|radiación dorsal derecha|lesión parietal derecha que respeta el asa temporal
+Corteza calcarina izquierda extensa|cara medial occipital izquierda|hemianopsia homónima derecha congruente con posible respeto macular|neuronas estriadas izquierdas de ambos bancos|infarto occipital izquierdo con preservación del polo
+Polo occipital derecho focal|extremo posterior de la cisura calcarina derecha|escotoma central homónimo izquierdo|representación foveal cortical derecha|lesión cortical derecha limitada al área de máxima magnificación visual
+Sector lateral izquierdo del quiasma|junto a la carótida interna izquierda|hemianopsia nasal izquierda monocular|axones no cruzados temporales izquierdos|compresión lateral focal izquierda sin afectar el centro quiasmático
+#Integración sensorial|Relevos sensitivos|292–327, 350–369|el relevo|la localización|la modalidad|la aferencia característica|el destino destacado
+Núcleo principal del trigémino|puente lateral junto a la raíz sensitiva del V|tacto discriminativo facial|mecanorreceptores de la mejilla|VPM por la vía trigeminotalámica táctil
+Núcleo espinal del trigémino|columna sensitiva que llega hasta médula cervical alta|dolor y temperatura faciales|fibras descendentes del tracto espinal del V|VPM por proyecciones trigeminales nociceptivas
+Núcleo mesencefálico del trigémino|borde lateral del gris periacueductal|propiocepción mandibular|husos de los músculos elevadores mandibulares|núcleo motor del V en el reflejo maseterino
+Núcleo solitario rostral|porción gustativa del bulbo dorsal|gusto|fibras de VII, IX y X de botones gustativos|sector parvocelular del VPM
+Núcleos cocleares|unión pontobulbar lateral al pedúnculo inferior|audición en el primer relevo central|ganglio espiral|complejo olivar superior entre otros destinos
+Complejo vestibular|piso lateral del cuarto ventrículo|aceleración cefálica y equilibrio|ganglio de Scarpa|núcleos oculomotores por el fascículo longitudinal medial
+Núcleo grácil|dorso del bulbo cerrado medial|vibración consciente de miembros inferiores|axones largos mediales de columnas dorsales|VPL tras decusación de fibras arcuatas internas de la pierna
+Bulbo olfatorio|cara inferior del lóbulo frontal sobre el etmoides|identificación inicial de odorantes|neuronas bipolares de la mucosa nasal|corteza piriforme por la estría lateral
+#Integración sensorial|Reflejos del tronco|288–312, 355–367|el reflejo|el estímulo de exploración|la respuesta normal|la aferencia principal|la eferencia predominante
+Corneal|contacto suave con la córnea|parpadeo bilateral|rama oftálmica del V|VII hacia el orbicular ocular
+Fotomotor|incremento de iluminación retiniana|miosis directa y consensual|II hacia el pretecto|III parasimpático hacia el esfínter del iris
+Maseterino|estiramiento súbito de elevadores de la mandíbula|elevación mandibular breve|V3 hacia el núcleo mesencefálico|V3 motor hacia masetero
+Faríngeo clásico|contacto con la pared posterior de la faringe|contracción faríngea bilateral|IX sensitivo faríngeo|X desde el núcleo ambiguo
+Vestibuloocular horizontal|rotación cefálica hacia la izquierda con fijación|desviación compensadora lenta a la derecha|división vestibular del VIII|VI derecho y III izquierdo para el componente horizontal
+Estapedial|sonido intenso|aumento de rigidez de la cadena osicular|división coclear del VIII|VII hacia el músculo estapedio
+Barorreflejo carotídeo|distensión del seno carotídeo|descenso reflejo de la frecuencia cardíaca|IX por el nervio de Hering|X cardíaco con retirada simpática
+Lagrimal de origen nasal|irritación de la mucosa nasal|aumento de secreción lagrimal|ramas sensitivas nasales del trigémino|VII parasimpático por el petroso mayor
+#Integración sensorial|Cortezas y reconocimiento|387–422|la región|la referencia anatómica|el procesamiento|el dato de exploración alterado|la manifestación orientadora
+Somatosensorial primaria|giro poscentral|discriminación espacial táctil primaria|localización precisa del contacto contralateral|aumento del umbral entre dos puntos
+Parietal superior asociativa|lobulillo parietal superior detrás del giro poscentral|integración táctil de la forma|reconocimiento manual de una llave con sensibilidad elemental intacta|astereognosia
+Visual primaria|labios del surco calcarino|registro retinotópico cortical|detección consciente de estímulos en el hemicampo opuesto|defecto homónimo congruente
+Auditiva primaria bilateral|giros transversos de Heschl de ambos lados|recepción cortical elemental de sonidos|percepción de tonos con función periférica conservada|sordera cortical
+Occipitotemporal fusiforme derecha|cara inferior temporal junto al surco colateral derecho|análisis de identidad facial|identificación visual de familiares reconocidos por voz|prosopagnosia
+Parietal inferior no dominante|unión temporoparietal derecha en la mayoría|atención al espacio contralateral|cancelación de figuras en la mitad izquierda de una hoja|negligencia espacial izquierda
+Temporal posterior dominante|sector posterior del giro temporal superior izquierdo típico|comprensión del lenguaje hablado|ejecución de órdenes verbales simples pese a oír tonos|afasia fluente con comprensión deficiente
+Insular anterior y opercular|profundidad de la cisura lateral junto al opérculo frontal|representación cortical gustativa|discriminación de dulce y salado con olfato conservado|hipogeusia de origen cortical
+#Control motor|Circuito cerebeloso|90–107, 328–345|la estructura|la referencia espacial|la operación|la conexión distintiva|el dato identificador
+Célula de Purkinje|hilera entre capa molecular y granular|inhibición de núcleos profundos|axón GABAérgico de salida cortical|arborización dendrítica plana muy extensa
+Célula granular|glomerular de la capa más profunda|excitación de dendritas de Purkinje por fibras paralelas|entrada directa de rosetas musgosas|axón ascendente que se bifurca en T
+Célula en cesta|sector profundo de la capa molecular|inhibición perisomática de Purkinje|plexo alrededor del segmento inicial de Purkinje|terminal en pincel
+Célula de Golgi|capa granular con dendritas en la molecular|inhibición de células granulares|axón de retrocontrol en el glomérulo|control temporal de la entrada musgosa
+Fibra trepadora|trayecto adosado al árbol dendrítico de Purkinje|generación de espigas complejas|origen en oliva inferior contralateral|una aferencia dominante por Purkinje adulta
+Fibra musgosa|terminación central del glomérulo|excitación de células granulares|aferencias desde núcleos pontinos entre otras|expansiones terminales en roseta
+Núcleo dentado|sustancia blanca lateral del hemisferio cerebeloso|planificación de secuencias motoras complejas|proyección al tálamo por pedúnculo superior desde hemisferio lateral|lámina plegada con hilio medial
+Núcleo del fastigio|vecindad del techo del cuarto ventrículo|control axial y del equilibrio|recepción vermiana y salida vestibulorreticular|núcleo profundo más medial
+#Control motor|Ganglios basales|168–178, 368–389|la estructura|la localización|la función característica|la conexión|el rasgo diferencial
+Cabeza del caudado|pared lateral del asta frontal|selección de estrategias cognitivas|entrada prefrontal al estriado asociativo|continuación en cuerpo y cola en C
+Putamen|lateral al globo pálido|selección estriatal de programas motores|aferencias de corteza sensoriomotora al estriado dorsal|porción externa del núcleo lenticular
+Pálido interno|segmento medial del globo pálido|inhibición tónica del tálamo motor|salida por asa y fascículo lenticulares|diana palidal de estimulación para distonía
+Pálido externo|entre putamen y segmento palidal medial|inhibición del subtálamo en el circuito indirecto|aferencia estriatal indirecta rica en receptores D2|estación palidal intermedia de la vía indirecta
+Núcleo subtalámico|ventral al tálamo y dorsal a la sustancia negra|excitación glutamatérgica del pálido interno|entrada cortical hiperdirecta|hemibalismo contralateral tras lesión focal
+Sustancia negra compacta|franja pigmentada del mesencéfalo ventral|modulación dopaminérgica del estriado dorsal|vía nigroestriada|pérdida de neuronas con neuromelanina en Parkinson
+Sustancia negra reticulada|porción ventral no compacta de la sustancia negra|control inhibitorio de sacadas|proyección GABAérgica al colículo superior|núcleo de salida mesencefálico análogo al pálido interno
+Núcleo accumbens|unión ventral entre caudado y putamen|motivación ligada a recompensa|dopamina procedente del área tegmental ventral|componente del estriado límbico con centro y cubierta
+#Control motor|Corteza motora y lenguaje|387–422|el territorio|la ubicación|la tarea|el signo de lesión|la prueba afectada
+Área motora primaria de la pierna|lobulillo paracentral anterior|movimiento voluntario contralateral de pie|paresia crural de predominio distal|dorsiflexión del pie contra resistencia
+Área motora primaria de la mano|prominencia en omega del giro precentral|fraccionamiento de movimientos digitales|debilidad focal contralateral de dedos|oposición independiente de pulgar y meñique
+Área motora primaria facial|extremo inferolateral del giro precentral|contracción voluntaria de hemicara inferior|paresia facial central contralateral|mostrar los dientes con frente preservada
+Área motora suplementaria|cara medial frontal anterior a la corteza motora primaria|inicio interno de secuencias bimanuales|acinesia inicial tras cirugía frontal medial|iniciar sin señal externa una secuencia de ambas manos
+Campo ocular frontal|sector posterior del giro frontal medio|sacadas voluntarias contralaterales|preferencia de mirada hacia el hemisferio con lesión destructiva aguda|dirigir voluntariamente la mirada al lado opuesto
+Área de Broca clásica|porciones opercular y triangular del frontal inferior dominante|programación expresiva del habla|afasia no fluente con esfuerzo articulatorio|producir frases gramaticales con comprensión simple conservada
+Prefrontal dorsolateral|convexidad frontal anterior al área premotora|planificación y memoria de trabajo|perseveración ante cambio de regla|clasificación de tarjetas con criterio cambiante
+Corteza orbitofrontal|superficie inferior frontal sobre las órbitas|evaluación de consecuencias sociales|desinhibición social|ajuste de decisiones ante pérdida de recompensa
+#Control motor|Cápsula y conexiones|166–184, 379–389|el haz|la situación anatómica|la función o contenido|los extremos relacionados|la consecuencia de desconexión
+Rodilla de la cápsula interna|ángulo entre ambos brazos capsulares|fibras corticonucleares|corteza motora facial y núcleos motores del tronco|disartria con paresia facial central
+Brazo posterior capsular motor|entre tálamo y lenticular en su sector corticoespinal|control motor contralateral de las extremidades|giro precentral y médula espinal|hemiparesia motora densa de brazo y pierna
+Porción retrolenticular visual|detrás del núcleo lenticular|fibras geniculocalcarinas|geniculado lateral y corteza estriada|defecto de campo visual homónimo
+Porción sublenticular auditiva|debajo del núcleo lenticular|radiación acústica|geniculado medial y giros de Heschl|alteración de la transmisión auditiva talamocortical
+Fascículo arqueado dominante|arco profundo alrededor de la cisura lateral posterior|integración fonológica para repetición|regiones temporales posteriores y frontales del lenguaje|afasia de conducción clásica
+Esplenio del cuerpo calloso|extremo posterior engrosado de la gran comisura|intercambio visual interhemisférico|cortezas occipitales por el fórceps mayor|alexia sin agrafia si se añade lesión occipital izquierda
+Fórnix poscomisural|columnas que descienden tras la comisura anterior|salida hipocampal hacia el diencéfalo|subículo y cuerpos mamilares|amnesia episódica tras interrupción bilateral
+Fascículo longitudinal medial pontino|tegmento paramediano bajo el cuarto ventrículo|coordinación binocular horizontal|interneuronas del VI y subnúcleo del recto medial opuesto|oftalmoplejía internuclear
+#Organización encefálica|Tálamo y diencéfalo|111–129, 347–381|el núcleo|el circuito|la modalidad o función|la entrada|la proyección
+Ventral posterolateral|somestesia corporal talamocortical|sensibilidad del tronco y extremidades|lemnisco medial y sistema anterolateral|área corporal del giro poscentral
+Ventral posteromedial somático|somestesia craneofacial|sensibilidad de la cara|lemnisco trigeminal|área facial del giro poscentral
+Geniculado lateral|vía óptica consciente|visión retinotópica|tracto óptico|corteza calcarina
+Geniculado medial|vía acústica talámica|audición tonotópica|brazo del colículo inferior|giros temporales transversos
+Anterior talámico|circuito de Papez|memoria episódica diencefálica|fascículo mamilotalámico|corteza cingulada
+Mediodorsal talámico|bucle prefrontal límbico|integración afectiva y ejecutiva|amígdala y corteza prefrontal recíproca|corteza prefrontal asociativa
+Ventral lateral cerebeloso|bucle cerebelotalamocortical|ajuste cerebeloso del movimiento|proyección dentatotalámica|corteza motora primaria
+Reticular talámico|modulación peritalámica|inhibición de relevos durante ritmos del sueño|colaterales corticotalámicas y talamocorticales|otros núcleos talámicos sin salida cortical directa
+#Organización encefálica|Líquido cefalorraquídeo|97–125, 151–164, 185–210|la estructura|la referencia espacial|la relación con el flujo|el límite o rasgo|la pista de imagen
+Agujero interventricular|unión de ventrículo lateral y tercero|drenaje de un ventrículo lateral|columna del fórnix y tálamo anterior|dilatación de un solo ventrículo lateral por obstrucción unilateral
+Tercer ventrículo|línea media diencefálica|recibe ambos agujeros interventriculares|paredes talámicas e hipotalámicas|hendidura vertical entre tálamos
+Acueducto cerebral|mesencéfalo bajo el tectum|comunicación entre tercero y cuarto|rodeado de sustancia gris periacueductal|dilatación de ventrículos laterales y tercero con cuarto normal por estenosis
+Cuarto ventrículo|entre tronco y cerebelo|recibe el extremo caudal del acueducto|piso en la fosa romboidea|cavidad triangular posterior al puente en corte sagital
+Abertura mediana del cuarto ventrículo|techo inferior en línea media|salida directa a cisterna magna|orificio impar de Magendie|paso medio dorsal al bulbo hacia el espacio subaracnoideo
+Abertura lateral del cuarto ventrículo|extremo del receso lateral|salida al ángulo pontocerebeloso|orificio par de Luschka|prolongación de plexo coroideo hacia ángulo lateral
+Granulación aracnoidea|protrusión hacia senos durales|reabsorción clásica hacia sangre venosa|evaginación de aracnoides|defecto de llenado benigno redondeado junto al seno sagital superior
+Plexo coroideo|glomus en el atrio ventricular lateral|secreción activa de líquido ventricular|epitelio con uniones estrechas sobre estroma vascular|calcificaciones simétricas intraventriculares atriales frecuentes
+#Organización encefálica|Irrigación encefálica|192–216, 339–369|el vaso|el origen habitual|el territorio característico|la manifestación de isquemia|la estructura vulnerable
+Cerebral anterior|rama terminal carotídea que avanza hacia la fisura longitudinal|cara medial frontoparietal|debilidad crural contralateral predominante|lobulillo paracentral
+Cerebral media izquierda|rama terminal carotídea que penetra la cisura lateral izquierda|convexidad lateral izquierda perisilviana|afasia con déficit faciobraquial derecho en dominancia izquierda|opérculo frontal izquierdo
+Cerebral posterior|bifurcación terminal de la basilar|superficie occipital medial|hemianopsia homónima con posible respeto macular|corteza calcarina
+Cerebelosa posteroinferior|rama de la vertebral intracraneal|cerebelo inferior posterior y bulbo lateral variable|ataxia con disfagia y disfonía bulbar|núcleo ambiguo en extensión lateral bulbar
+Cerebelosa anteroinferior|porción caudal de la basilar|puente lateral inferior y cerebelo anteroinferior|parálisis facial periférica con vértigo e hipoacusia|pedúnculo cerebeloso medio lateral
+Cerebelosa superior|basilar inmediatamente antes de su bifurcación|cara superior del cerebelo|dismetría ipsilateral con lesión cerebelosa rostral|pedúnculo cerebeloso superior
+Coroidea anterior|carótida interna distal cerca de la comunicante posterior|parte inferior del brazo posterior capsular y tracto óptico|tríada clásica de hemiparesia, hemihipoestesia y hemianopsia|cápsula interna en su sector posteroinferior
+Espinal anterior|confluencia de ramas descendentes vertebrales|dos tercios anteriores medulares|paraplejía y pérdida termoalgésica con vibración preservada|astas anteriores y sistema anterolateral
+#Organización encefálica|Hipotálamo y sistema límbico|370–381, 398–437|el componente|la posición|el papel funcional|la conexión o mediador|la alteración orientadora
+Núcleo supraquiasmático|inmediatamente dorsal al quiasma|sincronización circadiana|tracto retinohipotalámico|desorganización de ritmos luz-oscuridad
+Sistema magnocelular supraóptico y paraventricular|región anterior junto al tracto óptico y tercer ventrículo|control de conservación renal de agua|vasopresina hacia neurohipófisis|poliuria hipotónica por déficit central de ADH
+Área preóptica termorreguladora|hipotálamo anterior junto a la lámina terminal|disipación térmica|activación de mecanismos de pérdida de calor|hipertermia por fallo de termólisis
+Hipotálamo lateral orexinérgico|zona lateral perifornical|estabilidad de la vigilia|hipocretina hacia sistemas ascendentes de activación|narcolepsia con cataplejía
+Núcleo arcuato tuberoinfundibular|base del tercer ventrículo junto a eminencia media|inhibición tónica de secreción de prolactina|dopamina hacia el sistema porta hipofisario|hiperprolactinemia por interrupción dopaminérgica
+Formación hipocampal|temporal medial en el suelo del asta inferior|consolidación de recuerdos declarativos|corteza entorrinal por la vía perforante|amnesia anterógrada tras lesión temporal medial bilateral
+Complejo amigdalino|temporal anteromedial por delante del hipocampo|procesamiento de amenaza|estría terminal hacia hipotálamo|alteración del condicionamiento de miedo
+Cuerpo mamilar|relieve par en la base hipotalámica posterior|relevo mnésico del circuito de Papez|tracto mamilotalámico hacia el núcleo anterior|lesión diencefálica asociada a amnesia de Korsakoff

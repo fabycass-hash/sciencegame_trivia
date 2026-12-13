@@ -1,5 +1,5 @@
 # sabe
-Creado por Fabian R. Castro. Edición local y gratuita de trivia en español.
+Creado por Fabian R. Castro. Herramienta de estudio con evaluación local y gratuita en español.
 
 [Windows](dist/sabe-Windows.zip) · [Android 8+](dist/sabe.apk) · [HTML portátil](dist/sabe.html)
 
@@ -9,11 +9,20 @@ Extrae el ZIP y abre sabe.html con un navegador moderno. El APK está firmado pa
 Cada perfil usa un alias sin contraseña. No introduzcas datos personales. En este navegador se conservan partidas, alias, contador de dos inicios diarios y cuestionarios guardados. Los documentos se procesan localmente con PDF.js. Cualquier usuario del mismo navegador puede consultar o borrar estos datos. Información → Borrar los datos de sabe elimina todos los perfiles y cuestionarios de esta edición. Una visita web puede generar registros técnicos en el proveedor del alojamiento. No hay pagos, analítica ni sincronización en esta edición. El servidor opcional de cuentas de la primera versión no se despliega en el sitio estático.
 
 ## Cobertura
-La vista Información muestra el recuento del banco propio por tema. El modo rápido utiliza diez preguntas. El concurso de puntos ofrece también quince. Estudios, anatomía y derecho incluyen treinta y sesenta y cinco con aviso previo de repaso cuando faltan preguntas distintas. Cine tiene diez por título. El editor admite hasta treinta preguntas y el PDF con texto seleccionable hasta cuatro páginas y 25 MB. El generador crea ejercicios de completar frases que requieren revisión humana.
+La prueba teórica de neuroanatomía y el módulo de biología tienen, por separado, 128 perfiles con cinco atributos cada uno. Cada perfil evalúa ocho relaciones dirigidas sin repetir el mismo par a la inversa. Son 1.024 ítems de asociación por materia, no 1.024 temas independientes. A estos se agregan 12 casos clínicos, 12 ejercicios de interpretación de datos simulados y 18 estaciones de yincana con un marcador sobre nueve cortes de RM. Las imágenes se repiten con diferentes objetivos anatómicos.
+
+Las evaluaciones integradas admiten 10, 30 y 65 preguntas. El selector prioriza preguntas aún no vistas en el perfil local, distribuye conceptos y modalidades y excluye listas de respuestas idénticas aunque cambie el orden. El tema individual puede volver a explorar un concepto desde otra relación. Las convocatorias breves se limitan al número de preguntas disponibles. En los módulos anteriores se filtran las listas idénticas y se limitan variantes antes de ofrecer la duración. No hay relleno por repetición.
+
+Los perfiles y preguntas adicionales están en academic/. El compilador academic/build.py comprueba estructura, identificadores y opciones. test.py recorre dos simulacros consecutivos de 65 preguntas, valida identificadores y opciones, abre las estaciones y comprueba los editores. Las comprobaciones de software no equivalen a validación docente o psicométrica. Para documentos propios se admiten PDF de hasta 4 páginas y 25 MB con texto seleccionable.
 
 Las variantes calculadas son ejercicios distintos sobre las mismas fórmulas. No representan 800 hechos independientes. El objetivo de 800 preguntas por cada tema aún está pendiente. El banco no está certificado por DEMRE. No usar como temario íntegro ni orientación jurídica o clínica.
 
 ## Fuentes
+
+- Rouvière y Delmas, Anatomía humana descriptiva, topográfica y funcional, tomo 4, 11.ª edición, material de apoyo del sistema nervioso central. La numeración de la prueba se refiere a las páginas del archivo de 466 páginas. Los escenarios clínicos son de elaboración propia y las referencias temáticas no implican que cada caso aparezca descrito en el libro.
+- Curtis, Biología, 2008, introducción, archivo de 12 páginas. Complementado con OpenStax Biology 2e. Los PDF no se redistribuyen.
+- Plantilla de resonancia magnética T1 ICBM 152 no lineal simétrica 2009a de McGill, cortes reconstruidos desde el volumen distribuido con Nilearn 0.14.1. El archivo web/volume.js incluye los cortes y web/licenses.txt el aviso de derechos. No son estudios individuales, imágenes de IMAIOS ni reproducciones del atlas del libro.
+
 - geo.json adapta world-countries 5.1.0 (ODbL). Pares alfa-2 y alfa-3 cotejados con iso-codes de Debian. Primeros 92 símbolos y números atómicos contrastados con periodic-table 0.0.8.
 - sources.json registra libro, módulo, título, URL de origen y SHA-256 del texto XML de OpenStax consultado. Incluye módulos compartidos entre volúmenes. Se revisaron fragmentos sobre huesos del brazo y muslo, demografía, alcanos, fuerza y aceleración, y ley de Ohm. No se redistribuyen los libros ni se afirma una validación completa de cada respuesta. Las preguntas de la aplicación son propias.
 - Temarios PAES y legislación chilena pendientes de contrastar con DEMRE y LeyChile. Listas audiovisuales editoriales, sin ranking certificado.
@@ -23,3 +32,7 @@ Las variantes calculadas son ejercicios distintos sobre las mismas fórmulas. No
 - Python 3.10+ sin dependencias para construir y servir. Ejecuta python bank.py, python package.py y python -m http.server 3000 --directory web. web/ es la única raíz pública del sitio.
 - Con Python Playwright y Chromium en /usr/bin/chromium, ejecuta python test.py contra el servidor para comprobar web y portátil.
 - Para Android, SDK_DIR requiere android-15/ (Build Tools 35), android.jar de plataforma, api21.jar de android-all 5.0.2_r3-robolectric-r0 y ecj.jar 3.38. Usa Java 21 y zip. Ejecuta bash android/build.sh. La firma es de desarrollo.
+
+## Revisión académica
+
+[Descargar el banco para revisión](dist/sabe-banco.csv). Las columnas A a D aparecen en orden reproducible para revisar cada clave. La aplicación baraja las opciones en cada intento. Regenera con `python academic/export.py` después de construir el banco.

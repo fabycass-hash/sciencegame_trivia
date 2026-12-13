@@ -1,0 +1,144 @@
+#Célula y metabolismo|Sistema de endomembranas|4.3–4.6|el componente|el rasgo morfológico|la actividad|el marcador funcional|el efecto de su alteración
+Retículo endoplásmico rugoso|cisternas con ribosomas adheridos|entrada cotraduccional de proteínas secretadas|translocón Sec61|acumulación de precursores de secreción en el citosol si falla la translocación
+Retículo endoplásmico liso|red tubular sin ribosomas en hepatocitos|metabolismo oxidativo de xenobióticos|citocromo P450 microsomal|menor biotransformación hepática microsomal
+Aparato de Golgi|pilas polarizadas con caras cis y trans|maduración y clasificación de glucoproteínas|glicosiltransferasas de cisternas apiladas|defecto de distribución de carga desde la red trans
+Lisosoma|vesícula de lumen ácido con hidrolasas|degradación intracelular de macromoléculas|fosfatasa ácida en vesículas digestivas|almacenamiento de material sin digerir
+Peroxisoma|orgánulo monomembranoso con oxidasas|acortamiento de ácidos grasos de cadena muy larga|catalasa en la matriz peroxisomal|aumento de lípidos de cadena muy larga
+Mitocondria|doble membrana con crestas|fosforilación oxidativa aerobia|citocromo c oxidasa de la membrana interna|disminución de ATP respiratorio
+Nucléolo|región nuclear densa sin membrana|ensamblaje inicial de subunidades ribosómicas|transcripción del precursor de ARNr 45S|menor producción de ribosomas citosólicos
+Proteasoma 26S|complejo cilíndrico con reguladores terminales|proteólisis selectiva dependiente de ubiquitina|actividad peptidasa del núcleo 20S|acumulación de proteínas poliubiquitinadas
+#Célula y metabolismo|Transporte de membrana|5.1–5.4|el mecanismo|el trayecto|la fuerza impulsora o requisito|el ejemplo|la predicción experimental
+Difusión simple|paso directo entre fosfolípidos|gradiente de un soluto liposoluble sin transportador|entrada de oxígeno en tejidos|flujo aproximadamente lineal con la diferencia de presión parcial
+Difusión facilitada por GLUT|alternancia de acceso de un uniportador|gradiente de glucosa libre|captación eritrocitaria por GLUT1|saturación del flujo pasivo de hexosa
+Ósmosis por acuaporinas|poro selectivo para agua|diferencia de potencial hídrico|hinchamiento de eritrocitos en medio hipotónico|menor velocidad de cambio de volumen al bloquear acuaporinas
+Bomba de sodio y potasio|salida de tres Na⁺ y entrada de dos K⁺|hidrólisis directa de ATP por una ATPasa tipo P|mantenimiento de gradientes neuronales mediante Na⁺ y K⁺|aumento gradual del Na⁺ intracelular con ouabaína
+Simporte sodio-glucosa|dos solutos en la misma dirección en el borde en cepillo|entrada favorable de Na⁺ acoplada a glucosa|absorción intestinal por SGLT1|pérdida de captación concentrativa de glucosa al retirar Na⁺ externo
+Intercambiador sodio-calcio en modo directo|entrada de Na⁺ con salida de Ca²⁺|gradiente electroquímico de Na⁺ para extruir calcio|retirada de calcio en cardiomiocitos por NCX|menor extrusión de calcio al elevar sodio citosólico
+Endocitosis de LDL|invaginación recubierta con selección de carga|unión de lipoproteína a receptor en fosita de clatrina|internalización de colesterol unido a LDL|menor captación de LDL con receptores incapaces de agruparse
+Exocitosis sináptica|fusión de vesícula con membrana presináptica|señal de calcio sobre maquinaria SNARE|liberación rápida de neurotransmisor|pérdida de secreción evocada al bloquear canales de Ca²⁺ presinápticos
+#Célula y metabolismo|Bioenergética|7.2–7.5, 8.2–8.3|la etapa|el sitio en una célula eucariota|el sustrato o donante|el resultado directo|la señal experimental distintiva
+Glucólisis|citosol antes del transporte mitocondrial de piruvato|glucosa y dos NAD⁺ por hexosa|dos piruvatos con ganancia neta de dos ATP|conversión de hexosa a triosas sin consumo directo de oxígeno
+Oxidación del piruvato|matriz mitocondrial en el complejo deshidrogenasa de entrada|piruvato y coenzima A|acetil-CoA, NADH y CO₂|liberación del carbono carboxilo del piruvato antes del ciclo
+Ciclo de Krebs|matriz y paso de succinato en membrana interna|acetil-CoA y oxaloacetato|regeneración de oxaloacetato y producción de coenzimas reducidas|marcaje de citrato tras incorporar un grupo acetilo
+Cadena respiratoria|complejos I a IV de la membrana mitocondrial interna|electrones de NADH y de flavoproteínas|reducción del oxígeno a agua|caída del consumo de O₂ al detener la transferencia terminal
+Síntesis mitocondrial de ATP|cabeza catalítica F1 hacia la matriz|ADP y fosfato con gradiente protónico mitocondrial|ATP por retorno de protones a la matriz|aumento inicial del gradiente al impedir el paso de H⁺ por F0
+Fermentación láctica|citosol de un eritrocito en la etapa posterior a glucólisis|piruvato y NADH|lactato y regeneración de NAD⁺|continuidad de la glucólisis sin reoxidación respiratoria
+Fotosistema II|membrana tilacoidal en torno a P680|agua como donante inicial de electrones|liberación de oxígeno por oxidación de agua|oxígeno marcado al proporcionar agua con oxígeno pesado
+Ciclo de Calvin|estroma del cloroplasto|CO₂, ATP y NADPH|exportación neta de triosa fosfato|incorporación temprana de carbono marcado en 3-fosfoglicerato en plantas C3
+#Célula y metabolismo|Citoesqueleto y uniones|4.5–4.6|el componente|la organización|la función|la proteína indicadora|la alteración esperable
+Microfilamentos de actina|doble hélice polar de monómeros globulares|contracción del anillo de citocinesis animal|actina F cortical|fallo de constricción del surco de segmentación
+Microtúbulos del huso|cilindros huecos de protofilamentos|segregación de cromátidas|tubulina alfa y beta del cinetocoro asociado al huso|persistencia de cromosomas sin unión al huso
+Filamentos intermedios epiteliales|fibras apolares de alta resistencia tensil|resistencia mecánica intracelular de queratinocitos|queratinas 5 y 14|fragilidad del interior de células basales
+Uniones estrechas|cinturón oclusivo apical|control del paso paracelular|claudinas|aumento de permeabilidad entre células
+Desmosomas|placas puntuales entre células ancladas a filamentos intermedios|cohesión mecánica lateral del epitelio|desmogleínas|separación entre queratinocitos vecinos
+Hemidesmosomas|placas basales ancladas a lámina basal|adhesión del epitelio a la matriz basal|integrina α6β4|desprendimiento del epitelio de su sustrato
+Uniones comunicantes|pares de canales alineados entre células|paso directo de iones entre citoplasmas|conexinas|pérdida de acoplamiento eléctrico intercelular
+Cilios móviles respiratorios|axonema con nueve dobletes y par central|desplazamiento superficial del moco|dineína axonemal|retención de secreciones por falta de batido
+#Genética y división|Ciclo celular|10.2–10.3, 11.1|la fase|la observación citológica|el acontecimiento|el dato de seguimiento|la distinción clave
+G1 proliferativa|núcleo hijo antes de duplicar su ADN|crecimiento previo a la replicación|ADN estable en 2C antes de S|decisión de avanzar ante señales mitogénicas
+Fase S|focos nucleares de síntesis de ADN|duplicación del genoma|tránsito de 2C a 4C|incorporación de timidina a gran escala
+G2|núcleo posreplicativo sin cromosomas mitóticos visibles|preparación final para entrar a mitosis|4C después de S antes de condensación mitótica|control de replicación completa previo a M
+Prometafase mitótica|envoltura nuclear desorganizada con cromosomas dispersos|captura de cinetocoros por el huso|movilidad cromosómica antes de alineación completa|microtúbulos acceden a cinetocoros al desaparecer la barrera nuclear
+Metafase mitótica|cromosomas individuales en placa ecuatorial|biorientación de cromátidas hermanas en célula somática|máxima alineación previa a separación mitótica|tensión bipolar en hermanas aún cohesionadas
+Anafase mitótica|dos grupos de cromosomas hijos alejándose en célula somática|separación de cromátidas por pérdida de cohesión|duplicación transitoria del número de cromosomas en la célula mitótica|centrómeros hermanos se alejan antes de formar núcleos hijos
+Paquiteno de profase I|bivalentes completamente sinapsados|recombinación meiótica entre cromátidas no hermanas|complejo sinaptonémico completo|intercambio genético entre homólogos apareados
+Anafase I meiótica|homólogos migrando con hermanas aún unidas|separación reduccional|dos conjuntos haploides de cromosomas duplicados en tránsito|protección de cohesina centromérica durante la primera segregación
+#Genética y división|Flujo de información|14.3–14.5, 15.3–15.5|el agente|el sitio de actuación|la tarea molecular|el producto o estado|el efecto de inactivación
+Helicasa replicativa|frente de la horquilla|separación de hebras parentales|moldes monocatenarios expuestos|horquilla incapaz de abrir la doble hélice
+Primasa|inicio de cada fragmento de Okazaki|síntesis de un cebador corto|ARN inicial con extremo 3′ disponible|pérdida de nuevos puntos de arranque en hebra retardada
+ADN ligasa|mella entre fragmentos ya procesados|formación del enlace fosfodiéster final|hebra continua sin rotura simple|persistencia de fragmentos contiguos sin sellar
+Topoisomerasa replicativa|ADN bicatenario por delante de la horquilla|alivio reversible de tensión torsional|disminución de superenrollamiento positivo|acumulación de torsión por delante de la apertura
+Telomerasa|extremo 3′ rico en G de cromosomas lineales|extensión con molde propio de ARN|repeticiones terminales adicionales|acortamiento progresivo de extremos en líneas dependientes de esta enzima
+ARN polimerasa II|unidad nuclear de transcripción de un gen proteico|copia de ADN a precursor mensajero|pre-ARNm eucariota|descenso de transcritos primarios de genes codificantes
+Espliceosoma|sitios de corte y punto de ramificación del pre-ARNm|eliminación de intrones por transesterificación|exones unidos e intrón en lazo|retención de intrones en transcritos nucleares
+Aminoacil-ARNt sintetasa|extremo CCA del ARN de transferencia|unión selectiva de un aminoácido mediante ATP|ARNt cargado|escasez del ARNt aminoacilado correspondiente
+#Genética y división|Patrones hereditarios|12.1–13.2|el patrón|el cruce o contexto|el fenotipo observado|la explicación|el criterio diagnóstico
+Dominancia completa|Aa por Aa con A dominante y penetrancia total|tres cuartos muestran el carácter dominante|una copia de A basta para el fenotipo de AA|dos genotipos comparten el fenotipo dominante
+Dominancia incompleta|flores rojas por blancas de líneas puras con F1 rosada|heterocigoto de valor intermedio|la dosis de producto afecta la intensidad|la F2 recupera los dos colores parentales y el intermedio
+Codominancia ABO|progenitor IAIA y progenitor IBIB|descendencia con ambos antígenos A y B|expresión simultánea de dos transferasas funcionales|anti-A y anti-B aglutinan los mismos eritrocitos AB por separado
+Herencia recesiva ligada al X|madre portadora y padre sano para variante recesiva del X|la mitad esperada de hijos varones afectados sin hijas afectadas|hemicigosis masculina para el alelo recesivo|un padre no aporta su cromosoma X a hijos varones
+Herencia mitocondrial clásica|madre con variante homoplásmica de ADN mitocondrial|transmisión materna a ambos sexos sin transmisión paterna habitual|aporte citoplasmático predominante del ovocito|solo las hijas continúan la transmisión citoplasmática habitual
+Epistasis recesiva|dos loci independientes con aa enmascarando el segundo|proporción fenotípica 9 a 3 a 4|bloqueo de una etapa previa en homocigosis recesiva|las clases aaB– y aabb resultan indistinguibles
+Ligamiento parcial|cruce de prueba dihíbrido con exceso de dos tipos parentales|recombinantes presentes por debajo del 50 %|dos loci en el mismo cromosoma con intercambio ocasional|la fase de los haplotipos predice los tipos frecuentes
+Herencia poligénica aditiva|muchos loci de efecto pequeño acumulativo|variación cuantitativa casi continua|suma de contribuciones de múltiples loci|numerosos valores intermedios en la población
+#Genética y división|Consecuencias de mutaciones|13.2, 14.6, 15.1|la variante|el cambio observado|la consecuencia directa|la evidencia distintiva|el criterio de clasificación
+Sustitución sinónima|GAA pasa a GAG en el ARNm|se conserva glutamato|mismo aminoácido a pesar del cambio de codón|redundancia del código en el sitio alterado
+Sustitución de sentido erróneo|GAG pasa a GUG en el ARNm|valina reemplaza a glutamato|un aminoácido cambia sin alterar los tripletes posteriores|cambio puntual de identidad aminoacídica sin terminación
+Mutación sin sentido|UAU pasa a UAA dentro del marco|terminación prematura en lugar de tirosina|aparición de un codón de parada por sustitución|traducción detenida antes del extremo original por un nuevo stop
+Desfase por deleción|pérdida de un nucleótido dentro de una región codificante|reagrupación de tripletes posteriores|cambio del marco de lectura aguas abajo|deleción de longitud no múltiplo de tres
+Deleción en fase de un codón|eliminación exacta de un triplete codificante interno|pérdida de un residuo con conservación del marco|proteína con un aminoácido interno menos y resto conservado|deleción alineada de tres bases
+Inversión paracéntrica|segmento de un brazo gira sin incluir el centrómero|orden de genes invertido en un solo brazo|bucle de inversión sin centrómero en heterocigosis meiótica|dos roturas en el mismo brazo con reinserción invertida
+Translocación recíproca equilibrada|intercambio sin pérdida entre cromosomas no homólogos|cambio de vecindad entre dos pares cromosómicos|cuadrivalente meiótico en portador heterocigoto|redistribución entre cromosomas sin variación neta de dosis
+Trisomía libre|presencia de tres homólogos completos de un tipo|aumento de dosis de un cromosoma entero|cariotipo 2n + 1 con copia independiente|aneuploidía por ganancia de un cromosoma individual
+#Fisiología e integración|Señales endocrinas|37.1–37.5, 41.5|la hormona|el origen celular|el estímulo secretor|la diana inmediata|el efecto esperado
+Insulina|célula beta pancreática|aumento posprandial de glucosa|receptor tirosina cinasa de músculo y tejido adiposo|translocación de GLUT4 y descenso de glucemia
+Glucagón|célula alfa pancreática|descenso de glucosa durante ayuno|receptor hepático acoplado a Gs que promueve glucogenólisis|movilización de glucógeno hepático y aumento de glucemia
+Vasopresina|neuronas hipotalámicas con liberación neurohipofisaria|aumento de osmolaridad plasmática|receptor V2 del conducto colector|inserción apical de acuaporina 2
+Aldosterona|zona glomerulosa suprarrenal|aumento del potasio plasmático|receptor mineralocorticoide de la nefrona distal|aumento de reabsorción de sodio y secreción de potasio
+Parathormona|célula principal paratiroidea|caída de calcio ionizado|receptor PTH1 renal y óseo|aumento de calcemia con fosfaturia
+Cortisol|zona fasciculada suprarrenal|aumento de ACTH|receptor glucocorticoide intracelular|inducción sostenida de enzimas gluconeogénicas en el estrés
+Tiroxina|célula folicular tiroidea|aumento de TSH|receptor nuclear tiroideo tras conversión a T3|incremento del metabolismo basal
+Oxitocina|neuronas magnocelulares vinculadas a la eyección de leche|succión del pezón que desencadena el reflejo de eyección|células mioepiteliales mamarias|expulsión de leche ya producida
+#Fisiología e integración|Nefrona y equilibrio hídrico|41.2–41.5|el segmento o célula|la referencia histológica|el mecanismo|la función|la consecuencia de perder esa función
+Barrera glomerular|endotelio fenestrado, membrana basal y podocitos|ultrafiltración selectiva por presión|retención de proteínas plasmáticas grandes|albuminuria por daño de diafragma de filtración
+Túbulo proximal|epitelio cúbico con borde en cepillo prominente|cotransporte apical de glucosa con sodio|recuperación masiva de nutrientes filtrados|glucosuria con glucemia normal
+Rama descendente delgada|epitelio plano del asa que penetra en la médula|salida pasiva de agua por alta permeabilidad|concentración del líquido tubular al descender|menor concentración de fluido en la punta del asa
+Rama ascendente gruesa|segmento de retorno de epitelio cúbico impermeable al agua|cotransportador NKCC2|generación activa del gradiente medular externo|menor multiplicación a contracorriente por fallo en transporte de Na-K-2Cl
+Túbulo distal temprano|epitelio cortical posterior a la mácula densa sin borde prominente|cotransporte electroneutro NCC|dilución cortical por reabsorción de NaCl sensible a tiazidas|pérdida salina con hipocalciuria de tipo Gitelman
+Célula principal del colector|célula clara distal con escasas microvellosidades|entrada de sodio por ENaC|ajuste de secreción de potasio bajo aldosterona|hiperpotasemia por resistencia epitelial mineralocorticoide
+Célula intercalada alfa|célula oscura del colector con bombas apicales de protones|secreción de H⁺ por ATPasa apical|acidificación final de orina|acidosis tubular distal con incapacidad para bajar el pH urinario
+Célula granular yuxtaglomerular|músculo liso modificado de arteriola aferente|liberación de renina ante menor estiramiento|inicio del eje renina-angiotensina|respuesta deficiente de renina a baja perfusión
+#Fisiología e integración|Inmunidad|42.1–42.4|la población|el rasgo celular|la actividad|el mecanismo o mediador|la alteración al perderla
+Neutrófilo|núcleo segmentado y gránulos finos|fagocitosis temprana en inflamación aguda|estallido oxidativo de granulocitos polimorfonucleares|disminución del infiltrado purulento temprano
+Eosinófilo|núcleo bilobulado y gránulos acidófilos|respuesta efectora frente a helmintos|proteína básica mayor|menor degranulación antiparasitaria eosinófila
+Mastocito|célula tisular con gránulos metacromáticos|hipersensibilidad inmediata local|liberación de histamina tras entrecruzamiento de IgE|menor reacción inmediata cutánea mediada por IgE
+Plasmocito|núcleo excéntrico y retículo rugoso abundante|secreción de grandes cantidades de anticuerpo|inmunoglobulina soluble de especificidad clonal|descenso de títulos de anticuerpos secretados
+Linfocito T CD8 efector|TCR con correceptor CD8|citotoxicidad adaptativa restringida por MHC I|reconocimiento de péptido específico en MHC I|menor eliminación selectiva de células que presentan el péptido reconocido
+Linfocito T colaborador folicular|linfocito CD4 con CXCR5 en centro germinal|ayuda a linfocitos B en folículos|CD40L e IL-21 en la reacción germinal|menor maduración de afinidad dependiente de ayuda T
+Célula NK|linfocito granular sin TCR reordenado|citotoxicidad innata contra dianas con MHC I reducido|balance de receptores activadores e inhibidores sin especificidad clonal T|pérdida de vigilancia de lo propio ausente
+Célula dendrítica convencional|célula migratoria con prolongaciones y alta coestimulación|activación inicial de linfocitos T vírgenes|presentación en ganglio con CD80 y CD86|inicio deficiente de respuesta T primaria
+#Fisiología e integración|Fisiología vegetal|30.1–30.6|el elemento|la posición|el proceso|el rasgo funcional|el efecto de una lesión localizada
+Vaso de xilema|conducto leñoso interno del haz vascular de tallo eudicotiledóneo|ascenso de agua y minerales|elementos muertos lignificados con placas de perforación|disminución de conductividad hidráulica por embolia
+Tubo criboso de floema|tejido conductor externo al cámbium de tallo leñoso|transporte de sacarosa entre fuente y sumidero|elementos vivos enucleados unidos por placas cribosas|acumulación de azúcares por encima de un anillado
+Células oclusivas|epidermis a ambos lados de un poro|regulación de intercambio gaseoso|cambios de turgencia que alteran apertura estomática|fallo de cierre de poros ante sequía
+Endodermis radical|última capa cortical que rodea al cilindro central de la raíz|control del acceso apoplástico a la estela|banda de Caspary|entrada no selectiva de solutos por paredes hacia el cilindro vascular
+Pelo radical|extensión de célula epidérmica de zona de diferenciación|aumento de superficie absorbente en suelo|prolongación unicelular no vascular|menor contacto de la raíz con la solución del suelo
+Cámbium vascular|meristemo lateral entre madera y floema|crecimiento secundario en grosor|produce xilema hacia dentro y floema hacia fuera|interrupción local de formación de anillos de madera
+Meristemo apical caulinar|extremo vegetativo del brote|producción primaria de primordios foliares|células indiferenciadas en la yema terminal|detención del desarrollo del ápice con posible brotación lateral
+Mesófilo en empalizada|bajo la epidermis superior de hoja dorsiventral típica|asimilación fotosintética en la zona más iluminada|células alargadas densamente provistas de cloroplastos|caída de fijación de carbono en el tejido columnar subepidérmico
+#Evolución y método|Evaluación de evidencia|Curtis 2–7|el concepto|la situación|el propósito|la pregunta de control|la precaución metodológica
+Hipótesis explicativa|se propone que la sombra reduce la pérdida de agua|plantear una causa contrastable|¿qué mecanismo podría explicar la asociación?|formular una explicación que admita refutación
+Predicción deductiva|se anticipa menor pérdida de masa bajo sombra antes de observar los datos|derivar una consecuencia medible de una explicación|¿qué se espera observar si el mecanismo opera?|especificar dirección del efecto antes de medir
+Control negativo|un grupo recibe solo el vehículo sin el factor activo|estimar la respuesta de fondo|¿hay respuesta sin el componente examinado?|mantener las manipulaciones salvo el componente activo
+Control positivo|se incluye una referencia que produce una respuesta conocida|verificar que el sistema detecta un efecto real|¿puede el sistema revelar una respuesta esperada?|confirmar la sensibilidad del ensayo antes de interpretar ausencia de efecto
+Asignación aleatoria|un sorteo distribuye unidades entre los grupos|reducir diferencias sistemáticas iniciales|¿dependió la asignación de la condición inicial?|evitar que el investigador escoja el tratamiento según el estado del individuo
+Enmascaramiento del evaluador|quien puntúa imágenes desconoce su grupo|limitar sesgo de observación por expectativas|¿sabía el corrector qué grupo debía mejorar?|ocultar códigos de grupo durante la puntuación
+Réplica biológica|se comparan individuos independientes por condición|estimar variación entre organismos|¿cuántos individuos independientes aportan datos?|no contar mediciones del mismo individuo como sujetos nuevos
+Repetición técnica|se mide varias veces la misma muestra|estimar imprecisión instrumental|¿cuánto fluctúa la lectura del mismo material?|resumir lecturas repetidas sin inflar el tamaño biológico
+#Evolución y método|Cambio evolutivo|Curtis 8–12 y OpenStax 18–19|el proceso|la observación|la causa|la predicción característica|el criterio de contraste
+Selección direccional|un extremo del rasgo deja más descendencia|ventaja reproductiva heredable en una dirección|desplazamiento sostenido de la media hacia ese extremo|éxito reproductivo aumenta a lo largo del gradiente fenotípico
+Selección estabilizadora|los individuos intermedios sobreviven mejor que ambos extremos|eliminación diferencial de variantes extremas|menor varianza alrededor de un óptimo estable|máxima aptitud cerca de la media
+Selección disruptiva|ambos extremos prosperan y los intermedios fracasan|ventaja de especialistas en dos recursos|distribución potencialmente bimodal|mínimo de aptitud en fenotipos intermedios
+Efecto fundador|pocos colonizadores forman una población aislada|muestreo aleatorio de alelos al colonizar|frecuencias iniciales insulares divergentes por azar|nueva población originada por una fracción de la fuente
+Cuello de botella|una catástrofe aleatoria diezma la población residente|reducción brusca del tamaño efectivo en el sitio original|diversidad baja incluso después de recuperar el censo|pérdida de diversidad ligada a un colapso demográfico documentado
+Flujo génico|inmigrantes fértiles aportan alelos a una población|intercambio reproductivo entre demes|homogeneización de frecuencias entre poblaciones conectadas|alelos de origen externo en descendientes locales
+Apareamiento consanguíneo|los progenitores comparten antepasados cercanos|mayor probabilidad de identidad por descendencia|exceso de homocigotos sin cambio alélico necesario|tramos largos de homocigosis por parentesco
+Selección dependiente de frecuencia negativa|el fenotipo raro gana ventaja al escasear|éxito relativo decreciente con la frecuencia propia|mantenimiento de variantes por ventaja de rareza|la dirección de la ventaja se invierte al intercambiar abundancias
+#Evolución y método|Relaciones ecológicas|45.6, 46.1–46.2|la interacción|el ejemplo|el balance de efectos|el mecanismo|la evidencia experimental
+Mutualismo|polinizador que obtiene néctar y aumenta la producción de semillas|beneficio recíproco|intercambio de recurso por servicio|retirar cualquiera de los dos reduce la aptitud del otro
+Comensalismo|epífita que obtiene soporte sin efecto medible sobre el árbol|beneficio unilateral con hospedador neutro|uso inocuo de una estructura ajena|la epífita pierde soporte al retirar el árbol pero la exclusión de epífitas no cambia su crecimiento
+Competencia interespecífica|dos plantas agotan una reserva compartida de nitrógeno|perjuicio mutuo por recurso limitante|explotación compartida de un recurso escaso|retirar cualquiera de las dos mejora el crecimiento de la restante
+Depredación típica|un búho captura y consume roedores|ganancia del consumidor y muerte inmediata de la presa|captura letal de individuos completos|aumenta la supervivencia de presas al excluir al cazador
+Parasitismo crónico|una tenia obtiene nutrientes de un vertebrado vivo|ganancia sostenida a costa de un hospedador vivo|extracción prolongada de recursos del hospedador|el hospedador recupera condición corporal tras eliminar el endoparásito
+Herbivoría foliar parcial|orugas consumen parte de las hojas sin matar la planta|ganancia del consumidor y pérdida de área fotosintética|retirada de tejido vegetal vivo|aumenta la superficie foliar intacta al excluir orugas
+Amensalismo|un animal pisa plántulas sin obtener beneficio ni sufrir coste|daño unilateral con agente neutro|perturbación incidental sin consumo|las plántulas sobreviven mejor al impedir el pisoteo sin efecto en el animal
+Facilitación indirecta por cascada trófica|un carnívoro favorece plantas al reducir herbívoros|beneficio indirecto al productor mediado por un tercer nivel|liberación del productor frente al consumo por una presa del carnívoro|la retirada de carnívoros incrementa herbívoros y reduce vegetación
+#Evolución y método|Aislamiento y especiación|18.2–18.3|la barrera|el ejemplo observado|el momento de separación|la explicación|el dato discriminante
+Aislamiento temporal|dos especies de ranas se reproducen en meses distintos|antes del encuentro por desfase estacional|asincronía reproductiva|las áreas coinciden pero no las fechas de apareamiento
+Aislamiento de hábitat|insectos de una región se aparean en plantas hospederas distintas|antes del encuentro por elección de microambiente|diferencia de nicho reproductivo|coinciden en época y región pero no en planta de cortejo
+Aislamiento conductual|hembras rechazan el canto de otra especie simpátrica|durante el reconocimiento de pareja|discriminación de señales de cortejo|la respuesta cambia al reproducir cantos distintos
+Aislamiento mecánico|piezas copuladoras incompatibles impiden transferencia|al intentar la unión física|desajuste morfológico entre estructuras reproductoras|hay cortejo aceptado pero falla el acoplamiento
+Aislamiento gamético|gametos de erizos distintos no se fusionan al encontrarse|después del contacto de gametos antes del cigoto|incompatibilidad de reconocimiento celular|los gametos coinciden pero falta fecundación
+Inviabilidad híbrida|el embrión interespecífico detiene su desarrollo|después del cigoto antes de la madurez de F1|incompatibilidad del desarrollo híbrido|se forma el cigoto pero no llega a adulto
+Esterilidad híbrida|la mula adulta no produce gametos funcionales en el caso típico|en la gametogénesis de la primera generación|problema de apareamiento cromosómico durante meiosis híbrida|adultos F1 sanos sin fertilidad
+Deterioro híbrido en F2|híbridos fértiles producen descendencia de baja viabilidad|en generaciones posteriores a la primera híbrida|recombinación que rompe combinaciones compatibles de F1|F1 viable y fértil con pérdida de aptitud en F2
