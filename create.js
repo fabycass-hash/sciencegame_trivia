@@ -4,7 +4,7 @@ const savedSets=()=>JSON.parse(localStorage.getItem('sabe-sets')||'[]')
 function creator(){
  loadId++
  const sets=savedSets()
- page('Crear trivia',`<p>Diseña tus propias partidas de 10 o 30 preguntas. Solo se guardan en este dispositivo.</p>
+ page('Crear cuestionario',`<p>Diseña tus propias evaluaciones de 10 o 30 preguntas. Solo se guardan en este dispositivo.</p>
  <div class="list">${row('Manual · escribir preguntas','manual()','layers')}${row('Documento · generar desde PDF','documentPage()','book-open')}</div>
  <h2>Mi biblioteca</h2><div class="list">${sets.map((s,i)=>row(s.title+' · '+s.items.length+' preguntas','manual('+i+')')).join('')||'<p>Todavía no tienes trivias guardadas.</p>'}</div>`)
 }
@@ -14,9 +14,9 @@ function manual(idx=-1){
 }
 function editor(){
  const count=draft.items.length
- page('Editar trivia',`<p>${count} de 30 preguntas · ${count<10?'Necesitas '+(10-count)+' más para jugar':'Versión rápida disponible'}</p>
- <label>Título<input maxlength="70" placeholder="Mi trivia" value="${esc(draft.title)}" oninput="draft.title=this.value"></label>
- <div class="actions">${count<30?btn('Añadir pregunta','itemForm()','active'):''}${btn('Guardar','saveSet()')}${count>=10?btn(icon('play')+' Jugar','playSet()','active'):''}${editIndex>=0?btn('Eliminar trivia','removeSet()'):''}</div>
+ page('Editar cuestionario',`<p>${count} de 30 preguntas · ${count<10?'Necesitas '+(10-count)+' más para empezar':'Versión rápida disponible'}</p>
+ <label>Título<input maxlength="70" placeholder="Mi cuestionario" value="${esc(draft.title)}" oninput="draft.title=this.value"></label>
+ <div class="actions">${count<30?btn('Añadir pregunta','itemForm()','active'):''}${btn('Guardar','saveSet()')}${count>=10?btn(icon('play')+' Iniciar','playSet()','active'):''}${editIndex>=0?btn('Eliminar trivia','removeSet()'):''}</div>
  <p class="small">Comprueba el enunciado, las opciones y la respuesta correcta. Guarda antes de salir.</p>
  <div class="list">${draft.items.map(([q,a],i)=>btn('<span>'+ (i+1)+'. '+esc(q)+'<br><small class="muted">Correcta · '+esc(a[0])+'</small></span>'+icon('chevron-right'),'itemForm('+i+')','option')).join('')}</div>`,'creator()')
 }
@@ -49,10 +49,10 @@ function updateItem(e,i){
  draft.items[i<0?draft.items.length:i]=[q,a];modal.close();editor()
 }
 function playSet(){
- choose(draft.title||'Mi trivia',shuffle(draft.items.map(([q,a])=>['Personal','',q,a,'','',1])),false,[],false,true)
+ choose(draft.title||'Mi cuestionario',shuffle(draft.items.map(([q,a])=>['Personal','',q,a,'','',1])),false,[],false,true)
 }
 function documentPage(){
- page('Trivia desde PDF',`<p>Selecciona un PDF de 1 a 4 páginas con texto seleccionable. Su contenido se procesa aquí. Evita datos personales.</p>
+ page('Cuestionario desde PDF',`<p>Selecciona un PDF de 1 a 4 páginas con texto seleccionable. Su contenido se procesa aquí. Evita datos personales.</p>
  <label>Documento<input type="file" accept="application/pdf,.pdf" id="document"></label>
  <label>Versión<select id="amount"><option value="10">Rápida · 10 preguntas</option><option value="30">Completa · 30 preguntas</option></select></label>
  ${btn('Generar preguntas','generatePDF(this)','wide primary')}<p role="status" id="status"></p>
@@ -93,7 +93,7 @@ async function generatePDF(button){
   }
   if(!text.trim())throw Error('No se detectó texto seleccionable. Usa un PDF con texto.')
   if(id!==loadId||!status.isConnected)return
-  draft={title:'Trivia del documento',items:fromText(text,n)}
+  draft={title:'Cuestionario del documento',items:fromText(text,n)}
   editIndex=-1;editor()
  }catch(e){status.textContent=doc||e.message.includes('25 MB')?e.message:'No se pudo abrir el PDF. Usa un archivo válido, sin contraseña.'}
  finally{button.disabled=false;if(doc)await doc.destroy()}
