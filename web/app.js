@@ -14,7 +14,7 @@ function local(action,p){
  if(player.day!==day){player.day=day;player.used=0}
  if(action==='start'){if(player.used>=2)throw Error('Has usado las dos trivias de hoy.');player.used++;player.last=p}
  if(action==='finish')player.history.unshift([player.last.title,p.score,p.count||player.last.total])
- if(action==='seen')player.seen=[...new Set([...(player.seen||[]).filter(k=>k!==p.id),p.id])].slice(-4000)
+ if(action==='seen')player.seen=[...new Set([...(player.seen||[]).filter(k=>k!==p.id),p.id])].slice(-6000)
  u[name]=player;localStorage.setItem('sabe',JSON.stringify(u));return player
 }
 async function api(action,p={}){return local(action,p)}
@@ -76,6 +76,7 @@ function sources(){
  <p>La web solicita archivos al proveedor de alojamiento, que puede recibir la IP y datos técnicos de conexión. El archivo descargado y la APK permiten jugar sin red. Puedes eliminar la información desde el perfil o limpiar los datos del sitio. Los perfiles gratuitos tienen dos partidas al día. Esta edición no realiza cobros.</p>
  ${btn('Borrar los datos de sabe','erase()','soft')}
  <h2>Uso y contenido</h2><p>Para aprendizaje y entretenimiento personal. Usa únicamente material que tengas derecho a procesar. Revisa las preguntas automáticas antes de jugar. Los puntos no tienen valor económico. Los ejercicios no sustituyen orientación profesional, jurídica o médica.</p>
+ <p>Estudio por niveles · Preguntas originales y referencias de lectura temática. La dificultad es orientativa. Algunas fichas agrupan músculos seriados y otras distinguen porciones de un mismo músculo. Los temas no cubren todas las variantes anatómicas.</p>
  <h3>Banco local · ${bank.length.toLocaleString('es-CL')} preguntas</h3>
  <p>Anatomía y Biología incluyen 1.024 preguntas de asociación por disciplina a partir de 128 perfiles cada una, además de 12 casos clínicos y 12 ejercicios con gráficos. El atlas añade ${bodyItems.length} ejercicios sobre ${bodyItems.length/3} conceptos. La yincana reúne ${imageItems.length} estaciones. Dibujos y micrografías de OpenStax, Anatomy and Physiology 2e. TAC de Visible Human Male, University of Denver / NLM, doi 10.56902/COB.vh.2022.2. Adaptaciones y marcadores bajo CC BY 4.0. Créditos en Licencias. En otros módulos existen variantes numéricas. Las duraciones se ajustan al contenido disponible sin rellenar sesiones con repeticiones.</p>
  <p>Buja y Krueger, Netter. Anatomía patológica. Selección de lecturas y 65 ejercicios originales con referencias a páginas del PDF. Las 15 estaciones de este libro requieren una copia local compatible.</p><p>Laboratorio visual · OpenStax, Biology 2e y Anatomy and Physiology 2e. Frotis de la Universidad de Michigan. Encuadres y señalización adaptados bajo CC BY 4.0.</p><h3>Lecturas y material visual</h3><p>Rouvière y Delmas, Anatomía humana, 11.ª ed., tomo 4, sistema nervioso central. Las referencias de teoría indican páginas del PDF. Curtis, Biología (2008), introducción, pp. 2–12 del PDF. OpenStax, Biology 2e, capítulos indicados en cada corrección. Ejercicios originales de asociación, sin validación psicométrica ni revisión docente independiente.</p>
@@ -137,7 +138,7 @@ let duration
 function choose(title,qs,reto=false,pool=[],long=false,custom=false){
  const scientific=!!qs[0]?.[7],station=['Yincana','Lámina','Laboratorio visual'].includes(qs[0]?.[0])
  if(!scientific&&!custom)qs=cleanSession(qs)
- const targets=qs[0]?.[0]==='Anatomía patológica'&&qs.length===13?[10,13]:station?unique([10,30,65,qs.length]):qs.length===12&&scientific?[10,12]:reto?[10,15]:long?[10,30,65]:custom?[10,30]:[10]
+ const targets=qs[0]?.course?unique([10,30,65,Math.min(qs.length,65)]):qs[0]?.[0]==='Anatomía patológica'&&qs.length===13?[10,13]:station?unique([10,30,65,qs.length]):qs.length===12&&scientific?[10,12]:reto?[10,15]:long?[10,30,65]:custom?[10,30]:[10]
  const lengths=targets.filter(n=>n<=qs.length)
  if(!lengths.length&&qs.length&&!custom)lengths.push(qs.length)
  duration=n=>{

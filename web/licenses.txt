@@ -791,3 +791,14 @@ Anatomy and Physiology 2e · https://github.com/openstax/osbooks-anatomy-physiol
 2420_Large_Intestine.jpg
 804_Humerus_and_Elbow.jpg
 810_Femur_and_Patella.jpg
+1120_Muscles_that_Move_the_Forearm.jpg
+1106_Front_and_Side_Views_of_the_Muscles_of_Facial_Expressions.jpg
+1110_Muscle_of_the_Anterior_Neck.jpg
+1123_Muscles_of_the_Leg_that_Move_the_Foot_and_Toes.jpg
+1112_Muscles_of_the_Abdomen.jpg
+709_Sphenoid_Bone.jpg
+0327_Translation.jpg
+1225_Chemical_Synapse.jpg
+0314_Golgi_Apparatus.jpg
+0321_DNA_Macrostructure.jpg
+1209_Glial_Cells_of_the_CNS-02.jpg

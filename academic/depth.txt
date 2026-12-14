@@ -1,0 +1,486 @@
+#Muscular|Miembro superior|Cintura escapular y hombro|11.5
+Trapecio|eleva los hombros mediante sus fibras superiores|recibe la inervación motora del XI par y rota superiormente la escápula con sus porciones superior e inferior
+Elevador de la escápula|eleva el ángulo superior de la escápula desde el cuello|une las transversas de C1 a C4 con el borde medial por encima de la espina
+Romboides menor|retrae la escápula por encima del romboides mayor|va del ligamento nucal y C7–T1 a la raíz de la espina escapular
+Romboides mayor|retrae el borde medial escapular por debajo del romboides menor|se origina en T2–T5 y se fija entre la raíz de la espina y el ángulo inferior
+Serrato anterior|mantiene la escápula aplicada a las costillas al empujar|al perder la función del torácico largo causa prominencia del borde medial contra resistencia
+Pectoral menor|une costillas y proceso coracoides bajo el pectoral mayor|divide topográficamente la arteria axilar en tres porciones
+Subclavio|desciende y estabiliza la clavícula desde la primera costilla|ocupa el surco de la cara inferior del tercio medio clavicular
+Pectoral mayor|forma el pliegue axilar anterior y aduce el brazo|termina en el labio lateral del surco intertubercular
+Dorsal ancho|extiende y aduce el brazo desde la región dorsolumbar|recibe el nervio toracodorsal y termina en el fondo del surco intertubercular
+Redondo mayor|aduce y rota medialmente el brazo desde el ángulo inferior escapular|se fija al labio medial del surco intertubercular y recibe el subescapular inferior
+Deltoides|forma el relieve del hombro y abduce el brazo con sus fibras medias|pierde eficacia tras lesión del nervio axilar en el cuello quirúrgico y termina en la tuberosidad lateral humeral
+Supraespinoso|inicia la abducción desde la fosa superior a la espina escapular|pasa bajo el acromion para fijarse en la faceta superior del tubérculo mayor
+Infraespinoso|rota lateralmente el brazo desde la fosa inferior a la espina escapular|termina en la faceta media del tubérculo mayor y recibe el nervio supraescapular
+Redondo menor|es el rotador lateral del manguito situado bajo el infraespinoso|forma el límite superior posterior del espacio cuadrangular y recibe el nervio axilar
+Subescapular|es el rotador medial del manguito que ocupa la cara costal escapular|su tendón cruza por delante de la cápsula glenohumeral hasta el tubérculo menor
+#Muscular|Miembro superior|Brazo y codo|11.5
+Cabeza corta del bíceps braquial|es la porción medial del bíceps del brazo|comparte origen coracoideo con el coracobraquial y participa en la supinación
+Cabeza larga del bíceps braquial|es la porción lateral del bíceps del brazo|su tendón proximal nace en la región supraglenoidea y recorre el surco intertubercular
+Coracobraquial|flexiona y aduce el brazo sin cruzar el codo|suele ser atravesado por el musculocutáneo antes de fijarse en la cara medial humeral
+Braquial|flexiona el codo desde la profundidad del bíceps independientemente de la pronosupinación|se fija a la tuberosidad y proceso coronoides de la ulna y puede recibir una rama radial lateral
+Braquiorradial|flexiona el codo con el pulgar hacia arriba|recibe el radial y termina proximal a la estiloides del radio
+Cabeza larga del tríceps braquial|es la única porción del tríceps que cruza el hombro|se origina en el tubérculo infraglenoideo y separa los espacios triangular y cuadrangular
+Cabeza lateral del tríceps braquial|forma el relieve superficial posterolateral del brazo extensor|nace en el húmero posterior por encima del surco radial
+Cabeza medial del tríceps braquial|forma el plano profundo del tríceps del brazo|nace en la cara posterior humeral inferior al surco del nervio radial
+Ancóneo|es el pequeño extensor triangular de la cara posterior del codo|se extiende del epicóndilo lateral al olécranon lateral y a la ulna proximal
+Supinador|rodea el radio proximal para girar la palma hacia delante|su arco fibroso proximal cubre el paso de la rama profunda del nervio radial
+#Muscular|Miembro superior|Antebrazo|11.5
+Pronador redondo|prona el antebrazo desde la región medial del codo|el mediano pasa habitualmente entre sus cabezas humeral y ulnar
+Pronador cuadrado|prona el antebrazo desde su extremo distal|une las caras anteriores distales de ulna y radio bajo los flexores profundos
+Flexor radial del carpo|flexiona la muñeca con desviación radial|su tendón pasa por un canal propio en el trapecio hacia la base del segundo metacarpiano
+Flexor ulnar del carpo|flexiona la muñeca con desviación ulnar|entre sus dos cabezas entra el nervio ulnar y su tendón incluye el pisiforme
+Palmar largo|tensa la aponeurosis palmar al flexionar la muñeca|su tendón inconstante cruza superficial al retináculo flexor en la línea media
+Flexor superficial de los dedos|flexiona las interfalángicas proximales de los dedos segundo a quinto|cada tendón se bifurca para rodear al flexor profundo antes de alcanzar la falange media
+Flexor profundo de los dedos|flexiona las interfalángicas distales de los cuatro dedos mediales|recibe inervación del interóseo anterior para el sector lateral y del ulnar para el medial
+Flexor largo del pulgar|flexiona la articulación interfalángica del primer dedo de la mano|nace en el radio anterior y llega a la base palmar de la falange distal del pulgar
+Extensor radial largo del carpo|extiende la muñeca y se dirige al segundo metacarpiano|se origina en la cresta supracondílea lateral y comparte el segundo compartimento dorsal
+Extensor radial corto del carpo|extiende la muñeca y termina en el tercer metacarpiano|su origen epicondíleo lateral suele afectarse en la tendinopatía lateral del codo
+Extensor de los dedos|extiende las metacarpofalángicas de los cuatro dedos mediales|sus tendones del cuarto compartimento se comunican por conexiones intertendinosas dorsales
+Extensor del meñique|añade extensión independiente al quinto dedo de la mano|ocupa el quinto compartimento dorsal de la muñeca
+Extensor ulnar del carpo|combina extensión de muñeca con desviación ulnar|pasa por el sexto compartimento dorsal hacia la base del quinto metacarpiano
+Abductor largo del pulgar|separa el primer metacarpiano con un tendón procedente del antebrazo|comparte el primer compartimento dorsal y termina en la base del primer metacarpiano
+Extensor corto del pulgar|extiende principalmente la falange proximal del pulgar|forma con el abductor largo el borde lateral de la tabaquera y llega a la falange proximal
+Extensor largo del pulgar|extiende la interfalángica del pulgar|cambia de dirección alrededor del tubérculo dorsal radial y limita medialmente la tabaquera
+Extensor del índice|permite levantar el segundo dedo de manera independiente|su tendón acompaña al extensor común en el cuarto compartimento y llega a la expansión del índice
+#Muscular|Miembro superior|Mano|11.5
+Abductor corto del pulgar|separa el pulgar perpendicularmente a la palma desde la eminencia tenar|se fija a la base lateral de la falange proximal y constituye el plano superficial lateral tenar
+Flexor corto del pulgar|flexiona la metacarpofalángica del pulgar desde la eminencia tenar|sus cabezas superficial y profunda pueden recibir respectivamente ramas del mediano y del ulnar
+Oponente del pulgar|rota el primer metacarpiano para enfrentar el pulpejo a otros dedos|termina en la cara lateral de la diáfisis del primer metacarpiano bajo el abductor corto
+Aductor del pulgar|aproxima el pulgar al índice en la pinza lateral|presenta cabezas oblicua y transversa y su debilidad produce el signo de Froment
+Palmar corto|arruga la piel de la eminencia hipotenar|es un músculo subcutáneo dependiente de la rama superficial del ulnar
+Abductor del meñique de la mano|aleja el quinto dedo del eje de la mano|parte del pisiforme y llega al lado ulnar de la falange proximal del quinto dedo
+Flexor corto del meñique de la mano|flexiona la quinta metacarpofalángica desde la región hipotenar|une el gancho del ganchoso con la base de la falange proximal del quinto dedo
+Oponente del meñique|desplaza hacia delante el quinto metacarpiano para ahuecar la palma|se inserta en el borde ulnar del quinto metacarpiano en el plano hipotenar profundo
+Lumbricales de la mano|flexionan las metacarpofalángicas y extienden las interfalángicas desde tendones flexores|se originan en los tendones del flexor profundo y los dos laterales reciben el mediano
+Interóseos dorsales de la mano|separan los dedos respecto al eje del tercer dedo|son cuatro músculos bipennados y el primero forma el relieve dorsal entre pulgar e índice
+Interóseos palmares|aproximan índice, anular y meñique al eje del tercer dedo|son habitualmente tres músculos unipennados dependientes de la rama profunda del ulnar
+#Muscular|Miembro inferior|Cadera y muslo|11.6
+Ilíaco|ocupa la fosa ilíaca y flexiona la cadera|recibe el nervio femoral y converge con el psoas mayor hacia el trocánter menor
+Psoas mayor|une la columna lumbar con el fémur y flexiona la cadera|alberga en su espesor al plexo lumbar y recibe ramas anteriores lumbares directas
+Glúteo mayor|extiende con potencia la cadera al levantarse de una silla|recibe el glúteo inferior y se fija en el tracto iliotibial y la tuberosidad glútea
+Glúteo medio|estabiliza la pelvis en apoyo monopodal desde un plano superficial al glúteo menor|termina en la cara lateral del trocánter mayor y su insuficiencia deja caer la hemipelvis opuesta
+Glúteo menor|es el más profundo de los tres glúteos|se fija en la cara anterior del trocánter mayor y recibe el nervio glúteo superior
+Tensor de la fascia lata|tensa el tracto iliotibial desde la zona anterolateral de la cadera|nace junto a la espina ilíaca anterosuperior y recibe el nervio glúteo superior
+Piriforme|es un rotador lateral que sale de la pelvis desde el sacro|divide el foramen isquiático mayor en pasos supra e infrapiriforme
+Obturador interno|rota lateralmente el muslo desde la cara pélvica de la membrana obturatriz|su tendón gira sobre la escotadura isquiática menor y queda entre los gemelos
+Obturador externo|rota lateralmente el muslo desde la cara externa de la membrana obturatriz|pasa por debajo del cuello femoral hacia la fosa trocantérica y recibe el nervio obturador
+Gemelo superior|acompaña por arriba al tendón del obturador interno|nace en la espina isquiática y suele compartir nervio con el obturador interno
+Gemelo inferior|acompaña por abajo al tendón del obturador interno|nace en la tuberosidad isquiática y recibe el nervio del cuadrado femoral
+Cuadrado femoral|es un rotador lateral rectangular situado bajo el gemelo inferior|une la tuberosidad isquiática con el tubérculo cuadrado de la cresta intertrocantérica
+Sartorio|cruza oblicuamente la cara anterior del muslo hasta la rodilla medial|forma el borde lateral del triángulo femoral y es el componente más anterior de la pata de ganso
+Recto femoral|es la porción del cuádriceps que también flexiona la cadera|su cabeza directa nace en la espina ilíaca anteroinferior y la refleja sobre el acetábulo
+Vasto lateral|forma la porción externa del cuádriceps|nace en parte del trocánter mayor y el labio lateral de la línea áspera para alcanzar la patela
+Vasto medial|forma el relieve interno distal del cuádriceps|sus fibras oblicuas distales contribuyen a contrarrestar el desplazamiento lateral patelar
+Vasto intermedio|queda profundo al recto femoral en el plano anterior del muslo|se origina en la superficie anterior y lateral de la diáfisis femoral bajo el único vientre biarticular del cuádriceps
+Articular de la rodilla|eleva la bolsa suprapatelar durante la extensión|pequeños fascículos profundos al vasto intermedio retraen la sinovial para evitar su atrapamiento
+Pectíneo|flexiona y aduce el muslo desde el pecten del pubis|forma parte del suelo del triángulo femoral y suele recibir inervación femoral pese a su acción aductora
+Aductor largo|es el aductor superficial que bordea medialmente el triángulo femoral|va del cuerpo del pubis al tercio medio de la línea áspera por delante del aductor corto
+Aductor corto|se sitúa profundo al aductor largo y anterior al mayor|separa habitualmente las ramas anterior y posterior del nervio obturador
+Aductor mayor|es el aductor más extenso y tiene una porción isquiotibial|su hiato permite el paso de los vasos femorales a la fosa poplítea
+Grácil|es el aductor superficial delgado que también cruza la rodilla|recibe el obturador y llega a la tibia entre los tendones sartorio y semitendinoso
+Cabeza larga del bíceps femoral|extiende la cadera y contribuye al borde superolateral de la fosa poplítea|comparte origen isquiático con el semitendinoso y recibe la división tibial del ciático antes de llegar a la fíbula
+Cabeza corta del bíceps femoral|flexiona la rodilla sin cruzar la cadera desde el fémur posterior|nace en la línea áspera y recibe la división fibular común del ciático
+Semitendinoso|es un isquiotibial medial de tendón distal largo y superficial|se fija en la pata de ganso por detrás del grácil
+Semimembranoso|es el isquiotibial medial con tendón proximal aplanado|su expansión desde la tibia posteromedial refuerza el ligamento poplíteo oblicuo
+#Muscular|Miembro inferior|Pierna|11.6
+Tibial anterior|eleva el dorso del pie y lo invierte|su tendón pasa por delante del tobillo hacia el cuneiforme medial y el primer metatarsiano
+Extensor largo del hallux|eleva el dedo gordo desde la pierna anterior|su tendón llega a la falange distal del primer dedo y queda medial a la arteria dorsal del pie en el tobillo
+Extensor largo de los dedos del pie|extiende los cuatro dedos laterales desde la pierna|forma cuatro tendones dorsales que se dividen en bandas para las falanges medias y distales
+Fibular tercero|combina dorsiflexión y eversión desde la región anterior|se inserta en el dorso de la base del quinto metatarsiano y recibe el fibular profundo
+Fibular largo|evierte el pie y cruza la planta hasta el primer radio|su tendón atraviesa el surco del cuboides y sostiene el arco transverso
+Fibular corto|evierte el pie y termina en el quinto metatarsiano desde la pierna lateral|pasa detrás del maléolo lateral por delante del tendón fibular largo hasta la tuberosidad del quinto metatarsiano
+Gastrocnemio|forma dos vientres superficiales en la pantorrilla y también flexiona la rodilla|sus cabezas delimitan inferiormente la fosa poplítea y pierden eficacia plantar con la rodilla flexionada
+Sóleo|mantiene la flexión plantar con la rodilla flexionada desde la profundidad del gastrocnemio|bajo su arco tendinoso pasan el nervio tibial y vasos hacia el compartimento posterior profundo
+Plantar|es el pequeño músculo posterior con vientre corto y tendón extremadamente largo|nace cerca de la línea supracondílea lateral femoral y su tendón desciende entre gastrocnemio y sóleo
+Poplíteo|desbloquea la rodilla al iniciar la flexión|rota lateralmente el fémur sobre la tibia fija y se fija por encima de la línea del sóleo
+Tibial posterior|invierte y flexiona plantarmente el pie desde el compartimento posterior profundo|su tendón es el más anterior tras el maléolo medial y se fija principalmente en el navicular
+Flexor largo de los dedos del pie|flexiona las falanges distales de los cuatro dedos laterales del pie|su tendón da origen a los lumbricales plantares y recibe al cuadrado plantar
+Flexor largo del hallux|flexiona la falange distal del dedo gordo durante el impulso|su tendón discurre bajo el sustentáculo del talo tras pasar entre los tubérculos posteriores del talo
+#Muscular|Miembro inferior|Pie|11.6
+Extensor corto de los dedos del pie|extiende los dedos segundo a cuarto desde el dorso del pie|nace del calcáneo superolateral y se une a tres tendones extensores largos
+Extensor corto del hallux|extiende la falange proximal del primer dedo desde el dorso del pie|la porción medial del grupo extensor corto se fija en la base dorsal de la falange proximal del hallux
+Abductor del hallux|separa el dedo gordo y forma el borde medial de la planta|el nervio plantar medial discurre profundo a este músculo superficial nacido en el calcáneo
+Flexor corto de los dedos del pie|flexiona las interfalángicas proximales de los cuatro dedos laterales desde la planta|sus cuatro tendones perforados dejan pasar los flexores largos antes de fijarse en las falanges medias
+Abductor del quinto dedo del pie|forma el margen lateral de la primera capa plantar|se extiende desde el calcáneo al lado lateral de la falange proximal del quinto dedo
+Cuadrado plantar|corrige la tracción oblicua del flexor largo de los dedos|sus dos cabezas calcáneas convergen en el tendón flexor de la segunda capa plantar
+Lumbricales del pie|flexionan las metatarsofalángicas y extienden las interfalángicas de los dedos laterales|el primero recibe el plantar medial y los otros tres el plantar lateral
+Flexor corto del hallux|flexiona la primera metatarsofalángica desde la planta|sus dos tendones contienen sesamoideos entre los que pasa el flexor largo del hallux
+Aductor del hallux|aproxima el primer dedo al segundo desde la planta|combina una cabeza oblicua con otra transversa relacionada con las articulaciones metatarsofalángicas
+Flexor corto del quinto dedo del pie|flexiona la quinta metatarsofalángica desde el quinto metatarsiano|pertenece a la tercera capa plantar lateral y nace junto a la vaina del fibular largo
+Interóseos dorsales del pie|abducen los dedos respecto del eje del segundo dedo|los dos primeros de sus cuatro vientres se insertan a ambos lados del segundo dedo
+Interóseos plantares|aducen los dedos tercero a quinto hacia el segundo|sus tres vientres se originan en la cara medial de los metatarsianos tercero a quinto
+#Muscular|Cabeza|Expresión y masticación|11.3
+Vientre frontal del occipitofrontal|eleva las cejas y arruga horizontalmente la frente|tira anteriormente de la aponeurosis epicraneal sin inserción ósea directa en la frente
+Vientre occipital del occipitofrontal|retrae el cuero cabelludo|une la línea nucal superior con la galea y recibe la rama auricular posterior del facial
+Orbicular del ojo|cierra los párpados|su porción lagrimal ayuda al drenaje hacia el saco lagrimal
+Corrugador superciliar|aproxima las cejas produciendo arrugas verticales|tira inferomedialmente de la piel superciliar desde el extremo medial del arco superciliar
+Prócer|arruga transversalmente la raíz nasal|desciende la piel de la glabela desde el dorso de la nariz
+Nasal|comprime o dilata las narinas mediante dos porciones|combina un fascículo transverso compresor con uno alar dilatador
+Depresor del tabique nasal|desciende el tabique móvil de la nariz|asciende desde la fosa incisiva del maxilar hacia el septo móvil
+Orbicular de la boca|cierra y protruye los labios|sus fascículos rodean la hendidura oral y se entrelazan en los modiolos
+Buccinador|mantiene el alimento entre los dientes al comprimir la mejilla|es atravesado por el conducto parotídeo y nace parcialmente en el rafe pterigomandibular
+Cigomático mayor|eleva superolateralmente la comisura al sonreír|termina en el modiolo desde el hueso cigomático lateral al cigomático menor
+Cigomático menor|eleva el labio superior desde el pómulo medial al cigomático mayor|se dirige al espesor del labio superior en vez de terminar principalmente en el modiolo
+Risorio|retrae horizontalmente la comisura labial|nace de forma variable en la fascia parotídea y masetérica y alcanza el modiolo
+Elevador del labio superior|eleva el labio desde el borde inferior de la órbita|desciende desde el margen infraorbitario superficial al foramen infraorbitario
+Elevador del labio superior y del ala de la nariz|eleva simultáneamente el ala nasal y el labio|desciende junto al dorso nasal desde el proceso frontal del maxilar
+Elevador del ángulo de la boca|eleva la comisura desde la fosa canina|se origina inferior al foramen infraorbitario en un plano profundo del maxilar
+Depresor del ángulo de la boca|desciende la comisura labial|su vientre triangular va de la línea oblicua mandibular al modiolo
+Depresor del labio inferior|desciende y evierte el labio inferior|queda parcialmente profundo al depresor del ángulo y lateral al mentoniano
+Mentoniano|eleva la piel del mentón y protruye el labio inferior|nace en la fosa incisiva mandibular y produce hoyuelos en la piel del mentón
+Masetero|eleva la mandíbula desde la cara externa de su rama|recibe una rama de V3 que cruza la escotadura mandibular y termina en la tuberosidad masetérica
+Temporal|eleva y retrae la mandíbula desde la sien|su tendón pasa profundo al arco cigomático hasta el proceso coronoides
+Pterigoideo medial|eleva la mandíbula desde la cara interna del ángulo|forma con el masetero una cincha a ambos lados del ángulo mandibular
+Pterigoideo lateral|adelanta el cóndilo mandibular y participa en la apertura bucal|su cabeza superior se relaciona con el disco y la cápsula de la articulación temporomandibular
+#Muscular|Cabeza|Órbita y oído|11.3
+Recto medial del ojo|dirige la mirada hacia la nariz|es el único recto horizontal dependiente de la división inferior del oculomotor
+Recto lateral del ojo|dirige la mirada hacia la sien|la lesión aislada del VI par impide su contracción
+Recto superior del ojo|eleva mejor el ojo cuando está en abducción|recibe la división superior del III par y combina elevación con intorsión
+Recto inferior del ojo|deprime mejor el ojo cuando está en abducción|combina depresión, aducción y extorsión bajo control del III par
+Oblicuo superior del ojo|deprime el ojo en aducción|su tendón cambia de dirección en una tróclea y depende del IV par
+Oblicuo inferior del ojo|eleva el ojo en aducción|nace anteriormente en el suelo orbitario y produce extorsión
+Elevador del párpado superior|abre la hendidura palpebral elevando el párpado superior|su aponeurosis alcanza el tarso superior y recibe la división superior del III par
+Estapedio|limita el movimiento del estribo|su parálisis por lesión del facial proximal puede producir hiperacusia
+Tensor del tímpano|tensa la membrana timpánica a través del martillo|recibe fibras mandibulares de V y su tendón gira sobre el proceso cocleariforme
+#Muscular|Cabeza|Lengua y paladar|11.3
+Geniogloso|protruye la lengua desde la mandíbula|nace en la espina mentoniana superior y su paresia unilateral desvía la protrusión al lado débil
+Hiogloso|deprime la lengua desde el hioides|la arteria lingual pasa profunda a su lámina y el hipogloso superficial
+Estilogloso|retrae la lengua desde el proceso estiloides|eleva los bordes linguales al mezclarse con fibras longitudinales laterales desde la base craneal
+Palatogloso|eleva la parte posterior de la lengua y estrecha el istmo oral|forma el pilar anterior tonsilar y recibe fibras motoras por el plexo faríngeo en vez del hipogloso
+Longitudinal superior de la lengua|acorta la lengua y curva su punta hacia arriba|se extiende inmediatamente bajo la mucosa del dorso lingual
+Longitudinal inferior de la lengua|acorta la lengua y curva su punta hacia abajo|discurre en la cara inferior entre geniogloso e hiogloso
+Transverso de la lengua|estrecha y alarga la lengua|sus fibras van del tabique medio a los márgenes laterales linguales
+Vertical de la lengua|aplana y ensancha la lengua|sus fascículos se dirigen desde el dorso hacia la cara inferior sobre todo en los bordes
+Tensor del velo del paladar|tensa el paladar blando|su tendón rodea el gancho pterigoideo y depende de V3
+Elevador del velo del paladar|eleva el paladar blando al deglutir|desciende desde la porción petrosa y el cartílago tubárico para formar una cincha palatina
+Músculo de la úvula|acorta y eleva la úvula|nace en la espina nasal posterior y aponeurosis palatina para terminar en la mucosa uvular
+Palatofaríngeo|forma el arco posterior de la fosa tonsilar|une la aponeurosis palatina con la pared faríngea y el cartílago tiroides
+#Muscular|Cuello|Planos cervicales y aparato hioideo|11.3
+Esternocleidomastoideo|inclina la cabeza al mismo lado y gira la cara al opuesto|sus cabezas esternal y clavicular delimitan la fosa supraclavicular menor
+Platisma|tensa la piel anterior del cuello|se ubica en la fascia superficial y recibe la rama cervical del facial
+Escaleno anterior|eleva la primera costilla por delante del plexo braquial|el frénico desciende sobre su cara anterior y la vena subclavia pasa por delante de su inserción
+Escaleno medio|eleva la primera costilla detrás del plexo braquial|forma el límite posterior del espacio que transmite arteria subclavia y troncos del plexo
+Escaleno posterior|eleva la segunda costilla desde el cuello|se fija en la superficie externa de la segunda costilla detrás del tubérculo del serrato anterior
+Largo de la cabeza|flexiona la cabeza desde la columna cervical anterior|va desde los tubérculos anteriores de C3–C6 a la porción basilar occipital
+Largo del cuello|flexiona la columna cervical en el plano prevertebral|sus porciones vertical y oblicuas se extienden desde la región torácica alta hasta el atlas
+Recto anterior de la cabeza|flexiona la cabeza desde la masa lateral del atlas|une la cara anterior de C1 con la base occipital anterior al cóndilo
+Recto lateral de la cabeza|inclina lateralmente la cabeza desde el atlas|une la transversa de C1 con el proceso yugular occipital
+Vientre anterior del digástrico|une la mandíbula al tendón intermedio del digástrico|recibe el nervio milohioideo de V3 y se origina en la fosa digástrica
+Vientre posterior del digástrico|une la región mastoidea al tendón intermedio del digástrico|recibe el facial y delimita superiormente el triángulo carotídeo
+Milohioideo|forma el diafragma muscular del suelo de la boca|sus fibras convergen desde la línea milohioidea hacia un rafe medio y el hioides
+Genihioideo|lleva el hioides hacia delante desde la sínfisis mandibular|nace en la espina mentoniana inferior y recibe C1 a través del hipogloso
+Estilohioideo|eleva y retrae el hioides desde el proceso estiloides|su tendón suele dividirse alrededor del tendón intermedio del digástrico
+Esternohioideo|desciende el hioides desde el esternón en el plano superficial|cubre al esternotiroideo y termina directamente en el cuerpo hioideo
+Omohioideo|desciende el hioides desde la escápula|su tendón intermedio está sujeto por un asa fascial a la clavícula
+Esternotiroideo|desciende la laringe desde el manubrio|acaba en la línea oblicua del cartílago tiroides profundo al esternohioideo
+Tirohioideo|aproxima la laringe al hioides|recibe C1 por el hipogloso y une el cartílago tiroides con el hioides
+#Muscular|Cuello|Faringe y laringe|11.3, 22.1
+Constrictor superior de la faringe|comprime la porción más alta de la faringe|se continúa con el buccinador a través del rafe pterigomandibular
+Constrictor medio de la faringe|comprime la faringe desde el hioides|nace en ambas astas hioideas y el ligamento estilohioideo
+Constrictor inferior de la faringe|estrecha la faringe junto a la entrada esofágica|comprende porciones tirofaríngea y cricofaríngea
+Estilofaríngeo|eleva la faringe desde el proceso estiloides|pasa entre los constrictores superior y medio con inervación del glosofaríngeo
+Salpingofaríngeo|eleva la faringe desde la trompa auditiva|forma un pliegue mucoso que desciende desde el rodete tubárico
+Cricotiroideo|alarga y tensa los pliegues vocales|es el músculo intrínseco laríngeo inervado por la rama externa del laríngeo superior
+Cricoaritenoideo posterior|abre la glotis al separar los pliegues vocales|es el único abductor de los pliegues vocales y nace de la lámina posterior cricoidea
+Cricoaritenoideo lateral|aduce los pliegues vocales desde el arco cricoideo|rota medialmente los procesos vocales para cerrar la porción intermembranosa
+Aritenoideo transverso|aproxima ambos cartílagos aritenoides con fibras horizontales|es impar y cierra la región intercartilaginosa de la rima glótica
+Aritenoideos oblicuos|cruzan sus fibras entre ambos aritenoides|se prolongan en el pliegue ariepiglótico y ayudan a cerrar la entrada laríngea
+Tiroaritenoideo|acorta y relaja el pliegue vocal|va del ángulo interno tiroideo a la cara anterolateral aritenoidea
+Vocal|ajusta localmente la tensión del ligamento vocal|constituye la porción medial especializada del tiroaritenoideo adyacente al ligamento
+#Muscular|Dorso y columna|Dorso profundo|11.3
+Esplenio de la cabeza|extiende y rota la cabeza hacia el mismo lado desde la nuca posterior|se fija en la mastoides y la línea nucal superior bajo el esternocleidomastoideo
+Esplenio del cuello|rota el cuello hacia el mismo lado desde las vértebras torácicas superiores|asciende desde espinosas torácicas a transversas cervicales altas sin llegar al cráneo
+Iliocostal|forma la columna más lateral del erector espinal|sus fascículos lumbares y torácicos se relacionan con los ángulos costales
+Longísimo|forma la columna intermedia del erector espinal|su porción cefálica alcanza la mastoides entre el esplenio y el semiespinoso
+Espinoso|forma la columna medial del erector espinal|conecta principalmente procesos espinosos de distintos niveles siguiendo el eje longitudinal
+Semiespinoso de la cabeza|extiende la cabeza y la rota al lado contrario desde la nuca profunda|termina entre las líneas nucales y es atravesado por el nervio occipital mayor
+Semiespinoso del cuello|extiende la columna cervical desde el tórax profundo|va desde transversas torácicas superiores hasta espinosas cervicales incluyendo C2
+Semiespinoso torácico|extiende la región torácica desde el plano transversoespinoso superficial|cruza aproximadamente cuatro a seis niveles desde transversas torácicas hacia espinosas torácicas y cervicales bajas
+Multífidos|estabilizan segmentos vertebrales con gran desarrollo lumbar|van desde sacro y procesos mamilares o transversos a espinosas dos a cuatro niveles superiores
+Rotadores cortos|unen una transversa con la lámina inmediatamente superior|son los transversoespinosos de menor recorrido y cruzan un segmento
+Rotadores largos|unen una transversa con la lámina dos niveles por arriba|saltan una vértebra intermedia en el plano más profundo transversoespinoso
+Interespinosos|conectan espinosas adyacentes|son extensores cortos pares a ambos lados de los ligamentos interespinosos
+Intertransversos|unen transversas contiguas|facilitan inclinación ipsilateral segmentaria y algunos reciben ramos anteriores además de posteriores
+Recto posterior mayor de la cabeza|va de la espinosa del axis al occipital|forma el borde superomedial del triángulo suboccipital
+Recto posterior menor de la cabeza|va del tubérculo posterior del atlas al occipital|es medial al triángulo suboccipital y termina en la parte medial de la línea nucal inferior
+Oblicuo superior de la cabeza|inclina la cabeza desde la transversa del atlas hacia el occipital|forma el borde superolateral del triángulo suboccipital
+Oblicuo inferior de la cabeza|rota el atlas desde la espinosa del axis|forma el borde inferior del triángulo suboccipital y no se inserta en el cráneo
+#Muscular|Tórax|Pared y respiración|11.4
+Diafragma|separa tórax y abdomen y desciende en inspiración|sus pilares participan en el hiato esofágico y el centro tendinoso recibe el orificio de la cava
+Intercostales externos|elevan costillas en el plano superficial intercostal|sus fibras se dirigen inferoanteriormente y se sustituyen por membrana junto a los cartílagos
+Intercostales internos|forman el plano medio entre dos costillas|su porción interósea deprime las costillas y la intercondral puede elevarlas
+Intercostales íntimos|forman el plano más profundo de la pared costal lateral|quedan separados de los internos por el paquete neurovascular principal
+Subcostales|cruzan varios espacios en el interior de la pared torácica posterior|unen las caras internas de costillas inferiores próximas al ángulo saltando una o dos costillas
+Transverso del tórax|va de la cara posterior del esternón a los cartílagos costales|sus fascículos se abren en abanico hacia los cartílagos segundo a sexto profundos a los vasos torácicos internos
+Elevadores de las costillas|ascienden las costillas desde transversas vertebrales|reciben ramos posteriores y se fijan entre tubérculo y ángulo costal
+Serrato posterior superior|se dirige de la unión cervicotorácica a las primeras costillas bajo los romboides|se inserta cerca de los ángulos de las costillas segunda a quinta
+Serrato posterior inferior|conecta la unión toracolumbar con las últimas costillas bajo el dorsal ancho|asciende superolateralmente desde T11–L2 hacia los bordes inferiores de las cuatro últimas costillas
+#Muscular|Abdomen|Pared abdominal|11.4
+Recto del abdomen|flexiona el tronco entre pubis y reborde costal|las intersecciones tendinosas se adhieren a la hoja anterior de su vaina
+Oblicuo externo del abdomen|rota el tronco al lado contrario en el plano superficial|el borde inferior de su aponeurosis forma el ligamento inguinal
+Oblicuo interno del abdomen|rota el tronco al mismo lado bajo el oblicuo externo|aporta fibras al cremáster y su aponeurosis se divide sobre la línea arqueada para envolver el recto
+Transverso del abdomen|comprime las vísceras con fibras horizontales profundas|la fascia transversalis reviste su superficie profunda y sus fibras inferiores pueden contribuir a la hoz inguinal
+Piramidal del abdomen|tensa la línea alba desde el pubis|es inconstante y se localiza anterior al extremo inferior del recto dentro de su vaina
+Cuadrado lumbar|inclina lateralmente el tronco y fija la última costilla|une cresta ilíaca y ligamento iliolumbar con la costilla XII y transversas L1–L4
+Psoas menor|es un flexor débil e inconstante anterior al psoas mayor|se origina en T12–L1 y termina en la eminencia iliopúbica sin alcanzar el fémur
+#Muscular|Pelvis y periné|Suelo pélvico y periné|11.4
+Puborrectal|forma una cincha alrededor de la unión anorrectal|mantiene el ángulo anorrectal y se relaja durante la defecación
+Pubococcígeo|forma parte del elevador del ano desde el pubis hacia el cóccix|sus fascículos mediales se relacionan con el cuerpo perineal y las paredes de vísceras pélvicas
+Iliococcígeo|constituye la porción posterolateral del elevador del ano|nace en el arco tendinoso de la fascia obturatriz y la espina isquiática y alcanza el rafe anococcígeo
+Coccígeo|completa por detrás el diafragma pélvico|aplicado al ligamento sacroespinoso une la espina isquiática al sacro inferior y cóccix
+Esfínter externo del ano|permite el cierre voluntario del conducto anal|sus porciones subcutánea, superficial y profunda rodean al esfínter interno liso
+Esfínter externo de la uretra|controla voluntariamente el paso de orina|en el varón rodea la porción intermedia uretral inferior a la próstata
+Transverso superficial del periné|estabiliza el cuerpo perineal desde la región isquiática superficial|cruza el margen posterior del espacio perineal superficial en dirección al centro tendinoso
+Isquiocavernoso|recubre los pilares de los cuerpos cavernosos|comprime cada pilar contra la rama isquiopúbica y reduce el retorno venoso
+Bulboesponjoso|recubre el bulbo del pene o los bulbos del vestíbulo|en el varón ayuda a expulsar las últimas gotas de orina de la uretra esponjosa
+Cremáster|eleva el testículo|recibe la rama genital del genitofemoral como vía eferente de su reflejo
+#Óseo|Cabeza|Forámenes de la base craneal|7.2
+Agujero oval|permite la salida de la división mandibular del trigémino|comunica la fosa craneal media con la infratemporal y suele transmitir además una arteria meníngea accesoria
+Agujero redondo|transmite la división maxilar del trigémino|conduce V2 desde la fosa media a la fosa pterigopalatina
+Agujero espinoso|permite la entrada de la arteria meníngea media|se sitúa posterolateral al oval y transmite la rama meníngea de V3
+Conducto óptico|transmite el segundo par craneal|contiene la arteria oftálmica junto al nervio óptico entre las raíces del ala menor
+Fisura orbitaria superior|comunica la órbita y la fosa media entre las alas del esfenoides|transmite III, IV, V1 y VI junto a la vena oftálmica superior
+Agujero yugular|permite la salida de los pares IX, X y XI|aloja la transición del seno sigmoideo al bulbo superior yugular entre temporal y occipital
+Conducto del hipogloso|transmite el nervio motor principal de la lengua|se abre en el occipital por encima del cóndilo y transmite el XII par
+Meato acústico interno|conduce los nervios facial y vestibulococlear en el temporal|su fondo se divide en áreas para el facial, el coclear y las ramas vestibulares
+Agujero magno|alberga la transición entre bulbo y médula espinal|permite el ascenso de raíces espinales del accesorio junto a las arterias vertebrales
+Agujero estilomastoideo|es la salida extracraneal del tronco del facial|se abre entre las bases de dos procesos del temporal antes del trayecto intraparotídeo del VII
+Conducto carotídeo|permite la entrada de la carótida interna en el temporal|su segmento petroso termina cerca del ápice del peñasco con el plexo simpático periarterial
+#Óseo|Miembro superior|Reparos del húmero|8.2
+Surco del nervio radial|es una depresión oblicua posterior en la diáfisis humeral|aloja al nervio radial y la arteria profunda del brazo entre los orígenes de dos cabezas del tríceps
+Cuello quirúrgico del húmero|es el estrechamiento inmediatamente distal a ambos tubérculos humerales|una fractura aquí amenaza al nervio axilar y la arteria circunfleja humeral posterior
+Cuello anatómico del húmero|rodea el margen de la cabeza articular humeral|marca el límite proximal de los tubérculos y recibe gran parte de la cápsula glenohumeral
+Surco intertubercular|separa los tubérculos mayor y menor del húmero|guía el tendón proximal de la cabeza larga del bíceps y recibe en su fondo al dorsal ancho
+Tubérculo mayor del húmero|forma el relieve lateral proximal del húmero|posee facetas para supraespinoso, infraespinoso y redondo menor
+Tubérculo menor del húmero|forma el relieve anterior proximal medial al surco bicipital|recibe al rotador medial del manguito procedente de la fosa costal escapular
+Tuberosidad deltoidea|es la rugosidad lateral de la diáfisis donde termina el deltoides|marca una inserción en V opuesta al área medial de fijación del coracobraquial
+Fosa olecraniana|recibe el olécranon durante la extensión|se sitúa posterior a la tróclea y queda separada de la fosa coronoidea por una lámina delgada
+Fosa radial|recibe la cabeza radial en flexión|es la depresión anterior inmediatamente proximal al capítulo humeral
+Fosa coronoidea|recibe el proceso coronoides de la ulna en flexión|es la depresión anterior medial situada proximal a la tróclea
+Epicóndilo medial del húmero|da origen al grupo flexor común del antebrazo|el nervio ulnar pasa posteriormente a este relieve antes de entrar entre las cabezas del flexor ulnar
+Epicóndilo lateral del húmero|da origen al grupo extensor común del antebrazo|recibe el ligamento colateral radial y el origen del ancóneo
+#Biología|Célula y metabolismo|Compartimentos y tráfico|4–5
+Cara cis del Golgi|recibe material procedente del retículo|está orientada hacia los compartimentos de entrada y precede a las cisternas mediales en el tráfico anterógrado
+Red trans del Golgi|clasifica proteínas antes de su distribución final|separa la carga hacia endosomas de la destinada a secreción constitutiva en la salida del complejo
+Endosoma temprano|clasifica la carga recién incorporada por endocitosis|su acidificación permite separar ciertos ligandos de receptores que retornan a la superficie
+Lisosoma|degrada macromoléculas mediante hidrolasas ácidas|pierde eficiencia degradativa si falla la bomba vacuolar que mantiene ácido su lumen
+Peroxisoma|descompone peróxido de hidrógeno mediante catalasa|participa en el acortamiento inicial de ácidos grasos de cadena muy larga en células animales
+Proteasoma|degrada proteínas citosólicas marcadas con ubiquitina|su partícula reguladora reconoce sustratos poliubiquitinados y los despliega para introducirlos en un núcleo proteolítico
+Autofagosoma|rodea porciones de citoplasma para su reciclaje|posee una doble membrana antes de fusionarse con un lisosoma en la macroautofagia
+Nucléolo|participa en el ensamblaje de subunidades ribosómicas|concentra la síntesis y procesamiento del precursor de los ARN ribosómicos 18S, 5,8S y 28S
+Complejo del poro nuclear|regula el intercambio entre nucleoplasma y citosol|permite el paso selectivo de proteínas unidas a importinas a través de la doble envoltura
+Retículo sarcoplásmico|almacena calcio en fibras musculares|recaptura calcio mediante bombas SERCA durante la relajación muscular
+#Biología|Célula y metabolismo|Bioenergética de orgánulos|7–8
+Matriz mitocondrial|contiene la mayoría de las enzimas del ciclo de Krebs|recibe los protones que atraviesan la ATP sintasa durante la fosforilación oxidativa
+Espacio intermembrana mitocondrial|acumula protones bombeados desde la matriz|contiene citocromo c asociado a la superficie externa de la membrana interna
+Complejo I|recibe electrones del NADH en la cadena respiratoria|reduce ubiquinona a partir del NADH y acopla el proceso al bombeo de protones
+Complejo II|oxida succinato a fumarato|transfiere electrones a ubiquinona sin bombear protones y participa también en el ciclo de Krebs
+Complejo III|transfiere electrones de ubiquinol a citocromo c|ejecuta el ciclo Q con transferencia a un transportador móvil de un electrón
+Complejo IV|reduce oxígeno a agua en la respiración|recibe electrones del citocromo c y constituye la oxidasa terminal mitocondrial
+ATP sintasa|produce ATP mediante un gradiente de protones|acopla la rotación de un anillo de membrana a cambios conformacionales en subunidades catalíticas
+Estroma del cloroplasto|alberga las reacciones del ciclo de Calvin|es el compartimento donde la rubisco incorpora CO₂ a la ribulosa bisfosfato
+Lumen tilacoidal|acumula protones durante la fase luminosa|recibe directamente los protones liberados por la oxidación del agua en el fotosistema II
+Fotosistema I|excita electrones para reducir ferredoxina|su centro P700 entrega electrones a una vía que puede retornar al complejo citocromo b6f
+Fotosistema II|obtiene electrones a partir del agua|su centro P680 se acopla al complejo de evolución de oxígeno y a la reducción de plastoquinona
+#Biología|Genética y división|Replicación y reparación|14
+Helicasa replicativa|separa las hebras parentales en la horquilla|usa la hidrólisis de nucleótidos para desplazar la unión entre ADN dúplex y monocatenario
+Primasa|produce cebadores cortos de ARN|puede iniciar una cadena de ARN sin requerir un extremo 3′ preexistente en la horquilla
+ADN ligasa|sella discontinuidades entre fragmentos contiguos de ADN|forma el enlace fosfodiéster final entre 3′ hidroxilo y 5′ fosfato sin añadir nucleótidos
+Topoisomerasa|alivia el estrés torsional de la doble hélice|modifica el superenrollamiento mediante cortes transitorios y resellado del ADN
+Telomerasa|alarga los extremos de cromosomas lineales|usa su propio ARN como molde para extender el extremo 3′ rico en guanina
+Fragmento de Okazaki|es un tramo corto de ADN de la hebra retardada|requiere un inicio independiente y se integra en una cadena continua tras eliminar el cebador
+Hebra conductora|se sintetiza de forma continua hacia la horquilla|su molde se lee en sentido 3′ a 5′ siguiendo el avance de la horquilla
+Abrazadera deslizante|mantiene la polimerasa asociada al ADN|forma un anillo como PCNA que incrementa la procesividad de la síntesis nuclear
+Proteína de unión a ADN monocatenario|estabiliza las cadenas separadas en la replicación|evita la formación de estructuras secundarias en las regiones expuestas sin sintetizar un cebador
+ADN glucosilasa|elimina una base dañada en la reparación por escisión de bases|hidroliza el enlace entre la base y el azúcar generando un sitio abásico
+#Biología|Genética y división|Expresión génica|15–16
+Promotor|delimita la región de inicio de la transcripción|permite reclutar la maquinaria basal y contribuye a determinar la hebra que actuará como molde
+Potenciador transcripcional|aumenta la transcripción desde una región reguladora que puede estar distante|puede contactar con el promotor por plegamiento del ADN al unirse activadores
+Intrón|es una secuencia transcrita eliminada durante el corte y empalme convencional|puede liberarse como un lazo con enlace 2′ a 5′ en la adenosina de ramificación
+Exón|es un segmento que se conserva en el ARN maduro tras el empalme|puede pertenecer a una región no traducida y mantenerse en el transcrito procesado
+Capuchón 5′|protege el extremo inicial del ARNm eucariótico|contiene una guanosina metilada unida por un puente trifosfato 5′ a 5′
+Cola poli-A|es una serie de adeninas añadidas al extremo final de muchos ARNm eucarióticos|se incorpora tras el corte del transcrito y favorece su estabilidad por interacción con proteínas de unión
+Anticodón|es el triplete del ARNt que reconoce al codón|se aparea de manera antiparalela con el ARNm y admite flexibilidad en la primera base del triplete del ARNt
+Sitio A del ribosoma|acepta el nuevo aminoacil-ARNt durante la elongación|aloja el ARNt que recibe la cadena peptídica antes de la translocación
+Sitio P del ribosoma|aloja al ARNt iniciador al comenzar la traducción|contiene el peptidil-ARNt donante justo antes de formarse el nuevo enlace peptídico
+Sitio E del ribosoma|permite la salida del ARNt descargado|recibe el ARNt desacilado procedente del sitio P durante la translocación
+Aminoacil-ARNt sintetasa|une cada aminoácido a su ARNt correspondiente|activa el aminoácido con ATP y puede corregir errores de carga antes de la traducción
+#Biología|Genética y división|Meiosis y cromosomas|10–13
+Leptoteno|inicia la condensación visible de los cromosomas en profase I|precede a la sinapsis extensa y presenta cromosomas como filamentos delgados
+Cigoteno|inicia el apareamiento estrecho de homólogos|muestra ensamblaje progresivo del complejo sinaptonémico sin sinapsis completa
+Paquiteno|presenta homólogos completamente apareados en profase I|permite la maduración de intercambios entre cromátidas no hermanas con el complejo sinaptonémico completo
+Diploteno|muestra homólogos que empiezan a separarse pero siguen unidos por quiasmas|corresponde al arresto prolongado de los ovocitos primarios humanos en su fase dictiotena
+Diacinesis|es la última etapa de la profase I|muestra bivalentes muy condensados justo antes de la metafase I con desorganización de la envoltura nuclear
+Metafase I|alinea pares de homólogos en el ecuador|presenta orientación independiente de cada bivalente con cinetocoros hermanos dirigidos al mismo polo
+Anafase I|separa homólogos sin separar cromátidas hermanas|pierde cohesión en brazos mientras la cohesión centromérica permanece protegida
+Metafase II|ordena cromosomas individuales en la placa ecuatorial de una célula haploide|en humanos muestra 23 cromosomas duplicados con cinetocoros hermanos orientados a polos opuestos
+Anafase II|separa cromátidas hermanas en la segunda división meiótica|pierde la cohesión centromérica residual tras la división reduccional
+Telofase II|finaliza la segregación en la segunda división meiótica|permite reconstituir núcleos haploides con cromosomas de una sola cromátida antes de la siguiente fase S
+#Biología|Fisiología e integración|Histología vegetal|30
+Xilema|transporta principalmente agua y sales minerales desde la raíz|conduce bajo tensión mediante elementos traqueales lignificados muertos en su madurez
+Floema|transporta azúcares desde órganos fuente a sumideros|en angiospermas utiliza elementos cribosos vivos que pierden el núcleo y dependen de células acompañantes
+Endodermis|rodea el cilindro vascular de la raíz|la banda de Caspary de sus paredes radiales restringe el transporte apoplástico
+Periciclo|origina raíces laterales|es la capa periférica de la estela inmediatamente interna a la endodermis
+Cámbium vascular|produce tejidos vasculares secundarios|forma xilema secundario hacia dentro y floema secundario hacia fuera
+Felógeno|origina el tejido suberoso protector|genera súber hacia el exterior y felodermis hacia el interior de la peridermis
+Parénquima en empalizada|presenta células fotosintéticas alargadas bajo la epidermis superior de una hoja dorsiventral|concentra cloroplastos en columnas compactas orientadas perpendicularmente a la superficie foliar
+Parénquima esponjoso|facilita el intercambio gaseoso mediante grandes espacios intercelulares|su organización laxa comunica cámaras subestomáticas con superficies húmedas del mesófilo
+Célula oclusiva|regula el diámetro del poro estomático|cambios osmóticos modifican su curvatura por la distribución desigual del espesor de la pared
+Tricoma|es una prolongación epidérmica semejante a un pelo|puede formar una estructura secretora superficial multicelular de defensa foliar
+#Biología|Evolución y método|Ecología de poblaciones|45–46
+Capacidad de carga|representa el tamaño poblacional sostenible bajo condiciones dadas|en el modelo logístico se simboliza con K y anula el crecimiento neto cuando N la alcanza
+Crecimiento exponencial|describe una población que aumenta a tasa per cápita positiva constante|produce una recta al representar el logaritmo del tamaño frente al tiempo en condiciones ideales
+Crecimiento logístico|incluye una desaceleración al acercarse al límite ambiental|en su forma simétrica alcanza el incremento absoluto máximo en N igual a K dividido por dos
+Competencia interespecífica|enfrenta especies distintas por recursos limitantes|puede reducir el nicho realizado respecto del fundamental por exclusión de parte del hábitat
+Mutualismo|beneficia a los dos participantes de una interacción entre especies|presenta efectos positivos recíprocos sobre la adecuación biológica aunque la asociación sea facultativa
+Comensalismo|beneficia a una especie sin efecto detectable en la otra|corresponde al uso de soporte por una epífita cuando se comprueba neutralidad en el árbol hospedador
+Parasitismo|beneficia al organismo que obtiene recursos de un hospedador al que perjudica|en su forma típica mantiene una relación estrecha y prolongada sin muerte inmediata del hospedador
+Sucesión primaria|inicia el desarrollo comunitario en un sustrato sin suelo previo|puede comenzar con organismos pioneros sobre roca recién expuesta por retroceso glaciar
+Sucesión secundaria|restablece comunidades tras una perturbación que conserva el suelo|puede depender del banco de semillas persistente tras abandonar un campo cultivado
+Eutrofización|enriquece el agua en nutrientes y favorece proliferaciones algales|puede generar hipoxia por respiración microbiana tras acumularse biomasa muerta
+#Cardiovascular|Miembro superior|Trayecto arterial|20.5
+Arteria subclavia|lleva sangre hacia el miembro superior antes de cruzar la primera costilla|se divide en tres porciones según su relación con el escaleno anterior
+Arteria axilar|atraviesa la axila desde el borde lateral de la primera costilla|termina en el borde inferior del redondo mayor y se relaciona con los fascículos del plexo braquial
+Arteria braquial|es el principal tronco arterial del brazo|su pulso se palpa medial al tendón bicipital en la fosa cubital
+Arteria profunda del brazo|irriga el compartimento posterior del brazo acompañando al radial|entra por el intervalo triangular y se divide en colaterales media y radial
+Arteria radial|permite tomar el pulso en el lado del pulgar de la muñeca|cruza el suelo de la tabaquera anatómica antes de contribuir principalmente al arco palmar profundo
+Arteria ulnar|desciende por el lado del meñique en el antebrazo distal|cruza superficial al retináculo flexor en el canal de Guyon y forma principalmente el arco palmar superficial
+Arteria interósea anterior|desciende por delante de la membrana interósea del antebrazo|acompaña a la rama profunda motora del mediano hasta el pronador cuadrado
+Arteria circunfleja humeral posterior|rodea por detrás el cuello quirúrgico|atraviesa el espacio cuadrangular con el nervio axilar y llega al plano profundo del deltoides
+#Cardiovascular|Miembro inferior|Eje arterial y drenaje venoso|20.5
+Arteria femoral|es la continuación arterial de la ilíaca externa en el muslo|atraviesa el hiato del aductor mayor tras recorrer el canal aductor
+Arteria profunda del muslo|emite perforantes para el muslo posterior|sus ramas atraviesan el aductor mayor cerca de la línea áspera
+Arteria poplítea|cruza por detrás de la rodilla|es el elemento vascular más profundo de la fosa y termina cerca del borde inferior del poplíteo
+Arteria tibial anterior|irriga la región extensora de la pierna|alcanza el compartimento anterior por una abertura proximal de la membrana interósea
+Arteria tibial posterior|pasa detrás del maléolo medial hacia la planta|se divide en plantares medial y lateral bajo el retináculo flexor
+Arteria dorsal del pie|permite explorar el pulso en el dorso del pie|se palpa lateral al tendón del extensor largo del hallux y continúa la tibial anterior
+Vena safena mayor|asciende superficial por la cara medial de la pierna y del muslo|pasa anterior al maléolo medial y desemboca en la femoral tras atravesar el hiato safeno
+Vena safena menor|asciende por la cara posterior de la pantorrilla|pasa detrás del maléolo lateral y suele terminar en la vena poplítea
+#Nervioso|Cabeza|Pares craneales|13.4
+Nervio olfatorio|conduce el sentido del olfato|sus filetes atraviesan la lámina cribosa para alcanzar el bulbo
+Nervio óptico|conduce la información de la retina|sus fibras nasales se cruzan parcialmente en el quiasma
+Nervio oculomotor|mueve la mayoría de los músculos extraoculares|transporta fibras parasimpáticas preganglionares al ganglio ciliar y eleva el párpado
+Nervio troclear|inerva el oblicuo superior|es el único par craneal que emerge dorsalmente del tronco tras decusarse
+Nervio trigémino|conduce la mayor parte de la sensibilidad facial|su división mandibular contiene la raíz motora para los músculos masticadores
+Nervio abducens|inerva el recto lateral|asciende junto al clivus y pasa por el canal de Dorello
+Nervio facial|controla los músculos de expresión facial|su cuerda del tímpano lleva gusto de los dos tercios anteriores linguales y fibras secretomotoras
+Nervio vestibulococlear|conduce información auditiva y del equilibrio|sus dos divisiones atraviesan el meato acústico interno junto al VII par
+Nervio glosofaríngeo|conduce el gusto del tercio posterior lingual|aporta la rama del seno carotídeo y la inervación motora del estilofaríngeo
+Nervio vago|lleva fibras parasimpáticas a gran parte de las vísceras torácicas y abdominales|da origen al laríngeo recurrente izquierdo que rodea el arco aórtico
+Nervio accesorio|inerva trapecio y esternocleidomastoideo|su raíz espinal entra al cráneo por el agujero magno y sale por el yugular
+Nervio hipogloso|controla la mayor parte de la musculatura lingual|conduce temporalmente fibras C1 destinadas al genihioideo y al tirohioideo
+#Linfático|Cabeza y cuello|Cadenas ganglionares|21.1
+Ganglios submentonianos|reciben linfa del centro del labio inferior|ocupan el triángulo entre los vientres anteriores del digástrico y reciben linfa de la punta lingual
+Ganglios submandibulares|drenan mejilla y partes laterales de los labios|se agrupan alrededor de la glándula bajo el cuerpo mandibular y reciben eferentes submentonianos
+Ganglios occipitales|drenan la zona posterior del cuero cabelludo|se localizan cerca de la línea nucal superior junto a vasos occipitales
+Ganglios mastoideos|se encuentran detrás del pabellón auricular|reciben linfa del cuero cabelludo temporal posterior sobre la inserción mastoidea del esternocleidomastoideo
+Ganglios parotídeos|reciben linfa de la región preauricular|incluyen nódulos dentro de la glándula salival atravesada por el facial
+Ganglio yugulodigástrico|recibe drenaje prominente de la tonsila palatina|se sitúa en la cadena cervical profunda superior cerca del cruce del vientre posterior del digástrico con la yugular interna
+Ganglio yugulo-omohioideo|es un ganglio profundo importante del drenaje lingual|se localiza junto al cruce del tendón intermedio del omohioideo con la yugular interna
+Ganglios retrofaríngeos|reciben linfa de nasofaringe y cavidad nasal posterior|se sitúan por delante de la fascia prevertebral y detrás de la pared faríngea
+#Respiratorio|Cuello|Esqueleto y pliegues laríngeos|22.1
+Cartílago tiroides|forma la prominencia laríngea anterior|sus astas inferiores articulan con el cricoides y sus láminas se unen en un ángulo anterior
+Cartílago cricoides|forma el anillo completo inferior de la laringe|su lámina posterior sostiene a los aritenoides y su borde inferior marca el inicio de la tráquea cerca de C6
+Cartílago epiglótico|sostiene la lámina flexible en la entrada laríngea|su pecíolo se une a la cara interna del ángulo tiroideo por el ligamento tiroepiglótico
+Cartílago aritenoides|mueve el extremo posterior de cada pliegue vocal|su proceso vocal se proyecta hacia delante y el muscular hacia lateral
+Cartílago corniculado|corona el vértice del aritenoides|produce el pequeño relieve posterior del pliegue ariepiglótico al articular con el vértice aritenoideo
+Cartílago cuneiforme|sostiene el pliegue ariepiglótico anterior al corniculado|es un pequeño cartílago par alargado incluido en la membrana cuadrangular sin articulación directa con el aritenoides
+Pliegue vestibular|es el pliegue superior conocido como cuerda falsa|contiene el borde inferior libre de la membrana cuadrangular y limita superiormente el ventrículo laríngeo
+Pliegue vocal|es el pliegue inferior que vibra en la fonación|contiene el borde libre superior del cono elástico y el músculo vocal
+#Digestivo|Cabeza|Cavidad oral|23.3
+Glándula parótida|es la gran glándula salival anterior a la oreja|su conducto cruza el masetero y se abre frente al segundo molar superior
+Glándula submandibular|ocupa el triángulo bajo el cuerpo mandibular|rodea el borde posterior del milohioideo y su conducto cruza el nervio lingual
+Glándula sublingual|se ubica bajo la mucosa del suelo oral por encima del milohioideo|sus múltiples conductos menores se abren a lo largo del pliegue sublingual
+Papilas filiformes|son las proyecciones mecánicas más numerosas del dorso lingual|carecen habitualmente de botones gustativos y presentan epitelio queratinizado
+Papilas fungiformes|son papilas redondeadas dispersas cerca de la punta lingual|presentan botones gustativos apicales y se distinguen como puntos rojizos entre papilas mecánicas
+Papilas circunvaladas|forman una hilera en V delante del surco terminal|sus surcos reciben secreción de glándulas serosas de von Ebner y su gusto depende del IX
+Papilas foliadas|forman pliegues paralelos posterolaterales de la lengua|sus botones gustativos se sitúan en las paredes de hendiduras laterales más manifiestas en niños
+#Urinario|Abdomen|Microanatomía renal|25.2–25.5
+Podocito|recubre los capilares glomerulares por fuera|sus pedicelos interdigitados delimitan hendiduras con diafragmas de nefrina
+Célula mesangial intraglomerular|sostiene las asas capilares del ovillo renal|su contracción modifica el área de filtración y puede retirar residuos del mesangio
+Endotelio glomerular|tapiza la luz de los capilares de filtración|sus fenestraciones sin diafragma y su glucocáliz forman la primera capa de la barrera desde la sangre
+Mácula densa|detecta la llegada tubular de sal al polo vascular|sus células especializadas captan NaCl mediante NKCC2 y participan en la retroalimentación tubuloglomerular
+Célula granular yuxtaglomerular|secreta renina|es una célula muscular lisa modificada predominante en la pared arteriolar aferente
+Célula principal del colector|regula la reabsorción de agua en respuesta a vasopresina|inserta acuaporina 2 en su superficie apical y expresa canales epiteliales de sodio
+Célula intercalada alfa|secreta protones hacia la orina|presenta bombas apicales de protones e intercambiador basolateral de bicarbonato por cloruro
+Célula intercalada beta|secreta bicarbonato hacia el lumen del colector|expresa pendrina en el polo apical y bombas de protones basolaterales
+#Muscular|Miembro superior|Intrínsecos de la mano por dedo|11.5
+Primer lumbrical de la mano|combina flexión metacarpofalángica y extensión interfalángica del índice desde un tendón flexor|es unipennado, nace del lado radial del tendón profundo del índice y depende del mediano
+Segundo lumbrical de la mano|es el lumbrical destinado al dedo medio|recibe el mediano y nace del borde radial del tendón profundo para el tercer dedo
+Tercer lumbrical de la mano|es el lumbrical que llega al anular|nace habitualmente en dos tendones profundos vecinos para los dedos tercero y cuarto y recibe el ulnar
+Cuarto lumbrical de la mano|es el lumbrical que actúa sobre el meñique|recibe la rama profunda del ulnar y suele originarse entre los tendones profundos para anular y meñique
+Primer interóseo dorsal de la mano|abduce el índice hacia el pulgar|entre sus dos cabezas pasa la arteria radial hacia la palma
+Segundo interóseo dorsal de la mano|desvía el dedo medio hacia el índice|ocupa el espacio entre los metacarpianos segundo y tercero y termina en el lado radial del tercer dedo
+Tercer interóseo dorsal de la mano|desvía el dedo medio hacia el anular|ocupa el espacio entre metacarpianos tercero y cuarto y alcanza el lado ulnar del tercer dedo
+Cuarto interóseo dorsal de la mano|separa el anular hacia el meñique|nace de metacarpianos cuarto y quinto y termina en el lado ulnar del cuarto dedo
+Interóseo palmar del índice|aproxima el índice al dedo medio|parte del lado ulnar del segundo metacarpiano y termina en la base ulnar de la falange proximal correspondiente
+Interóseo palmar del anular|aproxima el anular al dedo medio|parte del lado radial del cuarto metacarpiano y aduce el dedo de ese mismo radio
+Interóseo palmar del meñique|aproxima el meñique al anular|nace del lado radial del quinto metacarpiano y antagoniza la abducción del quinto dedo
+#Muscular|Miembro inferior|Intrínsecos del pie por dedo|11.6
+Primer lumbrical del pie|es el lumbrical que se dirige al segundo dedo del pie|es el único lumbrical plantar inervado habitualmente por el nervio plantar medial
+Segundo lumbrical del pie|es el lumbrical que se dirige al tercer dedo del pie|nace de los tendones flexores largos para los dedos segundo y tercero y alcanza el lado medial del tercero
+Tercer lumbrical del pie|es el lumbrical que se dirige al cuarto dedo del pie|se origina entre los tendones flexores largos tercero y cuarto y termina en la expansión extensora del cuarto dedo
+Cuarto lumbrical del pie|es el lumbrical que se dirige al quinto dedo del pie|se origina en las caras adyacentes de los dos tendones más laterales del flexor largo de los dedos
+Primer interóseo dorsal del pie|separa el segundo dedo hacia el hallux|ocupa el primer espacio intermetatarsiano y se fija medialmente en la base de la segunda falange proximal del pie
+Segundo interóseo dorsal del pie|separa el segundo dedo hacia el tercero|ocupa el segundo espacio intermetatarsiano y se fija lateralmente en el segundo dedo
+Tercer interóseo dorsal del pie|separa el tercer dedo hacia el cuarto|nace en las caras enfrentadas de los metatarsianos tercero y cuarto y se fija al lado lateral del tercero
+Cuarto interóseo dorsal del pie|separa el cuarto dedo hacia el quinto|es bipennado y se fija al lado lateral de la falange proximal del cuarto dedo del pie
+Primer interóseo plantar|aproxima el tercer dedo al segundo|se origina medialmente en el tercer metatarsiano y se fija en la base medial de la falange proximal del mismo radio
+Segundo interóseo plantar|aproxima el cuarto dedo al eje del segundo|une la cara medial del cuarto metatarsiano con la base medial de la falange proximal correspondiente
+Tercer interóseo plantar|aduce el quinto dedo del pie|nace medialmente en el quinto metatarsiano y se dirige a la cara medial de la falange proximal del quinto dedo
+#Muscular|Cabeza|Pabellón auricular|11.3
+Auricular anterior|desplaza el pabellón hacia delante|va de la fascia temporal al sector anterior de la hélice
+Auricular superior|eleva el pabellón de la oreja|asciende en abanico hacia la aponeurosis epicraneal desde la parte más alta de la oreja
+Auricular posterior|retrae el pabellón hacia la mastoides|se extiende desde el área mastoidea a la convexidad posterior de la concha
+Trágico|ocupa la cara externa del trago|cubre lateralmente la prominencia cartilaginosa anterior al meato acústico externo
+Antitrágico|se asocia al antitrago|conecta la prominencia opuesta al trago con la porción inferior del antihélix
+Transverso de la oreja|cruza horizontalmente la cara craneal del pabellón|une en la cara posterior la eminencia de la concha con la eminencia de la escafa
+Oblicuo de la oreja|ocupa el plano posterior superior del pabellón con dirección oblicua|se dirige desde la zona superior de la eminencia de la concha hacia la eminencia triangular
+Hélicis mayor|recorre el margen anterior ascendente de la hélice|se extiende a lo largo de la espina y la porción anterior del hélix más allá de su raíz
+Hélicis menor|se localiza sobre la raíz de la hélice|sus fibras cortas cubren el pilar del hélix en la concha
+#Muscular|Miembro superior|Porciones del hombro y antebrazo|11.5
+Porción clavicular del deltoides|es la parte anterior del deltoides que flexiona el brazo|nace en el tercio lateral clavicular y combina rotación medial con flexión glenohumeral
+Porción acromial del deltoides|es la parte media que abduce el brazo|sus fascículos multipennados se originan sobre el borde lateral del acromion
+Porción espinal del deltoides|es la parte posterior que extiende el brazo|va de la espina escapular a la tuberosidad deltoidea y contribuye a la rotación lateral
+Cabeza clavicular del pectoral mayor|es la porción superior del pectoral mayor que contribuye a la flexión|nace en la mitad medial clavicular y limita el surco deltopectoral por su lado medial
+Cabeza esternocostal del pectoral mayor|es la porción extensa que devuelve el brazo flexionado hacia la posición anatómica|nace en esternón y cartílagos costales superiores y contribuye al pliegue axilar anterior
+Cabeza humeral del pronador redondo|es la porción superficial del pronador redondo|nace en el epicóndilo medial y cubre al nervio mediano al entrar en el antebrazo
+Cabeza ulnar del pronador redondo|es la porción profunda del pronador redondo|se fija proximalmente al proceso coronoides y queda profunda al mediano en su trayecto habitual
+Cabeza humeral del flexor ulnar del carpo|es la porción del flexor ulnar que parte del brazo|toma origen en el tendón flexor común y forma un límite del paso del ulnar hacia el pisiforme
+Cabeza ulnar del flexor ulnar del carpo|es la porción del flexor ulnar que parte del antebrazo|nace del olécranon y borde posterior ulnar y se une a la cabeza humeral hacia el pisiforme
+#Muscular|Miembro inferior|Porciones de cadera, pierna y pie|11.6
+Cabeza medial del gastrocnemio|forma el vientre interno de la pantorrilla superficial|nace superior al cóndilo femoral medial y delimita la fosa poplítea por abajo y medialmente
+Cabeza lateral del gastrocnemio|forma el vientre externo de la pantorrilla superficial|su tendón proximal puede contener la fabella posterior al cóndilo femoral lateral
+Porción aductora del aductor mayor|nace en las ramas isquiopúbicas y aproxima el muslo|recibe la rama posterior del obturador y se fija en gran parte de la línea áspera
+Porción isquiotibial del aductor mayor|extiende el muslo desde la tuberosidad isquiática sin cruzar la rodilla|recibe la división tibial del ciático y se fija en el tubérculo aductor
+Cabeza oblicua del aductor del hallux|recorre oblicuamente el antepié desde las bases metatarsianas laterales|se origina en las bases de los metatarsianos segundo a cuarto y alcanza el sesamoideo lateral del hallux
+Cabeza transversa del aductor del hallux|se dirige transversalmente hacia el primer dedo en la región distal del antepié|nace en ligamentos plantares metatarsofalángicos laterales y el ligamento metatarsiano transverso profundo
+Cabeza medial del flexor corto del hallux|forma la porción interna del flexor corto del dedo gordo|aloja el sesamoideo tibial y se une al tendón del abductor del hallux
+Cabeza lateral del flexor corto del hallux|forma la porción externa del flexor corto del dedo gordo|aloja el sesamoideo fibular y comparte inserción con el aductor del hallux
+#Endocrino|Abdomen|Glándulas suprarrenales y páncreas|17.6–17.9
+Zona glomerulosa|es la capa superficial de la corteza suprarrenal|sus células en grupos redondeados sintetizan aldosterona en respuesta a angiotensina II o hiperpotasemia
+Zona fasciculada|forma la capa intermedia más gruesa de la corteza suprarrenal|sus cordones radiales de células ricas en lípidos producen cortisol bajo control de ACTH
+Zona reticular|es la capa profunda de la corteza suprarrenal|sus cordones anastomosados próximos a la médula producen precursores androgénicos
+Médula suprarrenal|secreta adrenalina y noradrenalina desde el centro glandular|sus células cromafines derivan de cresta neural y reciben fibras simpáticas preganglionares
+Célula alfa pancreática|secreta glucagón|favorece la producción hepática de glucosa mediante una hormona peptídica liberada durante hipoglucemia
+Célula beta pancreática|produce insulina|la escisión de proinsulina en sus gránulos libera péptido C en cantidad equimolar a insulina
+Célula delta pancreática|secreta somatostatina en los islotes|inhibe por vía paracrina la liberación tanto de insulina como de glucagón en el islote
+#Reproductor|Pelvis y periné|Relaciones pélvicas|27.1–27.2
+Próstata|rodea el segmento uretral inmediatamente inferior a la vejiga|su zona transicional periuretral es el lugar habitual de hiperplasia nodular benigna
+Vesícula seminal|es una glándula par situada detrás de la vejiga y superior a la próstata|su conducto se une al deferente para formar el eyaculador y aporta secreción rica en fructosa
+Conducto deferente|conduce espermatozoides desde la cola del epidídimo hacia la pelvis|cruza superior al uréter cerca de la vejiga antes de ensancharse en una ampolla
+Glándula bulbouretral|es una glándula par inferior a la próstata que lubrica la uretra|su conducto atraviesa la membrana perineal para abrirse en la uretra esponjosa proximal
+Ovario|es la gónada que contiene folículos en su corteza|su ligamento suspensorio contiene los vasos gonadales y su meso se continúa con el ligamento ancho
+Trompa uterina|conduce al ovocito hacia la cavidad uterina|su ampolla es el sitio habitual de fecundación y su infundíbulo tiene fimbrias
+Cuello uterino|es la parte inferior del útero que se proyecta en la vagina|su región lateral se relaciona con el cruce de arteria uterina sobre el uréter cerca del orificio interno
+Vagina|es el conducto fibromuscular entre el cuello uterino y el vestíbulo|su fondo de saco posterior es vecino del receso rectouterino del peritoneo
+#Tegumentario|Piel y anexos|Receptores y glándulas|5.1–5.2
+Corpúsculo de Meissner|detecta tacto ligero en papilas de piel sin pelo|es un receptor encapsulado de adaptación rápida superficial sensible a vibración de baja frecuencia
+Corpúsculo de Pacini|detecta vibración de alta frecuencia en planos profundos|su cápsula de láminas concéntricas rodea una terminación nerviosa de adaptación rápida
+Complejo de Merkel|participa en la percepción sostenida de bordes y texturas|asocia una terminación aferente de adaptación lenta con una célula del estrato basal
+Terminación de Ruffini|responde al estiramiento sostenido de la piel|es un receptor de adaptación lenta asociado a haces de colágeno en dermis profunda
+Glándula sebácea|produce el componente graso que lubrica pelo y piel|su secreción holocrina libera el contenido de células completas habitualmente hacia un folículo
+Glándula sudorípara ecrina|lleva sudor acuoso directamente a la superficie para disipar calor|su conducto reabsorbe electrolitos y su control simpático es predominantemente colinérgico
+Glándula sudorípara apocrina|produce una secreción viscosa asociada a folículos de la axila|su actividad aumenta en la pubertad y la transformación bacteriana de su producto genera olor corporal
+Músculo erector del pelo|eleva el pelo en respuesta al frío|un haz de músculo liso conecta la vaina conjuntiva folicular con la dermis superficial y recibe fibras simpáticas

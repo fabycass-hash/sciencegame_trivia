@@ -7,6 +7,7 @@ function lab(subject){
  const q=rows.find(r=>r[8]===t)
  return '<img alt="'+esc(t)+'" src="'+labMedia[q[5].lab]+'">'
  }).join('')}</div>
+ ${btn(bio?'Filtrar por tema y nivel':'Filtrar por región y nivel','curriculum('+bio+',true)','soft wide')}
  <h3>Tipo de cuestionario</h3><div class="filters"><select id="labMode" aria-label="Tipo de cuestionario"><option>Identificar la estructura marcada</option><option>Localizar en la imagen</option><option>Mixto</option></select></div>
  <p id="labHint"></p><div class="list">${[null,...topics].map((topic,i)=>row((topic||'Todos los temas')+' · '+rows.filter(q=>!topic||q[8]===topic).length,'launchLab('+i+')','layers')).join('')}</div>`,bio?'academic("Biología")':'anatomy()')
  const mode=$('#labMode')

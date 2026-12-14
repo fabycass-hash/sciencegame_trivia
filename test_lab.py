@@ -8,7 +8,7 @@ with sync_playwright() as pw:
   if offline:p.route('**/*',lambda r:r.fulfill(path='dist/sabe.html',content_type='text/html') if r.request.is_navigation_request() else r.abort())
   p.goto('http://localhost:3000/',timeout=90000)
   def click(t):p.get_by_text(t,exact=True).first.click()
-  assert p.evaluate("""()=>labItems.length===118&&labItems.every(q=>{
+  assert p.evaluate("""()=>labItems.length===186&&labItems.every(q=>{
    const img=q[5], [w,h]=img.size
    return labMedia[img.lab]&&q[3].every(v=>{let [x,y]=img.pins[v];return x>0&&y>0&&x<w&&y<h})&&!labFigure(q,q[3]).includes('NaN%')
   })""")

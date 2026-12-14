@@ -56,6 +56,8 @@ from academic.pathology import cases
 Q+=cases()
 from academic.visual import stations
 Q+=stations(Q)
+from academic.depth import expand
+Q+=expand(Q)
 assert len(set((m,t,q,str(img)) for m,t,q,_,_,img,*_ in Q))==len(Q)
 assert sum(q[0]=='Reto' for q in Q)>=800
 print(len(Q),sum(q[0]=='Reto' for q in Q))

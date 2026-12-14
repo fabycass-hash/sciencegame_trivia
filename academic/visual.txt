@@ -134,3 +134,83 @@
 259 107|Colon descendente|Desciende por el flanco izquierdo.
 221 192|Colon sigmoide|El segmento curvo continúa hacia el recto.
 182 210|Recto|Se sitúa entre la unión rectosigmoidea y el conducto anal.
+#A|Sistema muscular|1120|10 1 99 114|Brazo · vista anterior con planos profundos
+72 33|Cabeza corta del bíceps braquial|La porción medial nace en el proceso coracoides, junto al coracobraquial.
+83 47|Cabeza larga del bíceps braquial|La porción lateral continúa con el tendón que asciende por el surco intertubercular.
+91 101|Braquial|Se observa distal y profundo al bíceps, en dirección a la ulna.
+57 46|Subescapular|Ocupa la cara costal de la escápula y converge al tubérculo menor.
+42 71|Costilla|El arco claro une la región posterior de la caja torácica con el cartílago costal.
+#A|Sistema muscular|1106|15 16 129 183|Músculos de la expresión facial
+54 62|Vientre frontal del occipitofrontal|Sus fibras verticales elevan la ceja.
+110 91|Orbicular del ojo|Las fibras curvas rodean la abertura palpebral.
+92 150|Orbicular de la boca|Sus fascículos rodean la hendidura oral.
+112 136|Cigomático mayor|La banda oblicua desciende desde el pómulo a la comisura.
+67 127|Elevador del labio superior y del ala de la nariz|El fascículo vertical junto a la nariz alcanza el ala y el labio.
+81 179|Mentoniano|Los pequeños vientres centrales elevan la piel del mentón.
+#A|Sistema muscular|1110|98 54 153 188|Cuello anterior · músculos suprahioideos e infrahioideos
+169 84|Genihioideo|Se observa junto a la línea media sobre el milohioideo expuesto por disección.
+189 88|Vientre anterior del digástrico|Desciende desde la mandíbula hacia el tendón intermedio.
+203 94|Milohioideo|Forma una lámina muscular amplia lateral al vientre anterior del digástrico.
+159 138|Tirohioideo|El corto fascículo une el cartílago tiroides con el hioides.
+192 170|Omohioideo|Su vientre superior desciende lateral al esternohioideo.
+182 181|Esternohioideo|La banda superficial próxima a la línea media llega al cuerpo del hioides.
+#A|Sistema muscular|1123|195 5 47 191|Pierna posterior · plano disecado
+226 43|Cabeza lateral del gastrocnemio|El muñón está del lado de la fíbula y del borde lateral del pie.
+210 46|Cabeza medial del gastrocnemio|Es el muñón del lado tibial, opuesto al maléolo lateral.
+219 68|Tendón del plantar|La banda fina desciende oblicuamente sobre el sóleo.
+222 105|Sóleo|El vientre profundo queda expuesto al seccionar el gastrocnemio.
+214 145|Tendón calcáneo|El tendón común del tríceps sural desciende hasta la tuberosidad calcánea.
+#A|Sistema muscular|1112|52 181 182 207|Pared abdominal posterior y fosa ilíaca
+111 235|Cuadrado lumbar|Se sitúa lateral al psoas y conecta la última costilla con la cresta ilíaca.
+127 257|Psoas mayor|El vientre largo desciende junto a los cuerpos vertebrales hacia la pelvis.
+109 298|Ilíaco|Se abre en abanico en la fosa ilíaca.
+199 270|Cresta ilíaca|Es el margen óseo superior del ala del ilion.
+150 321|Sacro|La pieza ósea central cierra la pelvis por detrás.
+#A|Huesos y reparos óseos|709|40 56 218 111|Esfenoides · vista superior
+195 143|Agujero oval|La abertura de V3 en el ala mayor queda anteromedial al agujero espinoso.
+209 155|Agujero espinoso|El pequeño orificio posterolateral al oval transmite la arteria meníngea media.
+184 117|Agujero redondo|Es la vía de la división maxilar del trigémino hacia la fosa pterigopalatina.
+146 128|Fosa hipofisaria|La depresión de la silla turca acoge la hipófisis.
+93 110|Ala mayor del esfenoides|Se expande lateralmente y forma parte del suelo de la fosa media.
+201 87|Ala menor del esfenoides|La lámina superior delimita por arriba la fisura orbitaria superior.
+#A|Huesos y reparos óseos|804|188 84 77 250|Húmero · vista posterior
+209 101|Cabeza humeral|La superficie redondeada proximal se orienta medialmente.
+225 103|Tubérculo mayor|Forma el relieve lateral contiguo a la cabeza humeral.
+216 135|Cuello quirúrgico del húmero|Está distal a los tubérculos y es vecino del nervio axilar.
+222 220|Diáfisis del húmero|El cuerpo óseo conecta las regiones proximal y distal.
+212 325|Epicóndilo medial del húmero|Esta prominencia es vecina del surco del nervio ulnar.
+231 329|Olécranon|Esta prominencia pertenece a la ulna y se proyecta sobre el húmero distal.
+#B|Síntesis de proteínas|0327|16 150 144 104|Traducción · fase de elongación
+102 175|Metionina|El modelo representa el aminoácido inicial sobre el ARNt iniciador.
+146 184|Fenilalanina|El segundo aminoácido se corresponde con el codón UUU del ejemplo.
+87 206|ARNt iniciador|La molécula verde aporta el anticodón UAC complementario de AUG.
+117 202|Aminoacil-ARNt entrante|La molécula azul transporta el siguiente aminoácido hacia el sitio A.
+56 234|ARN mensajero|La hebra horizontal se lee en dirección 5′ a 3′.
+69 181|Subunidad ribosómica mayor|La zona superior del ribosoma contiene el centro peptidil transferasa.
+#B|Comunicación celular|1225|149 76 161 227|Sinapsis química
+236 117|Terminal presináptico|Es el extremo dilatado del axón emisor.
+232 204|Vesícula sináptica|El compartimento esférico almacena neurotransmisores antes de la exocitosis.
+203 237|Neurotransmisor|Los puntos pequeños representan moléculas liberadas al espacio extracelular.
+247 258|Hendidura sináptica|El espacio extracelular separa las membranas emisora y receptora.
+246 284|Neurona postsináptica|La célula inferior recibe la señal química.
+262 265|Receptor postsináptico|El componente azul de la membrana receptora responde al ligando.
+#B|Membrana y núcleo|0314|1 27 146 186|Ruta secretora · cisternas y transporte
+39 68|Retículo rugoso|La región de cisternas azules tiene ribosomas en la cara citosólica.
+114 92|Vesícula de transporte|El pequeño compartimento se dirige desde el retículo al polo de entrada del Golgi.
+96 115|Cara cis del Golgi|Es el polo de recepción próximo al retículo.
+86 141|Cisternas mediales del Golgi|Las láminas intermedias participan en la modificación de la carga.
+105 170|Cara trans del Golgi|Es el polo de clasificación situado hacia la salida de las vesículas.
+74 198|Vesícula de secreción|La carga ha abandonado el Golgi en dirección a la membrana plasmática.
+#B|Genética molecular|0321|2 14 346 266|Organización del material genético
+68 29|Cromosoma condensado|En el extremo superior se observa la máxima compactación del modelo.
+52 86|Fibra de cromatina|El ADN se organiza con proteínas en estructuras de compactación variable.
+236 67|Núcleo de histonas|El ADN se enrolla alrededor del conjunto proteico.
+170 177|Doble hélice de ADN|Las dos hebras complementarias se enrollan alrededor de un eje.
+126 257|Puentes de hidrógeno|Las líneas discontinuas conectan bases complementarias.
+#B|Comunicación celular|1209|77 2 263 236|Neuronas y glía central
+172 54|Núcleo neuronal|El núcleo violeta se observa en el soma amarillo.
+112 103|Astrocito|El cuerpo estrellado emite prolongaciones hacia neuronas y vasos.
+103 26|Microglía|Las pequeñas células oscuras de procesos ramificados cumplen funciones inmunitarias.
+180 79|Soma neuronal|La región amarilla que rodea el núcleo integra señales.
+225 218|Oligodendrocito|La célula clara emite prolongaciones que forman segmentos de mielina.
+202 151|Mielina|La cubierta aislante turquesa se dispone por segmentos en torno al axón.
