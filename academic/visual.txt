@@ -1,0 +1,136 @@
+#B|Célula animal|0312|56 10 241 255|Modelo de célula animal
+115 144|Nucléolo|El cuerpo denso del núcleo participa en la formación de subunidades ribosómicas.
+146 153|Núcleo|La envoltura delimita el compartimento que alberga la cromatina.
+170 119|Retículo endoplasmático rugoso|Las cisternas próximas al núcleo presentan ribosomas adheridos.
+200 158|Retículo endoplasmático liso|La red tubular sin ribosomas interviene en el metabolismo de lípidos.
+219 62|Mitocondria|Las crestas corresponden a pliegues de su membrana interna.
+103 202|Aparato de Golgi|Las cisternas apiladas modifican y clasifican productos de secreción.
+222 123|Centrosoma|El par de centriolos forma parte de este centro organizador de microtúbulos.
+262 177|Lisosoma|La vesícula rosada representa un compartimento de degradación ácida.
+202 224|Peroxisoma|La vesícula verde participa en oxidaciones y en la degradación de peróxido de hidrógeno.
+138 244|Vacuola|Este saco membranoso claro puede almacenar sustancias.
+290 93|Membrana plasmática|La bicapa periférica regula el intercambio con el exterior.
+#B|Célula vegetal|plant|105 57 171 168|Célula vegetal con vacuola central
+164 143|Vacuola central|El compartimento de gran volumen contribuye a la turgencia.
+132 201|Cloroplasto|El orgánulo verde contiene las membranas fotosintéticas.
+253 182|Mitocondria|Las crestas internas permiten distinguirla del cloroplasto.
+233 112|Nucléolo|Está dentro del núcleo y participa en la biogénesis ribosómica.
+241 151|Aparato de Golgi|La pila de cisternas rosadas se asocia a vesículas de transporte.
+110 174|Pared celular|La cubierta externa rígida proporciona soporte mecánico.
+201 205|Plastidio pigmentado|El modelo representa en rosa un plastidio que almacena pigmentos.
+232 204|Peroxisoma|Este compartimento oxidativo participa en la fotorrespiración.
+196 117|Retículo rugoso|Las cisternas con ribosomas rodean parte del núcleo.
+229 95|Núcleo|La envoltura rodea el material genético nuclear.
+#B|Célula bacteriana|bact|53 33 236 156|Modelo bacteriano con envoltura y apéndices
+141 116|Nucleoide|La región que contiene el cromosoma carece de envoltura nuclear.
+262 146|Flagelo|El apéndice largo participa en la propulsión.
+248 56|Pili|Las prolongaciones cortas de la superficie pueden intervenir en la adhesión.
+231 91|Cápsula|La cubierta exterior del modelo se prolonga sobre el cuerpo bacteriano.
+86 123|Pared bacteriana|La capa situada por fuera de la membrana aporta rigidez.
+95 124.5|Membrana citoplasmática|La barrera interna separa el citoplasma de la pared.
+#B|Membrana y núcleo|0303|1 19 322 98|Modelo de mosaico fluido
+42 90|Proteína de canal|El poro atraviesa la bicapa y permite paso selectivo.
+71 105|Proteína periférica|Se asocia a una cara sin atravesar toda la membrana.
+98 94|Proteína integral|El componente azul atraviesa la región hidrófoba sin mostrar un poro abierto.
+141 84|Colesterol|Las pequeñas moléculas amarillas se intercalan entre colas lipídicas.
+34 27|Cadena de carbohidratos|La cadena ramificada se proyecta hacia el espacio extracelular.
+229 71|Cabeza polar|Los extremos hidrófilos de los fosfolípidos se orientan hacia el medio acuoso.
+#B|Membrana y núcleo|0318|55 1 239 248|Núcleo interfásico y cisternas vecinas
+140 112|Nucléolo|La concentración de material ribonucleoproteico explica la región esférica oscura.
+116 56|Cromatina|Las hebras del nucleoplasma representan ADN asociado a proteínas.
+226 54|Poro nuclear|El complejo atraviesa ambas membranas y regula el transporte nuclear.
+99 193|Envoltura nuclear|La doble membrana separa nucleoplasma y citosol.
+246 183|Retículo endoplasmático rugoso|Las cisternas externas con ribosomas continúan la membrana nuclear externa.
+#A|Sistema nervioso|1306|29 41 241 253|Encéfalo en vista lateral
+76 116|Lóbulo frontal|Ocupa la región anterior al surco central y superior al surco lateral.
+191 105|Lóbulo parietal|Se ubica detrás del surco central y sobre el lóbulo temporal.
+151 177|Lóbulo temporal|Ocupa la región inferior al surco lateral.
+244 146|Lóbulo occipital|El polo posterior alberga corteza visual.
+212 211|Cerebelo|Las láminas finas distinguen esta estructura posterior al tronco encefálico.
+195 253|Tronco encefálico|La porción estrecha inferior continúa hacia la médula espinal.
+#A|Sistema nervioso|1313|64 12 215 181|Médula espinal · dorsal arriba
+128 74|Asta posterior|La prolongación dorsal delgada recibe información sensitiva.
+136 135|Asta anterior|La región ventral ancha contiene motoneuronas somáticas.
+168 109|Conducto central|El pequeño lumen central está revestido por epéndimo.
+152 42|Cordón posterior|La sustancia blanca dorsal se sitúa entre las dos astas posteriores.
+248 86|Cordón lateral|Esta región de sustancia blanca queda lateral a las astas.
+187 158|Cordón anterior|El sector de sustancia blanca queda entre la fisura anterior y las raíces ventrales.
+#A|Sistema nervioso|1206|78 24 249 108|Neurona y glía del sistema nervioso central
+140 66|Núcleo neuronal|La estructura violeta está inmersa en el pericarion.
+132 71|Cuerpo neuronal|El soma integra las señales que llegan por las dendritas.
+104 35|Dendrita|La prolongación corta y ramificada emerge del soma.
+186 83|Axón|La prolongación única conduce impulsos hacia las terminaciones.
+225 86|Vaina de mielina|La envoltura aislante rodea un segmento del axón.
+302 92|Oligodendrocito|Esta célula glial aporta mielina en el sistema nervioso central.
+#A|Sistema muscular|1105|52 22 65 149|Musculatura superficial anterior
+80 64|Recto del abdomen|Las intersecciones tendinosas segmentan la columna muscular anterior.
+73 42|Pectoral mayor|Sus fibras convergen desde la pared torácica hacia el húmero.
+62 37|Deltoides|El relieve superficial del hombro cubre la articulación glenohumeral.
+61 52|Bíceps braquial|Ocupa el compartimento anterior del brazo y participa en la supinación.
+75 107|Recto femoral|El vientre anterior central del cuádriceps cruza cadera y rodilla.
+70 111|Vasto lateral|Forma el relieve lateral del cuádriceps.
+#A|Sistema muscular|1105|56 230 56 151|Musculatura superficial posterior
+75 243|Trapecio|El músculo superficial del dorso superior moviliza la escápula.
+92 265|Dorsal ancho|La lámina muscular del dorso inferior se dirige hacia la axila.
+94 291|Glúteo mayor|El gran vientre superficial posterior de la cadera extiende el muslo.
+74 310|Bíceps femoral|El isquiotibial lateral se dirige hacia la cabeza de la fíbula.
+74 342|Gastrocnemio|El relieve superficial de la pantorrilla cruza la rodilla y el tobillo.
+89 361|Tendón calcáneo|El tendón común del tríceps sural se fija al calcáneo.
+#A|Huesos y reparos óseos|804|66 87 60 259|Húmero en vista anterior
+115 109|Cabeza del húmero|La superficie redondeada medial se articula con la cavidad glenoidea.
+96 104|Tubérculo mayor|La prominencia lateral recibe inserciones del manguito rotador.
+96 134|Cuello quirúrgico|El estrechamiento se sitúa distal a los tubérculos.
+90 231|Diáfisis humeral|El cuerpo alargado conecta ambas metáfisis.
+72 326|Capítulo humeral|La superficie articular lateral recibe la cabeza del radio.
+104 320|Epicóndilo medial|El relieve medial da origen al tendón flexor común.
+#A|Huesos y reparos óseos|810|29 118 72 231|Fémur en vista anterior
+59 128|Cabeza femoral|La superficie esférica se articula con el acetábulo.
+49 136|Cuello femoral|El segmento oblicuo une la cabeza y el macizo trocantérico.
+36 143|Trocánter mayor|La prominencia lateral recibe la inserción del glúteo medio.
+58 223|Diáfisis femoral|El cuerpo se inclina medialmente hacia la rodilla.
+78 335|Patela|El hueso sesamoideo se encuentra anterior al extremo distal del fémur.
+93 333|Cóndilo medial del fémur|La prominencia distal se ubica del mismo lado que la cabeza femoral.
+#A|Sangre y vasos|1916|4 15 351 54|Frotis sanguíneo · leucocitos
+34 49|Basófilo|Los gránulos intensamente basófilos ocultan gran parte del núcleo.
+115 41|Eosinófilo|El núcleo bilobulado se acompaña de gránulos rosados.
+182 42|Neutrófilo|El núcleo segmentado contiene varios lóbulos unidos por puentes finos.
+260 43|Monocito|El núcleo plegado se rodea de abundante citoplasma gris azulado.
+329 39|Linfocito|El núcleo redondo ocupa casi toda la célula y deja un borde citoplasmático fino.
+#A|Sangre y vasos|2121|102 37 160 287|Aorta y ramas del arco
+161 198|Aorta ascendente|La primera porción se dirige hacia arriba desde el ventrículo izquierdo.
+199 145|Arco aórtico|La curva une las porciones ascendente y descendente.
+176 115|Tronco braquiocefálico|La primera rama del arco se divide hacia el lado derecho.
+146 58|Carótida común derecha|La rama medial de la bifurcación braquiocefálica asciende por el cuello.
+123 78|Subclavia derecha|La rama lateral del tronco braquiocefálico se dirige al miembro superior.
+209 51|Carótida común izquierda|La segunda rama del arco asciende hacia el cuello.
+222 87|Subclavia izquierda|La tercera rama del arco se dirige al miembro superior izquierdo.
+221 274|Aorta torácica descendente|Este segmento continúa inferiormente tras el arco hacia el diafragma.
+#A|Sistema linfático|2206|35 35 138 152|Órganos linfoides y retorno venoso
+130 176|Bazo|El órgano linfoide del hipocondrio izquierdo filtra sangre.
+96 132|Timo|Su posición es anterior a los grandes vasos y superior al corazón.
+148 133|Ganglios axilares izquierdos|El grupo nodular de la axila recibe linfa del miembro superior y de la mama.
+112 169|Conducto torácico|El colector central asciende hacia el ángulo venoso izquierdo.
+94 76|Tonsila palatina|Forma parte del anillo linfoide faríngeo.
+#A|Sistema linfático|2207|232 33 107 79|Ganglio linfático en sección
+279 64|Médula ganglionar|La zona central contiene cordones y senos medulares.
+309 61|Corteza ganglionar|La región periférica contiene folículos linfoides.
+332 62|Cápsula del ganglio|La cubierta conjuntiva delimita el órgano.
+278 37|Vaso linfático eferente|Estos vasos conducen la linfa desde el hilio hacia otros ganglios o colectores.
+296 104|Vaso linfático aferente|Los conductos de la cara convexa llevan linfa hacia el ganglio.
+#A|Órganos y vísceras|2312|62 2 230 238|Pulmones y árbol bronquial · vista anterior
+170 36|Tráquea|El conducto central con anillos cartilaginosos se bifurca en los bronquios principales.
+169 79|Bronquio principal derecho|Es más vertical y corto que el izquierdo.
+184 81|Bronquio principal izquierdo|Se dirige hacia el pulmón de dos lóbulos.
+117 64|Lóbulo superior derecho|Está por encima de la fisura horizontal del pulmón derecho.
+109 132|Lóbulo medio derecho|Se ubica entre las fisuras horizontal y oblicua.
+120 182|Lóbulo inferior derecho|Su porción basal descansa sobre el diafragma.
+231 73|Lóbulo superior izquierdo|Se extiende desde el vértice hasta la fisura oblicua.
+252 192|Lóbulo inferior izquierdo|Ocupa la región inferior a la fisura oblicua izquierda.
+#A|Órganos y vísceras|2420|81 6 201 239|Intestino grueso · vista anterior
+113 157|Ciego|Es el fondo de saco inicial del intestino grueso.
+133 179|Apéndice vermiforme|La prolongación tubular estrecha nace en el ciego.
+110 89|Colon ascendente|Asciende por el lado derecho hacia la flexura hepática.
+188 45|Colon transverso|Une las flexuras derecha e izquierda.
+259 107|Colon descendente|Desciende por el flanco izquierdo.
+221 192|Colon sigmoide|El segmento curvo continúa hacia el recto.
+182 210|Recto|Se sitúa entre la unión rectosigmoidea y el conducto anal.

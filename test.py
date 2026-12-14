@@ -106,7 +106,7 @@ with sync_playwright() as pw:
   p.evaluate('end(0)')
   assert p.evaluate("""()=>{
     const all=bank.filter(q=>q[7])
-    if(all.length!==2137+bodyItems.length+imageItems.length||new Set(all.map(signature)).size!==all.length||new Set(all.map(q=>norm(q[2]))).size!==all.length)return false
+    if(all.length!==2137+labItems.length+bodyItems.length+imageItems.length||new Set(all.map(signature)).size!==all.length||new Set(all.map(q=>norm(q[2]))).size!==all.length)return false
     for(let m of ['Biología','Anatomía']){
       const data=all.filter(q=>q[0]===m)
       for(let t of unique(data.map(q=>q[1]))){
