@@ -768,3 +768,26 @@ https://github.com/COMODO-research/Comodo_VisibleHuman.jl/tree/16c4976eed22b2490
 #vh574
 #vh385
 #vh130
+
+Laboratorio visual · Adaptación de esquemas y micrografías, recortes, conversión a WebP, ocultación de rótulos y marcadores.
+OpenStax · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Biology 2e · https://github.com/openstax/osbooks-biology-bundle/tree/9d32cc0d68be77a3ce65dbcdcba675815d0d00bb/media
+Figure_04_02_01-5016.jpg
+Figure_04_03_01b.png
+Anatomy and Physiology 2e · https://github.com/openstax/osbooks-anatomy-physiology/tree/5b6c7058d614d3a58f7f60a917974c2cbcc89085/media
+1916 · Micrografías © 2012 Regents of University of Michigan Medical School
+0303_Lipid_Bilayer_With_Various_Components.jpg
+0312_Animal_Cell_and_Components.jpg
+0318_Nucleus.jpg
+1105_Anterior_and_Posterior_Views_of_Muscles.jpg
+1206_The_Neuron.jpg
+1306_Lobes_of_Cerebral_CortexN.jpg
+1313_Spinal_Cord_Cross_Section.jpg
+1916_Leukocyte_Key.jpg
+2121_Aorta.jpg
+2206_The_Location_Structure_and_Histology_of_the_Thymus.jpg
+2207_Structure_and_Histology_of_a_Lymph_Node.jpg
+2312_Gross_Anatomy_of_the_Lungs.jpg
+2420_Large_Intestine.jpg
+804_Humerus_and_Elbow.jpg
+810_Femur_and_Patella.jpg

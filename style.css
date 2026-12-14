@@ -130,3 +130,16 @@ summary{cursor:pointer}
 #surface canvas{display:block;width:100%;cursor:crosshair}
 #readerNav input{width:82px}
 #netView canvas{max-width:100%;height:auto}#netView .plateframe canvas{max-height:46vh;width:auto;object-fit:contain}#netView{scroll-margin-top:80px}#netView details{margin-bottom:16px}#netFile{max-width:100%}
+.labPreview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.labPreview img{object-fit:contain;width:100%;height:112px;padding:6px;border:1px solid var(--line);border-radius:12px}
+.labFrame{margin:10px auto;border:1px solid var(--line);border-radius:14px;background:white;overflow:hidden}
+.pinBoard{position:relative;max-width:470px;margin:auto}
+.pinBoard svg{display:block;width:100%;height:auto}
+.pinBoard .pin{position:absolute;transform:translate(-50%,-50%);color:white;background:#113e50;border:2px solid white;border-radius:50%;padding:0;width:10%;max-width:42px;aspect-ratio:1;font-weight:650;box-shadow:0 1px 4px #1236}
+.pinBoard .pin:hover,.pinBoard .pin:focus-visible{background:#00786e}
+.labFrame figcaption{text-align:center;font-size:14px;padding:7px;background:#edf5f4}
+.list.letters{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.letters .answer{justify-content:center;font-weight:650;min-width:0}
+.labScroll{overflow:auto}
+.labScroll.zoomed .pinBoard{width:200%;max-width:940px}
+.labFrame figcaption button{padding:4px 10px;color:#075c57;font-weight:600;text-decoration:underline}

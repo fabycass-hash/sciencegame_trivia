@@ -32,6 +32,7 @@ function cleanSession(qs){
 function anatomy(){
  section=2;level=1
  page('Anatomía humana',`<p>Estudia por región o sistema y practica la identificación de estructuras.</p>
+ <div class="list">${row('Yincanas por sistema · Identificar y localizar','lab("Anatomía")','layers')}</div>
  <h3>Atlas y teoría</h3><div class="list">
  ${row('Anatomía regional','atlas("region")','layers')}
  ${row('Anatomía por sistemas','atlas("system")','layers')}
@@ -51,6 +52,7 @@ function academic(m){
  let rows=bank.filter(q=>q[0]===m)
  let topics=unique(rows.map(q=>q[1]))
  page(m==='Biología'?m:'Prueba teórica',`<p>${m==='Biología'?'Biología celular, genética, fisiología y razonamiento científico.':'Neuroanatomía funcional y localización clínica.'} 1.024 preguntas de asociación sobre 128 perfiles y 12 ejercicios de aplicación.</p>
+ ${m==='Biología'?'<div class="list">'+row('Laboratorio celular · Identificar y localizar','lab("Biología")','layers')+'</div><h3>Pruebas teóricas</h3>':''}
  <div class="list">${row('Evaluación integrada · Todos los temas','startAcademic(-1)','layers')}
  ${topics.map((t,i)=>`<div class="syllabus">${row(t,'startAcademic('+i+')','book-open')}<p>${unique(rows.filter(q=>q[1]===t).map(q=>q[8])).join(' · ')}</p></div>`).join('')}</div>`,m==='Anatomía'?'anatomy()':'home()')
 }
@@ -76,6 +78,7 @@ function chartView({label,cats,values}){
  <small>Datos simulados para el ejercicio</small></figure>`
 }
 function visual(q){
+ if(q[5]?.lab)return labFigure(q)
  if(q[5]?.file)return renderPlate(q[5])
  if(q[5]?.values && !Array.isArray(q[5]))return chartView(q[5])
  if(!q[5])return ''

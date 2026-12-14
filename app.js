@@ -34,7 +34,7 @@ function home(){
  ${btn(icon('clock-3')+Math.max(0,2-(user.used||0))+' de 2 sesiones disponibles hoy','account()','pill')}</div>
  <div class="subjects">
  ${btn('<div class="science-art"><img alt="" src="'+volume[0][2]+'"></div><span class="subtag">Ciencias de la salud</span><strong>Anatomía</strong><span class="caption">Atlas regional, sistemas, terminología y yincana con imágenes.</span><span class="access">Ver modalidades '+icon('arrow-right')+'</span>','anatomy()','subject neuro')}
- ${btn('<div class="science-art">'+helix()+'</div><span class="subtag">Ciencias naturales</span><strong>Biología</strong><span class="caption">De la célula al ecosistema. Cuatro ejes de evaluación.</span><span class="access">Explorar temario '+icon('arrow-right')+'</span>','academic("Biología")','subject life')}</div>
+ ${btn('<div class="science-art">'+helix()+'</div><span class="subtag">Ciencias naturales</span><strong>Biología</strong><span class="caption">Laboratorio celular con imágenes y cuatro ejes de evaluación.</span><span class="access">Explorar temario '+icon('arrow-right')+'</span>','academic("Biología")','subject life')}</div>
  <div class="dashboard"><section><h2>Otras materias</h2><div class="others">${[['Preparación PAES','graduation-cap','category(1)'],['Derecho chileno','scale','category(3)'],['Cine y series','clapperboard','category(0)'],['Cultura general','globe','challenge()']].map(([s,k,f])=>row(s,f,k)).join('')}</div></section>
  <section><div class="spread"><h2>Mi progreso</h2>${btn('Historial '+icon('chevron-right'),'go(2)','link')}</div><div class="stats"><div><b>${h.length}</b><span>Sesiones</span></div><div><b>${hits}</b><span>Aciertos</span></div><div><b>${done?Math.round(hits/done*100)+' %':'—'}</b><span>Resultado</span></div></div></section></div>
  <div class="author spread"><div class="row">${icon('book-open')}<div><h3>Cuestionarios propios</h3><span class="small">Redacta tus preguntas o importa un PDF de hasta cuatro páginas.</span></div></div>${btn('Crear cuestionario '+icon('arrow-right'),'go(1)','primary')}</div>
@@ -78,7 +78,7 @@ function sources(){
  <h2>Uso y contenido</h2><p>Para aprendizaje y entretenimiento personal. Usa únicamente material que tengas derecho a procesar. Revisa las preguntas automáticas antes de jugar. Los puntos no tienen valor económico. Los ejercicios no sustituyen orientación profesional, jurídica o médica.</p>
  <h3>Banco local · ${bank.length.toLocaleString('es-CL')} preguntas</h3>
  <p>Anatomía y Biología incluyen 1.024 preguntas de asociación por disciplina a partir de 128 perfiles cada una, además de 12 casos clínicos y 12 ejercicios con gráficos. El atlas añade ${bodyItems.length} ejercicios sobre ${bodyItems.length/3} conceptos. La yincana reúne ${imageItems.length} estaciones. Dibujos y micrografías de OpenStax, Anatomy and Physiology 2e. TAC de Visible Human Male, University of Denver / NLM, doi 10.56902/COB.vh.2022.2. Adaptaciones y marcadores bajo CC BY 4.0. Créditos en Licencias. En otros módulos existen variantes numéricas. Las duraciones se ajustan al contenido disponible sin rellenar sesiones con repeticiones.</p>
- <p>Buja y Krueger, Netter. Anatomía patológica. Selección de lecturas y 65 ejercicios originales con referencias a páginas del PDF. Las 15 estaciones de este libro requieren una copia local compatible.</p><h3>Lecturas y material visual</h3><p>Rouvière y Delmas, Anatomía humana, 11.ª ed., tomo 4, sistema nervioso central. Las referencias de teoría indican páginas del PDF. Curtis, Biología (2008), introducción, pp. 2–12 del PDF. OpenStax, Biology 2e, capítulos indicados en cada corrección. Ejercicios originales de asociación, sin validación psicométrica ni revisión docente independiente.</p>
+ <p>Buja y Krueger, Netter. Anatomía patológica. Selección de lecturas y 65 ejercicios originales con referencias a páginas del PDF. Las 15 estaciones de este libro requieren una copia local compatible.</p><p>Laboratorio visual · OpenStax, Biology 2e y Anatomy and Physiology 2e. Frotis de la Universidad de Michigan. Encuadres y señalización adaptados bajo CC BY 4.0.</p><h3>Lecturas y material visual</h3><p>Rouvière y Delmas, Anatomía humana, 11.ª ed., tomo 4, sistema nervioso central. Las referencias de teoría indican páginas del PDF. Curtis, Biología (2008), introducción, pp. 2–12 del PDF. OpenStax, Biology 2e, capítulos indicados en cada corrección. Ejercicios originales de asociación, sin validación psicométrica ni revisión docente independiente.</p>
  <p>RM T1 de referencia ICBM 152 no lineal simétrica 2009a, MNI, McGill University, vía Nilearn 0.14.1. Cortes reconstruidos y señalización propia. No se incluyen láminas de IMAIOS ni copias de los libros.</p>
  <details><summary>Cobertura por tema</summary>${unique(bank.map(q=>q[0])).map(m=>'<h3>'+esc(m)+'</h3>'+unique(bank.filter(q=>q[0]===m).map(q=>q[1])).map(t=>'<div class="spread"><span>'+esc(t)+'</span><b>'+bank.filter(q=>q[0]===m&&q[1]===t).length+'</b></div>').join('')).join('')}</details>
  <h3>Referencias y límites</h3><p>Geografía · world-countries 5.1.0 (ODbL), ISO 3166 y flag-icons. Símbolos químicos cotejados con periodic-table. Cine y series · selección editorial sin clasificación oficial.</p>
@@ -135,7 +135,7 @@ function films(term){
 function film(i){choose(matches[i]?.[1]||'Cine y series',shuffle(bank.filter(q=>(i<0?matches:[matches[i]]).some(r=>r[1]===q[1]))))}
 let duration
 function choose(title,qs,reto=false,pool=[],long=false,custom=false){
- const scientific=!!qs[0]?.[7],station=['Yincana','Lámina'].includes(qs[0]?.[0])
+ const scientific=!!qs[0]?.[7],station=['Yincana','Lámina','Laboratorio visual'].includes(qs[0]?.[0])
  if(!scientific&&!custom)qs=cleanSession(qs)
  const targets=qs[0]?.[0]==='Anatomía patológica'&&qs.length===13?[10,13]:station?unique([10,30,65,qs.length]):qs.length===12&&scientific?[10,12]:reto?[10,15]:long?[10,30,65]:custom?[10,30]:[10]
  const lengths=targets.filter(n=>n<=qs.length)
@@ -170,11 +170,12 @@ function ready(title,qs,reto=false,pool=[]){
 function question(){
  let g=game,q=g.qs[g.i]
  if(q[7])user=local("seen",{id:academicId(q)})
+ const locate=locating(q,g.i)
  g.options=shuffle(q[3]);g.done=g.retry=false
- show(`<div class="box"><div class="spread section"><b>${esc(g.title)}</b>${btn(icon('x')+'Salir','go(0)')}</div><div class="panel"><div class="spread"><span class="pill">Pregunta ${g.i+1} de ${g.qs.length}</span><b>${g.reto?pts(g.i+1):g.score+' aciertos'}</b></div><progress value="${g.i+1}" max="${g.qs.length}"></progress>
- ${q[8]?'<div class="overline">'+esc(q[8])+'</div>':''}<h2 class="question">${esc(q[2])}</h2>${visual(q)}
+ show(`<div class="box"><div class="spread section"><b>${esc(g.title)}</b>${btn(icon('x')+'Salir','go(0)')}</div><div class="panel"><div class="spread"><span class="pill">Pregunta ${g.i+1} de ${g.qs.length}</span><b>${g.reto?pts(g.i+1):g.score+(g.score===1?' acierto':' aciertos')}</b></div><progress value="${g.i+1}" max="${g.qs.length}"></progress>
+ ${q[8]?'<div class="overline">'+esc(q[8])+'</div>':''}<h2 class="question">${locate?'Localiza la estructura · '+esc(q[3][0]):esc(q[2])}</h2>${locate?labFigure(q,g.options):visual(q)}
  ${g.reto?'<div class="actions">'+['50/50','Cambiar','Doble intento'].map((s,i)=>btn(s,'help('+i+')',g.used.includes(i)?'spent':'')).join('')+'</div>':''}
- <div class="list">${g.options.map((s,i)=>btn('<b>'+'ABCD'[i]+'</b>'+esc(s),'answer('+i+')','option answer')).join('')}</div><div id="feedback" role="status"></div></div></div>`)
+ <div class="list${locate?" letters":""}">${g.options.map((s,i)=>btn(locate?"ABCD"[i]:'<b>'+'ABCD'[i]+'</b>'+esc(s),'answer('+i+')','option answer')).join('')}</div><div id="feedback" role="status"></div></div></div>`)
  document.querySelectorAll('.spent').forEach(b=>b.disabled=true)
 }
 const answers=()=>[...document.querySelectorAll('.answer')]
@@ -193,8 +194,13 @@ function answer(i){
  g.done=true;g.written=(g.written||0)+1
  if(ok)g.score++;else g.wrong.push(q)
  answers().forEach((b,j)=>{b.disabled=true;if(g.options[j]===right)b.classList.add('good');else if(j===i)b.classList.add('bad')})
+ if(locating(q,g.i)){
+  $('.labFrame').outerHTML=labFigure(q)
+  $('#feedback').setAttribute('tabindex','-1')
+  right='ABCD'[g.options.indexOf(right)]+' · '+right
+ }
  let last=g.i===g.qs.length-1||(!ok&&g.reto)
- $('#feedback').innerHTML='<b>'+(ok?'¡Correcto!':'Respuesta correcta · '+esc(right))+'</b><p>'+esc(q[4])+'</p>'+(q[9]?'<div class="reference">'+icon('book-open')+esc(q[9])+'</div>':'')+btn(last?'Ver resultado':'Siguiente pregunta',last?'end()':'next()','primary wide')
+ $('#feedback').innerHTML='<b>'+(ok?'¡Correcto!':'Respuesta correcta · '+esc(right))+'</b><p>'+esc(q[4])+'</p>'+(locating(q,g.i)?'<p>Tu selección · '+esc(g.options[i])+'</p>':'')+(q[9]?'<div class="reference">'+icon('book-open')+esc(q[9])+'</div>':'')+btn(last?'Ver resultado':'Siguiente pregunta',last?'end()':'next()','primary wide')
 }
 function next(){game.i++;question()}
 async function end(target){
