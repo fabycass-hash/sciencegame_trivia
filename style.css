@@ -143,3 +143,9 @@ summary{cursor:pointer}
 .labScroll{overflow:auto}
 .labScroll.zoomed .pinBoard{width:200%;max-width:940px}
 .labFrame figcaption button{padding:4px 10px;color:#075c57;font-weight:600;text-decoration:underline}
+.curriculum{margin:20px 0}
+#review{margin-top:22px}
+#syllabus details{border-top:1px solid var(--line);padding:12px 0}
+#syllabus summary{font-weight:500;overflow-wrap:anywhere}
+#practice:disabled{opacity:.48;cursor:default}
+#lookup{display:block;width:100%;margin-top:6px}
